@@ -1,0 +1,226 @@
+{
+ "arwu:paris-saclay-university": {
+  "ror": "03xjwb503",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Paris-Saclay'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:paris-saclay-university": {
+  "ror": "03xjwb503",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Paris-Saclay'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:psl-university": {
+  "ror": "013cjyk83",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Paris Sciences et Lettres'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:psl-university": {
+  "ror": "013cjyk83",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Paris Sciences et Lettres'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:swiss-federal-institute-of-technology-lausanne": {
+  "ror": "02s376052",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'EPFL'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:the-ohio-state-university-columbus": {
+  "ror": "00rs6vg23",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'The Ohio State University, Columbus'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:ohio-state-university,-columbus": {
+  "ror": "00rs6vg23",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'The Ohio State University, Columbus'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:pennsylvania-state-university-university-park": {
+  "ror": "04p491231",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Pennsylvania State University(University Park 본교)'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:pennsylvania-state-university,-university-park": {
+  "ror": "04p491231",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Pennsylvania State University(University Park 본교)'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:heinrich-heine-university-duesseldorf": {
+  "ror": "024z2rq82",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Heinrich Heine University Düsseldorf'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:north-carolina-state-university-raleigh": {
+  "ror": "04tj63d06",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'North Carolina State University'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:university-of-wuerzburg": {
+  "ror": "00fbnyb24",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'University of Würzburg'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:pierre-and-marie-curie-university-paris-6": {
+  "ror": "01yvrd251",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Pierre-et-Marie-Curie(비활성, 소르본대학으로 통합)'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:university-of-paris-sud-paris-11": {
+  "ror": "028rypz17",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Paris-Sud(비활성)'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:ecole-normale-superieure-paris": {
+  "ror": "05a0dhs15",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'École Normale Supérieure - PSL'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:ecole-normale-superieure---paris": {
+  "ror": "05a0dhs15",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'École Normale Supérieure - PSL'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:university-paris-diderot-paris-7": {
+  "ror": "02n7qrg46",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Paris Diderot(비활성)'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:joseph-fourier-university-grenoble-1": {
+  "ror": "02aj0kh94",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Joseph Fourier(비활성)'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:university-of-paris-descartes-paris-5": {
+  "ror": "0220k9r37",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Paris Descartes(비활성)'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:ecole-normale-superieure-lyon": {
+  "ror": "04zmssz18",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'École Normale Supérieure de Lyon'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:louisiana-state-university-baton-rouge": {
+  "ror": "05ect4e57",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Louisiana State University, Baton Rouge'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:louisiana-state-university---baton-rouge": {
+  "ror": "05ect4e57",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Louisiana State University, Baton Rouge'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:the-university-of-new-mexico-albuquerque": {
+  "ror": "05fs6jp91",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'University of New Mexico, Albuquerque'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:university-of-marburg": {
+  "ror": "01rdrb571",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Philipps University of Marburg'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:university-of-marburg": {
+  "ror": "01rdrb571",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Philipps University of Marburg'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:espci-paris": {
+  "ror": "03zx86w41",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'ESPCI Paris'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:university-of-halle-wittenberg": {
+  "ror": "05gqaka33",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Martin Luther University Halle-Wittenberg'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:university-of-medicine-and-dentistry-new-jersey": {
+  "ror": "02tvvmk84",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'UMDNJ(비활성)'와 같은 기관(이름 표기 차이)"
+ },
+ "arwu:university-of-the-mediterranean-aix-marseille-2": {
+  "ror": "01q1nds63",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université de la Méditerranée Aix-Marseille II(비활성)'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:paris-city-university": {
+  "ror": "05f82e368",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Paris Cité'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:soochow-university,-china": {
+  "ror": "05t8y2r12",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Soochow University(쑤저우)'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:soochow-university-china": {
+  "ror": "05t8y2r12",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Soochow University(쑤저우)'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:technical-university-of-dresden": {
+  "ror": "042aqky30",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'TU Dresden'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:dresden-university-of-technology": {
+  "ror": "042aqky30",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'TU Dresden'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:university-of-pittsburgh---pittsburgh-campus": {
+  "ror": "01an3r305",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'University of Pittsburgh'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:university-of-pittsburgh-pittsburgh-campus": {
+  "ror": "01an3r305",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'University of Pittsburgh'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:ruprecht-karl-university-of-heidelberg": {
+  "ror": "038t36y30",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Heidelberg University'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:vu-university-amsterdam": {
+  "ror": "008xxew50",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Vrije Universiteit Amsterdam'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:paris-diderot-university---paris-7": {
+  "ror": "02n7qrg46",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Paris Diderot(비활성)'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:paris-diderot-university-paris-7": {
+  "ror": "02n7qrg46",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Paris Diderot(비활성)'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:university-of-kiel": {
+  "ror": "04v76ef78",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Christian-Albrechts-Universität zu Kiel'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:julius-maximilian's-university-of-wurzburg": {
+  "ror": "00fbnyb24",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'University of Würzburg'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:paul-sabatier-university---toulouse-iii": {
+  "ror": "02v6kpv12",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Université Toulouse III - Paul Sabatier(비활성)'와 같은 기관(이름 표기 차이)"
+ },
+ "cwur:colorado-state-university---fort-collins": {
+  "ror": "03k1gpj17",
+  "note": "2026-11-26 수기 확인: ROR 공식명 'Colorado State University(Fort Collins)'와 같은 기관(이름 표기 차이)"
+ },
+ "academyinfo:0000034": {
+  "ror": "03qqbe534",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Korea National University of Transportation(ROR 한국어 라벨 한국교통대학교, 2023년 교명에 '국립' 추가)'"
+ },
+ "academyinfo:0000039": {
+  "ror": "00x514t95",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Hanbat National University(ROR 한국어 라벨 한밭대학교)'"
+ },
+ "academyinfo:0000037": {
+  "ror": "0031nsg68",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Hankyong National University(ROR 한국어 라벨 한경대학교)'"
+ },
+ "academyinfo:0000137": {
+  "ror": "01d100w34",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Semyung University'"
+ },
+ "academyinfo:0000064": {
+  "ror": "024kwvm84",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Kyungil University'"
+ },
+ "academyinfo:0000060": {
+  "ror": "02qedp211",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Kyungdong University(본교)'"
+ },
+ "academyinfo:0000170": {
+  "ror": "02ke3k930",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Presbyterian University and Theological Seminary'"
+ },
+ "academyinfo:0000050": {
+  "ror": "01wmc1580",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Methodist Theological University'"
+ },
+ "academyinfo:0000098": {
+  "ror": "02hngjw26",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Seoul Christian University'"
+ },
+ "academyinfo:0000239": {
+  "ror": "050mgpz97",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Jungwon University'"
+ },
+ "academyinfo:0000216": {
+  "ror": "0382k6j58",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Nambu University'"
+ },
+ "academyinfo:0000248": {
+  "ror": "019cns802",
+  "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Jeju International University'"
+ }
+}

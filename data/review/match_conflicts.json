@@ -1,0 +1,875 @@
+[
+ {
+  "source": "arwu",
+  "ror": "027m9bs27",
+  "keys": [
+   "arwu:the-university-of-manchester",
+   "arwu:university-of-manchester-institute-of-science-and-technology"
+  ],
+  "names": [
+   "The University of Manchester",
+   "University of Manchester Institute of Science and Technology"
+  ],
+  "years": [
+   [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2003,
+    2004
+   ]
+  ],
+  "kept": "arwu:the-university-of-manchester"
+ },
+ {
+  "source": "arwu",
+  "ror": "04mz5ra38",
+  "keys": [
+   "arwu:university-of-duisburg-essen-1",
+   "arwu:university-of-duisburg-essen-2"
+  ],
+  "names": [
+   "University of Duisburg-Essen",
+   "University of Duisburg-Essen"
+  ],
+  "years": [
+   [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2003
+   ]
+  ],
+  "kept": null
+ },
+ {
+  "source": "arwu",
+  "ror": "047ybhc09",
+  "keys": [
+   "arwu:st-georges-university-of-london",
+   "arwu:city-university-london"
+  ],
+  "names": [
+   "City St George's, University of London",
+   "City, University of London"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2023
+   ]
+  ],
+  "kept": "arwu:st-georges-university-of-london"
+ },
+ {
+  "source": "arwu",
+  "ror": "02h1e8605",
+  "keys": [
+   "arwu:erzincan-binali-yldrm-university",
+   "arwu:erzincan-university"
+  ],
+  "names": [
+   "Erzincan Binali Yıldırım University",
+   "Erzincan University"
+  ],
+  "years": [
+   [],
+   []
+  ],
+  "kept": "arwu:erzincan-binali-yldrm-university"
+ },
+ {
+  "source": "arwu",
+  "ror": "053rcsq61",
+  "keys": [
+   "arwu:academy-of-scientific-and-innovative-research",
+   "arwu:academy-of-scientific-and-innovative-research-acsir"
+  ],
+  "names": [
+   "Academy of Scientific & Innovative Research",
+   "Academy of Scientific and Innovative Research (AcSIR)"
+  ],
+  "years": [
+   [],
+   []
+  ],
+  "kept": "arwu:academy-of-scientific-and-innovative-research"
+ },
+ {
+  "source": "arwu",
+  "ror": "05f11g639",
+  "keys": [
+   "arwu:international-institute-of-information-technology-hyderabad-1",
+   "arwu:international-institute-of-information-technology-hyderabad"
+  ],
+  "names": [
+   "International Institute of Information Technology, Hyderabad",
+   "International Institute of Information Technology Hyderabad"
+  ],
+  "years": [
+   [],
+   []
+  ],
+  "kept": null
+ },
+ {
+  "source": "arwu",
+  "ror": "04td37d32",
+  "keys": [
+   "arwu:institut-national-de-la-recherche-scientifique",
+   "arwu:national-institute-of-scientific-research"
+  ],
+  "names": [
+   "Institut national de la recherche scientifique (INRS)",
+   "National Institute of Scientific Research"
+  ],
+  "years": [
+   [],
+   []
+  ],
+  "kept": null
+ },
+ {
+  "source": "arwu",
+  "ror": "01394d192",
+  "keys": [
+   "arwu:hungarian-university-of-agriculture-and-life-sciences",
+   "arwu:szent-istvan-university"
+  ],
+  "names": [
+   "Hungarian University of Agriculture and Life Sciences",
+   "Szent Istvan University"
+  ],
+  "years": [
+   [],
+   []
+  ],
+  "kept": null
+ },
+ {
+  "source": "arwu",
+  "ror": "02jmfj006",
+  "keys": [
+   "arwu:vietnam-national-university",
+   "arwu:vietnam-national-university-hanoi"
+  ],
+  "names": [
+   "Vietnam National University, Hanoi",
+   "Vietnam National University, Hanoi"
+  ],
+  "years": [
+   [],
+   []
+  ],
+  "kept": null
+ },
+ {
+  "source": "arwu",
+  "ror": "03fcpsq87",
+  "keys": [
+   "arwu:providence-university-1",
+   "arwu:providence-university"
+  ],
+  "names": [
+   "Providence University",
+   "Providence University"
+  ],
+  "years": [
+   [],
+   []
+  ],
+  "kept": null
+ },
+ {
+  "source": "arwu",
+  "ror": "05q2acf12",
+  "keys": [
+   "arwu:yin-du-guan-li-xue-yuan-meng-mai",
+   "arwu:national-institute-of-industrial-engineering"
+  ],
+  "names": [
+   "Indian Institute of Management, Mumbai",
+   "Indian Institute of Management, Mumbai"
+  ],
+  "years": [
+   [],
+   []
+  ],
+  "kept": null
+ },
+ {
+  "source": "arwu",
+  "ror": "02d9gec76",
+  "keys": [
+   "arwu:esade-ramon-llull-university",
+   "arwu:escuela-superior-de-administracion-y-direccion-de-empresas-esade"
+  ],
+  "names": [
+   "ESADE Ramon Llull University",
+   "Escuela Superior de Administracion y Direccion de Empresas (ESADE)"
+  ],
+  "years": [
+   [],
+   []
+  ],
+  "kept": null
+ },
+ {
+  "source": "the",
+  "ror": "02fmg6q11",
+  "keys": [
+   "the:university-education-lahore",
+   "the:university-okara"
+  ],
+  "names": [
+   "University of Education, Lahore",
+   "University of Okara"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2026
+   ]
+  ],
+  "kept": "the:university-okara"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "050384c29",
+  "keys": [
+   "academyinfo:0000244",
+   "academyinfo:0000285"
+  ],
+  "names": [
+   "경운대학교",
+   "경운대학교(산업대)"
+  ],
+  "years": [
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ],
+  "kept": "academyinfo:0000244"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "01gcnxt20",
+  "keys": [
+   "academyinfo:0000231",
+   "academyinfo:0000275"
+  ],
+  "names": [
+   "광주대학교",
+   "광주대학교(산업대)"
+  ],
+  "years": [
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+   ]
+  ],
+  "kept": "academyinfo:0000231"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "03qqbe534",
+  "keys": [
+   "academyinfo:0000034",
+   "academyinfo:0000270"
+  ],
+  "names": [
+   "국립한국교통대학교",
+   "한국교통대학교(산업대)"
+  ],
+  "years": [
+   [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ]
+  ],
+  "kept": "academyinfo:0000034"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "00x514t95",
+  "keys": [
+   "academyinfo:0000039",
+   "academyinfo:0000263"
+  ],
+  "names": [
+   "국립한밭대학교",
+   "한밭대학교(산업대)"
+  ],
+  "years": [
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ]
+  ],
+  "kept": "academyinfo:0000039"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "0509ndt57",
+  "keys": [
+   "academyinfo:0000245",
+   "academyinfo:0000276"
+  ],
+  "names": [
+   "남서울대학교",
+   "남서울대학교(산업대)"
+  ],
+  "years": [
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+   ]
+  ],
+  "kept": "academyinfo:0000245"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "00chfja07",
+  "keys": [
+   "academyinfo:0000036",
+   "academyinfo:0000267"
+  ],
+  "names": [
+   "서울과학기술대학교",
+   "서울과학기술대학교(산업대)"
+  ],
+  "years": [
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ]
+  ],
+  "kept": "academyinfo:0000036"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "01s5kvh23",
+  "keys": [
+   "academyinfo:0003193",
+   "academyinfo:0000236",
+   "academyinfo:0000279"
+  ],
+  "names": [
+   "영산대학교(해운대)",
+   "영산대학교",
+   "영산대학교(산업대)"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ],
+  "kept": "academyinfo:0000236"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "02srty072",
+  "keys": [
+   "academyinfo:0000240",
+   "academyinfo:0000281"
+  ],
+  "names": [
+   "우송대학교",
+   "우송대학교(산업대)"
+  ],
+  "years": [
+   [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  ],
+  "kept": "academyinfo:0000240"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "00yezxw87",
+  "keys": [
+   "academyinfo:0000246",
+   "academyinfo:0000283"
+  ],
+  "names": [
+   "초당대학교",
+   "초당대학교(산업대)"
+  ],
+  "years": [
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ]
+  ],
+  "kept": "academyinfo:0000246"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "0031nsg68",
+  "keys": [
+   "academyinfo:0000037",
+   "academyinfo:0000268"
+  ],
+  "names": [
+   "한경국립대학교",
+   "한경대학교(산업대)"
+  ],
+  "years": [
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ]
+  ],
+  "kept": "academyinfo:0000037"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "0060vt104",
+  "keys": [
+   "academyinfo:0000247",
+   "academyinfo:0000272"
+  ],
+  "names": [
+   "한국공학대학교",
+   "한국산업기술대학교(산업대)"
+  ],
+  "years": [
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  ],
+  "kept": "academyinfo:0000247"
+ },
+ {
+  "source": "academyinfo",
+  "ror": "03xf99d80",
+  "keys": [
+   "academyinfo:0000242",
+   "academyinfo:0000286"
+  ],
+  "names": [
+   "한려대학교",
+   "한려대학교(산업대)"
+  ],
+  "years": [
+   [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+   ]
+  ],
+  "kept": "academyinfo:0000242"
+ }
+]

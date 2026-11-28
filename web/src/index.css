@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: #F8F5EE;
+  --ink: #1D1F24;
+  --ink-soft: #4E525B;
+  --ink-muted: #7A7E87;
+  --grid: #E4DED1;
+  --navy: #1B2A4A;
+  --burgundy: #7A2531;
+  --gold: #A8854A;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100;
+  --s5: #e87ba4; --s6: #008300; --s7: #6250d6; --s8: #e34948;
+}
+html { background: var(--surface); color: var(--ink); }
+body { font-family: "Noto Sans KR", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+.num { font-variant-numeric: tabular-nums; }
+.serif { font-family: "Source Serif 4", Georgia, serif; }
+details > summary { cursor: pointer; list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+a { text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.scroll-x { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table.data { border-collapse: collapse; width: 100%; }
+table.data th { font-weight: 500; color: var(--ink-soft); font-size: 12px; text-align: left; padding: 6px 8px; border-bottom: 1px solid #CFC7B5; white-space: nowrap; }
+table.data td { padding: 7px 8px; border-bottom: 1px solid #E8E2D4; font-size: 14px; vertical-align: middle; }
+table.data tr:hover td { background: #F1ECE1; }

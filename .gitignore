@@ -1,0 +1,17 @@
+# 원자료·중간 산출물(manifest 로 기록, 재수집 가능)
+data/raw/
+data/clean/
+data/staging/
+data/quarantine/
+data/inbox/
+data/keymap.json
+data/*.log
+web/public/data.prev/
+web/public/data.new/
+web/node_modules/
+web/dist/
+__pycache__/
+*.pyc
+consent/*.json
+.env
+data/release_prev/

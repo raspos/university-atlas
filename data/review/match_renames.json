@@ -1,0 +1,10585 @@
+[
+ {
+  "source": "arwu",
+  "ror": "05g13zd79",
+  "keys": [
+   "arwu:toronto-metropolitan-university",
+   "arwu:ryerson-university"
+  ],
+  "names": [
+   "Toronto Metropolitan University",
+   "Ryerson University"
+  ],
+  "years": [
+   [
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01an7q238",
+  "keys": [
+   "cwur:university-of-california,-berkeley",
+   "cwur:university-of-california-berkeley"
+  ],
+  "names": [
+   "University of California, Berkeley",
+   "University of California, Berkeley"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00jmfr291",
+  "keys": [
+   "cwur:university-of-michigan,-ann-arbor",
+   "cwur:university-of-michigan-ann-arbor",
+   "cwur:university-of-michigan"
+  ],
+  "names": [
+   "University of Michigan, Ann Arbor",
+   "University of Michigan, Ann Arbor",
+   "University of Michigan"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ],
+   [
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "046rm7j60",
+  "keys": [
+   "cwur:university-of-california,-los-angeles",
+   "cwur:university-of-california-los-angeles"
+  ],
+  "names": [
+   "University of California, Los Angeles",
+   "University of California, Los Angeles"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "047426m28",
+  "keys": [
+   "cwur:university-of-illinois-at-urbana–champaign",
+   "cwur:university-of-illinois-at-urbana-champaign"
+  ],
+  "names": [
+   "University of Illinois at Urbana–Champaign",
+   "University of Illinois at Urbana–Champaign"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00cvxb145",
+  "keys": [
+   "cwur:university-of-washington",
+   "cwur:university-of-washington---seattle",
+   "cwur:university-of-washington-seattle"
+  ],
+  "names": [
+   "University of Washington",
+   "University of Washington - Seattle",
+   "University of Washington - Seattle"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2018,
+    2019,
+    2020,
+    2021
+   ],
+   [
+    2012,
+    2013
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01y2jtd41",
+  "keys": [
+   "cwur:university-of-wisconsin–madison",
+   "cwur:university-of-wisconsin-madison"
+  ],
+  "names": [
+   "University of Wisconsin–Madison",
+   "University of Wisconsin–Madison"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05a28rw58",
+  "keys": [
+   "cwur:eth-zurich",
+   "cwur:swiss-federal-institute-of-technology-in-zurich"
+  ],
+  "names": [
+   "ETH Zurich",
+   "Swiss Federal Institute of Technology in Zurich"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0168r3w48",
+  "keys": [
+   "cwur:university-of-california,-san-diego",
+   "cwur:university-of-california-san-diego"
+  ],
+  "names": [
+   "University of California, San Diego",
+   "University of California, San Diego"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2019,
+    2020,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05f82e368",
+  "keys": [
+   "cwur:paris-city-university",
+   "cwur:university-of-paris"
+  ],
+  "names": [
+   "Paris City University",
+   "University of Paris"
+  ],
+  "years": [
+   [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "043mz5j54",
+  "keys": [
+   "cwur:university-of-california,-san-francisco",
+   "cwur:university-of-california-san-francisco"
+  ],
+  "names": [
+   "University of California, San Francisco",
+   "University of California, San Francisco"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0220mzb33",
+  "keys": [
+   "cwur:king's-college-london",
+   "cwur:king-s-college-london"
+  ],
+  "names": [
+   "King's College London",
+   "King's College London"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2013,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01yc7t268",
+  "keys": [
+   "cwur:washington-university-in-st.-louis",
+   "cwur:washington-university-in-st-louis"
+  ],
+  "names": [
+   "Washington University in St. Louis",
+   "Washington University in St. Louis"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "017zqws13",
+  "keys": [
+   "cwur:university-of-minnesota---twin-cities",
+   "cwur:university-of-minnesota-twin-cities",
+   "cwur:university-of-minnesota",
+   "cwur:university-of-minnesota,-twin-cities"
+  ],
+  "names": [
+   "University of Minnesota - Twin Cities",
+   "University of Minnesota - Twin Cities",
+   "University of Minnesota",
+   "University of Minnesota, Twin Cities"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2018,
+    2023
+   ],
+   [
+    2016,
+    2017
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00rs6vg23",
+  "keys": [
+   "cwur:ohio-state-university",
+   "cwur:ohio-state-university,-columbus"
+  ],
+  "names": [
+   "Ohio State University",
+   "Ohio State University, Columbus"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05rrcem69",
+  "keys": [
+   "cwur:university-of-california,-davis",
+   "cwur:university-of-california-davis"
+  ],
+  "names": [
+   "University of California, Davis",
+   "University of California, Davis"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04p491231",
+  "keys": [
+   "cwur:pennsylvania-state-university",
+   "cwur:pennsylvania-state-university,-university-park"
+  ],
+  "names": [
+   "Pennsylvania State University",
+   "Pennsylvania State University, University Park"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02dqehb95",
+  "keys": [
+   "cwur:purdue-university",
+   "cwur:purdue-university,-west-lafayette",
+   "cwur:purdue-university-west-lafayette"
+  ],
+  "names": [
+   "Purdue University",
+   "Purdue University, West Lafayette",
+   "Purdue University, West Lafayette"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2018
+   ],
+   [
+    2012,
+    2013
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "038t36y30",
+  "keys": [
+   "cwur:heidelberg-university",
+   "cwur:ruprecht-karl-university-of-heidelberg"
+  ],
+  "names": [
+   "Heidelberg University",
+   "Ruprecht Karl University of Heidelberg"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01an3r305",
+  "keys": [
+   "cwur:university-of-pittsburgh",
+   "cwur:university-of-pittsburgh---pittsburgh-campus",
+   "cwur:university-of-pittsburgh-pittsburgh-campus"
+  ],
+  "names": [
+   "University of Pittsburgh",
+   "University of Pittsburgh - Pittsburgh Campus",
+   "University of Pittsburgh - Pittsburgh Campus"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ],
+   [
+    2012,
+    2013
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01f5ytq51",
+  "keys": [
+   "cwur:texas-a&m-university,-college-station",
+   "cwur:texas-a-and-m-university-college-station",
+   "cwur:texas-a&m-university"
+  ],
+  "names": [
+   "Texas A&M University, College Station",
+   "Texas A&M University, College Station",
+   "Texas A&M University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ],
+   [
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04gyf1771",
+  "keys": [
+   "cwur:university-of-california,-irvine",
+   "cwur:university-of-california-irvine"
+  ],
+  "names": [
+   "University of California, Irvine",
+   "University of California, Irvine"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05f950310",
+  "keys": [
+   "cwur:ku-leuven",
+   "cwur:katholieke-universiteit-leuven"
+  ],
+  "names": [
+   "KU Leuven",
+   "Katholieke Universiteit Leuven"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "047s2c258",
+  "keys": [
+   "cwur:university-of-maryland,-college-park",
+   "cwur:university-of-maryland-college-park"
+  ],
+  "names": [
+   "University of Maryland, College Park",
+   "University of Maryland, College Park"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01y9bpm73",
+  "keys": [
+   "cwur:university-of-gottingen",
+   "cwur:university-of-göttingen"
+  ],
+  "names": [
+   "University of Göttingen",
+   "University of Göttingen"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02s376052",
+  "keys": [
+   "cwur:ecole-polytechnique-federale-de-lausanne",
+   "cwur:école-polytechnique-fédérale-de-lausanne",
+   "cwur:swiss-federal-institute-of-technology-in-lausanne"
+  ],
+  "names": [
+   "École Polytechnique Fédérale de Lausanne",
+   "École Polytechnique Fédérale de Lausanne",
+   "Swiss Federal Institute of Technology in Lausanne"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "035t8zc32",
+  "keys": [
+   "cwur:university-of-osaka",
+   "cwur:osaka-university"
+  ],
+  "names": [
+   "University of Osaka",
+   "Osaka University"
+  ],
+  "years": [
+   [
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02t274463",
+  "keys": [
+   "cwur:university-of-california,-santa-barbara",
+   "cwur:university-of-california-santa-barbara"
+  ],
+  "names": [
+   "University of California, Santa Barbara",
+   "University of California, Santa Barbara"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03a1kwz48",
+  "keys": [
+   "cwur:university-of-tubingen",
+   "cwur:university-of-tübingen"
+  ],
+  "names": [
+   "University of Tübingen",
+   "University of Tübingen"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "036rp1748",
+  "keys": [
+   "cwur:university-of-sao-paulo",
+   "cwur:university-of-são-paulo"
+  ],
+  "names": [
+   "University of São Paulo",
+   "University of São Paulo"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02k40bc56",
+  "keys": [
+   "cwur:indiana-university-bloomington",
+   "cwur:indiana-university---bloomington"
+  ],
+  "names": [
+   "Indiana University Bloomington",
+   "Indiana University - Bloomington"
+  ],
+  "years": [
+   [
+    2013,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "017zhmm22",
+  "keys": [
+   "cwur:xi'an-jiaotong-university",
+   "cwur:xi-an-jiaotong-university"
+  ],
+  "names": [
+   "Xi'an Jiaotong University",
+   "Xi'an Jiaotong University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02hh7en24",
+  "keys": [
+   "cwur:university-of-colorado-denver--anschutz-medical-campus",
+   "cwur:university-of-colorado-denver",
+   "cwur:university-of-colorado-denver-anschutz-medical-campus",
+   "cwur:university-of-colorado-denver---anschutz-medical-campus"
+  ],
+  "names": [
+   "University of Colorado Denver | Anschutz Medical Campus",
+   "University of Colorado Denver",
+   "University of Colorado Denver | Anschutz Medical Campus",
+   "University of Colorado Denver | Anschutz Medical Campus"
+  ],
+  "years": [
+   [
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ],
+   [
+    2019
+   ],
+   [
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0245cg223",
+  "keys": [
+   "cwur:university-of-freiburg",
+   "cwur:albert-ludwig-university-of-freiburg"
+  ],
+  "names": [
+   "University of Freiburg",
+   "Albert Ludwig University of Freiburg"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "026vcq606",
+  "keys": [
+   "cwur:kth-royal-institute-of-technology",
+   "cwur:royal-institute-of-technology"
+  ],
+  "names": [
+   "KTH Royal Institute of Technology",
+   "Royal Institute of Technology"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "008xxew50",
+  "keys": [
+   "cwur:vu-amsterdam",
+   "cwur:vu-university-amsterdam"
+  ],
+  "names": [
+   "VU Amsterdam",
+   "VU University Amsterdam"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "016xsfp80",
+  "keys": [
+   "cwur:radboud-university",
+   "cwur:radboud-university-nijmegen"
+  ],
+  "names": [
+   "Radboud University",
+   "Radboud University Nijmegen"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00240q980",
+  "keys": [
+   "cwur:university-of-padova",
+   "cwur:university-of-padua"
+  ],
+  "names": [
+   "University of Padova",
+   "University of Padua"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02grkyz14",
+  "keys": [
+   "cwur:western-university",
+   "cwur:western-university-(university-of-western-ontario)",
+   "cwur:western-university-(the-university-of-western-ontario)"
+  ],
+  "names": [
+   "Western University",
+   "Western University (University of Western Ontario)",
+   "Western University (The University of Western Ontario)"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2016,
+    2017
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03qryx823",
+  "keys": [
+   "cwur:technion-–-israel-institute-of-technology",
+   "cwur:technion-israel-institute-of-technology",
+   "cwur:technion---israel-institute-of-technology"
+  ],
+  "names": [
+   "Technion – Israel Institute of Technology",
+   "Technion – Israel Institute of Technology",
+   "Technion – Israel Institute of Technology"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2023
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04qw24q55",
+  "keys": [
+   "cwur:wageningen-university-&-research",
+   "cwur:wageningen-university-and-research",
+   "cwur:wageningen-university-and-research-centre"
+  ],
+  "names": [
+   "Wageningen University & Research",
+   "Wageningen University & Research",
+   "Wageningen University and Research Centre"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2023
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05t8y2r12",
+  "keys": [
+   "cwur:soochow-university,-china",
+   "cwur:soochow-university-china",
+   "cwur:soochow-university-(suzhou)"
+  ],
+  "names": [
+   "Soochow University, China",
+   "Soochow University, China",
+   "Soochow University (Suzhou)"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00a0jsq62",
+  "keys": [
+   "cwur:london-school-of-hygiene-&-tropical-medicine",
+   "cwur:london-school-of-hygiene-and-tropical-medicine"
+  ],
+  "names": [
+   "London School of Hygiene & Tropical Medicine",
+   "London School of Hygiene & Tropical Medicine"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "023b0x485",
+  "keys": [
+   "cwur:johannes-gutenberg-university-mainz",
+   "cwur:johannes-gutenberg-university-of-mainz"
+  ],
+  "names": [
+   "Johannes Gutenberg University Mainz",
+   "Johannes Gutenberg University of Mainz"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02v6kpv12",
+  "keys": [
+   "cwur:paul-sabatier-university",
+   "cwur:paul-sabatier-university---toulouse-iii"
+  ],
+  "names": [
+   "Paul Sabatier University",
+   "Paul Sabatier University - Toulouse III"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00pd74e08",
+  "keys": [
+   "cwur:university-of-munster",
+   "cwur:university-of-münster"
+  ],
+  "names": [
+   "University of Münster",
+   "University of Münster"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "042aqky30",
+  "keys": [
+   "cwur:technical-university-of-dresden",
+   "cwur:tu-dresden",
+   "cwur:dresden-university-of-technology"
+  ],
+  "names": [
+   "Technical University of Dresden",
+   "TU Dresden",
+   "Dresden University of Technology"
+  ],
+  "years": [
+   [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00fbnyb24",
+  "keys": [
+   "cwur:university-of-wurzburg",
+   "cwur:university-of-würzburg",
+   "cwur:julius-maximilian's-university-of-wurzburg"
+  ],
+  "names": [
+   "University of Würzburg",
+   "University of Würzburg",
+   "Julius-Maximilian's University of Würzburg"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "020f3ap87",
+  "keys": [
+   "cwur:university-of-tennessee,-knoxville",
+   "cwur:university-of-tennessee-knoxville"
+  ],
+  "names": [
+   "University of Tennessee, Knoxville",
+   "University of Tennessee, Knoxville"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04v76ef78",
+  "keys": [
+   "cwur:kiel-university",
+   "cwur:university-of-kiel"
+  ],
+  "names": [
+   "Kiel University",
+   "University of Kiel"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00f7hpc57",
+  "keys": [
+   "cwur:university-of-erlangen–nuremberg",
+   "cwur:university-of-erlangen-nuremberg"
+  ],
+  "names": [
+   "University of Erlangen–Nuremberg",
+   "University of Erlangen–Nuremberg"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02495e989",
+  "keys": [
+   "cwur:universite-catholique-de-louvain",
+   "cwur:université-catholique-de-louvain"
+  ],
+  "names": [
+   "Université catholique de Louvain",
+   "Université catholique de Louvain"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05apxxy63",
+  "keys": [
+   "cwur:kaist",
+   "cwur:korea-advanced-institute-of-science-and-technology-(kaist)"
+  ],
+  "names": [
+   "KAIST",
+   "Korea Advanced Institute of Science and Technology (KAIST)"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02tyrky19",
+  "keys": [
+   "cwur:trinity-college-dublin",
+   "cwur:trinity-college,-dublin"
+  ],
+  "names": [
+   "Trinity College Dublin",
+   "Trinity College, Dublin"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02ymw8z06",
+  "keys": [
+   "cwur:university-of-missouri–columbia",
+   "cwur:university-of-missouri-columbia"
+  ],
+  "names": [
+   "University of Missouri–Columbia",
+   "University of Missouri–Columbia"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01r9htc13",
+  "keys": [
+   "cwur:universite-libre-de-bruxelles",
+   "cwur:université-libre-de-bruxelles"
+  ],
+  "names": [
+   "Université libre de Bruxelles",
+   "Université libre de Bruxelles"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "010pmpe69",
+  "keys": [
+   "cwur:lomonosov-moscow-state-university",
+   "cwur:moscow-state-university"
+  ],
+  "names": [
+   "Lomonosov Moscow State University",
+   "Moscow State University"
+  ],
+  "years": [
+   [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03nawhv43",
+  "keys": [
+   "cwur:university-of-california,-riverside",
+   "cwur:university-of-california-riverside"
+  ],
+  "names": [
+   "University of California, Riverside",
+   "University of California, Riverside"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03k1gpj17",
+  "keys": [
+   "cwur:colorado-state-university",
+   "cwur:colorado-state-university---fort-collins"
+  ],
+  "names": [
+   "Colorado State University",
+   "Colorado State University - Fort Collins"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02drdmm93",
+  "keys": [
+   "cwur:peking-union-medical-college",
+   "cwur:chinese-academy-of-medical-sciences-&-peking-union-medical-college"
+  ],
+  "names": [
+   "Peking Union Medical College",
+   "Chinese Academy of Medical Sciences & Peking Union Medical College"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "009avj582",
+  "keys": [
+   "cwur:oregon-health-&-science-university",
+   "cwur:oregon-health-and-science-university"
+  ],
+  "names": [
+   "Oregon Health & Science University",
+   "Oregon Health & Science University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02smfhw86",
+  "keys": [
+   "cwur:virginia-tech",
+   "cwur:virginia-polytechnic-institute-and-state-university"
+  ],
+  "names": [
+   "Virginia Tech",
+   "Virginia Polytechnic Institute and State University"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0464eyp60",
+  "keys": [
+   "cwur:umass-chan-medical-school",
+   "cwur:university-of-massachusetts-chan-medical-school",
+   "cwur:university-of-massachusetts-medical-school"
+  ],
+  "names": [
+   "UMass Chan Medical School",
+   "University of Massachusetts Chan Medical School",
+   "University of Massachusetts Medical School"
+  ],
+  "years": [
+   [
+    2025,
+    2026
+   ],
+   [
+    2024
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00afp2z80",
+  "keys": [
+   "cwur:university-of-liege",
+   "cwur:university-of-liège"
+  ],
+  "names": [
+   "University of Liège",
+   "University of Liège"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03f0f6041",
+  "keys": [
+   "cwur:university-of-technology-sydney",
+   "cwur:university-of-technology,-sydney"
+  ],
+  "names": [
+   "University of Technology Sydney",
+   "University of Technology, Sydney"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03awzbc87",
+  "keys": [
+   "cwur:northeastern-university,-china",
+   "cwur:northeastern-university-china",
+   "cwur:northeastern-university-(china)"
+  ],
+  "names": [
+   "Northeastern University, China",
+   "Northeastern University, China",
+   "Northeastern University (China)"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02dxx6824",
+  "keys": [
+   "cwur:the-scripps-research-institute",
+   "cwur:scripps-research-institute"
+  ],
+  "names": [
+   "The Scripps Research Institute",
+   "The Scripps Research Institute"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "015m7wh34",
+  "keys": [
+   "cwur:university-of-rennes",
+   "cwur:university-of-rennes-1"
+  ],
+  "names": [
+   "University of Rennes",
+   "University of Rennes 1"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04rq5mt64",
+  "keys": [
+   "cwur:university-of-maryland,-baltimore",
+   "cwur:university-of-maryland-baltimore"
+  ],
+  "names": [
+   "University of Maryland, Baltimore",
+   "University of Maryland, Baltimore"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01y64my43",
+  "keys": [
+   "cwur:university-at-buffalo",
+   "cwur:university-at-buffalo,-the-state-university-of-new-york"
+  ],
+  "names": [
+   "University at Buffalo",
+   "University at Buffalo, The State University of New York"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0051rme32",
+  "keys": [
+   "cwur:northwest-a&f-university",
+   "cwur:northwest-a-and-f-university"
+  ],
+  "names": [
+   "Northwest A&F University",
+   "Northwest A&F University"
+  ],
+  "years": [
+   [
+    2014,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "032db5x82",
+  "keys": [
+   "cwur:university-of-south-florida",
+   "cwur:university-of-south-florida---tampa"
+  ],
+  "names": [
+   "University of South Florida",
+   "University of South Florida - Tampa"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02y72wh86",
+  "keys": [
+   "cwur:queen's-university",
+   "cwur:queen-s-university"
+  ],
+  "names": [
+   "Queen's University",
+   "Queen's University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03s65by71",
+  "keys": [
+   "cwur:university-of-california,-santa-cruz",
+   "cwur:university-of-california-santa-cruz"
+  ],
+  "names": [
+   "University of California, Santa Cruz",
+   "University of California, Santa Cruz"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "043mer456",
+  "keys": [
+   "cwur:university-of-nebraska–lincoln",
+   "cwur:university-of-nebraska-lincoln"
+  ],
+  "names": [
+   "University of Nebraska–Lincoln",
+   "University of Nebraska–Lincoln"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01jkd3546",
+  "keys": [
+   "cwur:p.n.-lebedev-physical-institute-of-the-russian-academy-of-sciences",
+   "cwur:p-n-lebedev-physical-institute-of-the-russian-academy-of-sciences"
+  ],
+  "names": [
+   "P.N. Lebedev Physical Institute of the Russian Academy of Sciences",
+   "P.N. Lebedev Physical Institute of the Russian Academy of Sciences"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0090zs177",
+  "keys": [
+   "cwur:london-school-of-economics-and-political-science",
+   "cwur:london-school-of-economics"
+  ],
+  "names": [
+   "London School of Economics and Political Science",
+   "London School of Economics"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "032000t02",
+  "keys": [
+   "cwur:ulm-university",
+   "cwur:university-of-ulm"
+  ],
+  "names": [
+   "Ulm University",
+   "University of Ulm"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02nwvxz07",
+  "keys": [
+   "cwur:ecole-des-ponts-paristech",
+   "cwur:école-des-ponts-paristech"
+  ],
+  "names": [
+   "École des ponts ParisTech",
+   "École des ponts ParisTech"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00hswnk62",
+  "keys": [
+   "cwur:queen's-university-belfast",
+   "cwur:queen-s-university-belfast"
+  ],
+  "names": [
+   "Queen's University Belfast",
+   "Queen's University Belfast"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05kb8h459",
+  "keys": [
+   "cwur:umea-university",
+   "cwur:umeå-university"
+  ],
+  "names": [
+   "Umeå University",
+   "Umeå University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "024z2rq82",
+  "keys": [
+   "cwur:university-of-dusseldorf",
+   "cwur:university-of-düsseldorf"
+  ],
+  "names": [
+   "University of Düsseldorf",
+   "University of Düsseldorf"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05ynxx418",
+  "keys": [
+   "cwur:linkoping-university",
+   "cwur:linköping-university"
+  ],
+  "names": [
+   "Linköping University",
+   "Linköping University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05ect4e57",
+  "keys": [
+   "cwur:louisiana-state-university---baton-rouge",
+   "cwur:louisiana-state-university"
+  ],
+  "names": [
+   "Louisiana State University - Baton Rouge",
+   "Louisiana State University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02b6qw903",
+  "keys": [
+   "cwur:university-of-south-carolina---columbia",
+   "cwur:university-of-south-carolina-columbia",
+   "cwur:university-of-south-carolina"
+  ],
+  "names": [
+   "University of South Carolina - Columbia",
+   "University of South Carolina - Columbia",
+   "University of South Carolina"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04gcegc37",
+  "keys": [
+   "cwur:china-university-of-geosciences-(wuhan)",
+   "cwur:china-university-of-geosciences-wuhan",
+   "cwur:china-university-of-geosciences"
+  ],
+  "names": [
+   "China University of Geosciences (Wuhan)",
+   "China University of Geosciences (Wuhan)",
+   "China University of Geosciences"
+  ],
+  "years": [
+   [
+    2015,
+    2016,
+    2017,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03sd35x91",
+  "keys": [
+   "cwur:nanjing-tech-university",
+   "cwur:nanjing-university-of-technology"
+  ],
+  "names": [
+   "Nanjing Tech University",
+   "Nanjing University of Technology"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "033eqas34",
+  "keys": [
+   "cwur:justus-liebig-university-giessen",
+   "cwur:university-of-giessen"
+  ],
+  "names": [
+   "Justus Liebig University Giessen",
+   "University of Giessen"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "027ynra39",
+  "keys": [
+   "cwur:university-of-bari",
+   "cwur:university-of-bari-aldo-moro"
+  ],
+  "names": [
+   "University of Bari",
+   "University of Bari Aldo Moro"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "047ybhc09",
+  "keys": [
+   "cwur:city-st-george's,-university-of-london",
+   "cwur:city,-university-of-london",
+   "cwur:city-university-of-london"
+  ],
+  "names": [
+   "City St George's, University of London",
+   "City, University of London",
+   "City, University of London"
+  ],
+  "years": [
+   [
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00987cb86",
+  "keys": [
+   "cwur:sao-paulo-state-university",
+   "cwur:são-paulo-state-university"
+  ],
+  "names": [
+   "São Paulo State University",
+   "São Paulo State University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04d836q62",
+  "keys": [
+   "cwur:vienna-university-of-technology",
+   "cwur:tu-wien"
+  ],
+  "names": [
+   "Vienna University of Technology",
+   "TU Wien"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03t52dk35",
+  "keys": [
+   "cwur:western-sydney-university",
+   "cwur:university-of-western-sydney"
+  ],
+  "names": [
+   "Western Sydney University",
+   "University of Western Sydney"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0405mnx93",
+  "keys": [
+   "cwur:texas-tech-university",
+   "cwur:texas-tech-university-(ttu)"
+  ],
+  "names": [
+   "Texas Tech University",
+   "Texas Tech University (TTU)"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00v408z34",
+  "keys": [
+   "cwur:china-medical-university,-taiwan",
+   "cwur:china-medical-university-taiwan",
+   "cwur:china-medical-university-(taiwan)"
+  ],
+  "names": [
+   "China Medical University, Taiwan",
+   "China Medical University, Taiwan",
+   "China Medical University (Taiwan)"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "012zs8222",
+  "keys": [
+   "cwur:university-at-albany,-suny",
+   "cwur:university-at-albany-suny"
+  ],
+  "names": [
+   "University at Albany, SUNY",
+   "University at Albany, SUNY"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01jsq2704",
+  "keys": [
+   "cwur:eotvos-lorand-university",
+   "cwur:eötvös-loránd-university"
+  ],
+  "names": [
+   "Eötvös Loránd University",
+   "Eötvös Loránd University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01xt2dr21",
+  "keys": [
+   "cwur:china-university-of-mining-and-technology-(xuzhou)",
+   "cwur:china-university-of-mining-and-technology-xuzhou",
+   "cwur:china-university-of-mining-and-technology"
+  ],
+  "names": [
+   "China University of Mining and Technology (Xuzhou)",
+   "China University of Mining and Technology (Xuzhou)",
+   "China University of Mining and Technology"
+  ],
+  "years": [
+   [
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03xrrjk67",
+  "keys": [
+   "cwur:university-of-alabama---tuscaloosa",
+   "cwur:university-of-alabama-tuscaloosa"
+  ],
+  "names": [
+   "University of Alabama - Tuscaloosa",
+   "University of Alabama - Tuscaloosa"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04q6c7p66",
+  "keys": [
+   "cwur:china-university-of-geosciences,-beijing",
+   "cwur:china-university-of-geosciences-beijing",
+   "cwur:china-university-of-geosciences-(beijing)"
+  ],
+  "names": [
+   "China University of Geosciences, Beijing",
+   "China University of Geosciences, Beijing",
+   "China University of Geosciences (Beijing)"
+  ],
+  "years": [
+   [
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00wge5k78",
+  "keys": [
+   "cwur:university-of-tromsø-–-the-arctic-university-of-norway",
+   "cwur:university-of-troms-the-arctic-university-of-norway",
+   "cwur:university-of-tromso---the-arctic-university-of-norway"
+  ],
+  "names": [
+   "University of Tromsø – The Arctic University of Norway",
+   "University of Tromsø – The Arctic University of Norway",
+   "University of Tromsø - The Arctic University of Norway"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0304hq317",
+  "keys": [
+   "cwur:leibniz-university-hannover",
+   "cwur:university-of-hanover"
+  ],
+  "names": [
+   "Leibniz University Hannover",
+   "University of Hanover"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05gbn2817",
+  "keys": [
+   "cwur:china-university-of-petroleum-(east-china)",
+   "cwur:china-university-of-petroleum-east-china"
+  ],
+  "names": [
+   "China University of Petroleum (East China)",
+   "China University of Petroleum (East China)"
+  ],
+  "years": [
+   [
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04zmssz18",
+  "keys": [
+   "cwur:ecole-normale-superieure-de-lyon",
+   "cwur:école-normale-supérieure-de-lyon"
+  ],
+  "names": [
+   "École normale supérieure de Lyon",
+   "École normale supérieure de Lyon"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05n911h24",
+  "keys": [
+   "cwur:technical-university-of-darmstadt",
+   "cwur:tu-darmstadt"
+  ],
+  "names": [
+   "Technical University of Darmstadt",
+   "TU Darmstadt"
+  ],
+  "years": [
+   [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03n6nwv02",
+  "keys": [
+   "cwur:polytechnic-university-of-madrid",
+   "cwur:technical-university-of-madrid"
+  ],
+  "names": [
+   "Polytechnic University of Madrid",
+   "Technical University of Madrid"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01g9vbr38",
+  "keys": [
+   "cwur:oklahoma-state-university",
+   "cwur:oklahoma-state-university-stillwater"
+  ],
+  "names": [
+   "Oklahoma State University",
+   "Oklahoma State University–Stillwater"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01k97gp34",
+  "keys": [
+   "cwur:technical-university-of-dortmund",
+   "cwur:tu-dortmund"
+  ],
+  "names": [
+   "Technical University of Dortmund",
+   "TU Dortmund"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2020
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03pt86f80",
+  "keys": [
+   "cwur:medical-university-of-innsbruck",
+   "cwur:innsbruck-medical-university"
+  ],
+  "names": [
+   "Medical University of Innsbruck",
+   "Innsbruck Medical University"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05jbt9m15",
+  "keys": [
+   "cwur:university-of-arkansas---fayetteville",
+   "cwur:university-of-arkansas-fayetteville"
+  ],
+  "names": [
+   "University of Arkansas - Fayetteville",
+   "University of Arkansas - Fayetteville"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02k5swt12",
+  "keys": [
+   "cwur:federal-university-of-sao-paulo",
+   "cwur:federal-university-of-são-paulo"
+  ],
+  "names": [
+   "Federal University of São Paulo",
+   "Federal University of São Paulo"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0561a3s31",
+  "keys": [
+   "cwur:university-of-st.gallen",
+   "cwur:university-of-st-gallen",
+   "cwur:university-of-st.-gallen"
+  ],
+  "names": [
+   "University of St.Gallen",
+   "University of St.Gallen",
+   "University of St. Gallen"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05w21nn13",
+  "keys": [
+   "cwur:army-medical-university",
+   "cwur:third-military-medical-university"
+  ],
+  "names": [
+   "Army Medical University",
+   "Third Military Medical University"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00bas1c41",
+  "keys": [
+   "cwur:agh-university-of-krakow",
+   "cwur:agh-university-of-science-and-technology"
+  ],
+  "names": [
+   "AGH University of Krakow",
+   "AGH University of Science and Technology"
+  ],
+  "years": [
+   [
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04g2vpn86",
+  "keys": [
+   "cwur:royal-holloway,-university-of-london",
+   "cwur:royal-holloway-university-of-london"
+  ],
+  "names": [
+   "Royal Holloway, University of London",
+   "Royal Holloway, University of London"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00nqqvk19",
+  "keys": [
+   "cwur:comsats-university-islamabad",
+   "cwur:comsats-institute-of-information-technology"
+  ],
+  "names": [
+   "COMSATS University Islamabad",
+   "COMSATS Institute of Information Technology"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03aydme10",
+  "keys": [
+   "cwur:scuola-normale-superiore-di-pisa",
+   "cwur:scuola-normale-superiore"
+  ],
+  "names": [
+   "Scuola Normale Superiore di Pisa",
+   "Scuola Normale Superiore"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05jb9pq57",
+  "keys": [
+   "cwur:shandong-first-medical-university",
+   "cwur:shandong-first-medical-university-and-shandong-academy-of-medical-sciences",
+   "cwur:shandong-first-medical-university-&-shandong-academy-of-medical-sciences"
+  ],
+  "names": [
+   "Shandong First Medical University",
+   "Shandong First Medical University & Shandong Academy of Medical Sciences",
+   "Shandong First Medical University & Shandong Academy of Medical Sciences"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04qxnmv42",
+  "keys": [
+   "cwur:palacky-university-olomouc",
+   "cwur:palacký-university-olomouc",
+   "cwur:palacky-university,-olomouc"
+  ],
+  "names": [
+   "Palacký University Olomouc",
+   "Palacký University Olomouc",
+   "Palacký University, Olomouc"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05n3dz165",
+  "keys": [
+   "cwur:university-of-jyvaskyla",
+   "cwur:university-of-jyväskylä"
+  ],
+  "names": [
+   "University of Jyväskylä",
+   "University of Jyväskylä"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05q92br09",
+  "keys": [
+   "cwur:jeonbuk-national-university",
+   "cwur:chonbuk-national-university"
+  ],
+  "names": [
+   "Jeonbuk National University",
+   "Chonbuk National University"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04gzb2213",
+  "keys": [
+   "cwur:delhi-university",
+   "cwur:university-of-delhi"
+  ],
+  "names": [
+   "Delhi University",
+   "University of Delhi"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02kqnpp86",
+  "keys": [
+   "cwur:university-of-campania-luigi-vanvitelli",
+   "cwur:second-university-of-naples"
+  ],
+  "names": [
+   "University of Campania Luigi Vanvitelli",
+   "Second University of Naples"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00ms48f15",
+  "keys": [
+   "cwur:air-force-medical-university",
+   "cwur:fourth-military-medical-university"
+  ],
+  "names": [
+   "Air Force Medical University",
+   "Fourth Military Medical University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "036b2ww28",
+  "keys": [
+   "cwur:university-of-malaga",
+   "cwur:university-of-málaga"
+  ],
+  "names": [
+   "University of Málaga",
+   "University of Málaga"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "016tfm930",
+  "keys": [
+   "cwur:university-of-texas-medical-branch",
+   "cwur:university-of-texas-medical-branch-at-galveston"
+  ],
+  "names": [
+   "University of Texas Medical Branch",
+   "University of Texas Medical Branch at Galveston"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "053rcsq61",
+  "keys": [
+   "cwur:academy-of-scientific-&-innovative-research",
+   "cwur:academy-of-scientific-and-innovative-research"
+  ],
+  "names": [
+   "Academy of Scientific & Innovative Research",
+   "Academy of Scientific & Innovative Research"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01keh0577",
+  "keys": [
+   "cwur:university-of-nevada,-reno",
+   "cwur:university-of-nevada-reno"
+  ],
+  "names": [
+   "University of Nevada, Reno",
+   "University of Nevada, Reno"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "031q21x57",
+  "keys": [
+   "cwur:university-of-wisconsin–milwaukee",
+   "cwur:university-of-wisconsin-milwaukee"
+  ],
+  "names": [
+   "University of Wisconsin–Milwaukee",
+   "University of Wisconsin–Milwaukee"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03bea9k73",
+  "keys": [
+   "cwur:university-of-galway",
+   "cwur:national-university-of-ireland,-galway",
+   "cwur:nui-galway"
+  ],
+  "names": [
+   "University of Galway",
+   "National University of Ireland, Galway",
+   "NUI Galway"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   [
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "002rjbv21",
+  "keys": [
+   "cwur:university-of-quebec-at-montreal",
+   "cwur:university-of-québec-at-montreal"
+  ],
+  "names": [
+   "University of Québec at Montreal",
+   "University of Québec at Montreal"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01w0d5g70",
+  "keys": [
+   "cwur:university-of-missouri-kansas-city",
+   "cwur:university-of-missouri–kansas-city"
+  ],
+  "names": [
+   "University of Missouri-Kansas City",
+   "University of Missouri–Kansas City"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04387x656",
+  "keys": [
+   "cwur:university-of-eastern-piedmont",
+   "cwur:university-of-eastern-piedmont-amedeo-avogadro"
+  ],
+  "names": [
+   "University of Eastern Piedmont",
+   "University of Eastern Piedmont \"Amedeo Avogadro\""
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03hsf0573",
+  "keys": [
+   "cwur:college-of-william-&-mary",
+   "cwur:college-of-william-and-mary"
+  ],
+  "names": [
+   "College of William & Mary",
+   "College of William & Mary"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0587ef340",
+  "keys": [
+   "cwur:comenius-university-bratislava",
+   "cwur:comenius-university-in-bratislava"
+  ],
+  "names": [
+   "Comenius University Bratislava",
+   "Comenius University in Bratislava"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01adr0w49",
+  "keys": [
+   "cwur:university-of-maine",
+   "cwur:university-of-maine,-orono"
+  ],
+  "names": [
+   "University of Maine",
+   "University of Maine, Orono"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2018,
+    2019,
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05kytsw45",
+  "keys": [
+   "cwur:orebro-university",
+   "cwur:örebro-university"
+  ],
+  "names": [
+   "Örebro University",
+   "Örebro University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "050jn9y42",
+  "keys": [
+   "cwur:institut-national-des-sciences-appliquees-de-lyon",
+   "cwur:institut-national-des-sciences-appliquées-de-lyon",
+   "cwur:insa-lyon"
+  ],
+  "names": [
+   "Institut national des sciences appliquées de Lyon",
+   "Institut national des sciences appliquées de Lyon",
+   "INSA Lyon"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   [
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "057ff4y42",
+  "keys": [
+   "cwur:boku-university",
+   "cwur:university-of-natural-resources-and-life-sciences,-vienna",
+   "cwur:university-of-natural-resources-and-life-sciences-vienna"
+  ],
+  "names": [
+   "BOKU University",
+   "University of Natural Resources and Life Sciences, Vienna",
+   "University of Natural Resources and Life Sciences, Vienna"
+  ],
+  "years": [
+   [
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05mxya461",
+  "keys": [
+   "cwur:chang'an-university",
+   "cwur:chang-an-university"
+  ],
+  "names": [
+   "Chang'an University",
+   "Chang'an University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04pmn0e78",
+  "keys": [
+   "cwur:university-of-alcala",
+   "cwur:university-of-alcalá"
+  ],
+  "names": [
+   "University of Alcalá",
+   "University of Alcalá"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02rgb2k63",
+  "keys": [
+   "cwur:university-of-science,-malaysia",
+   "cwur:university-of-science-malaysia"
+  ],
+  "names": [
+   "University of Science, Malaysia",
+   "University of Science, Malaysia"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03z9tma90",
+  "keys": [
+   "cwur:boğazici-university",
+   "cwur:bogazici-university",
+   "cwur:boğaziçi-university"
+  ],
+  "names": [
+   "Boğaziçi University",
+   "Boğaziçi University",
+   "Boğaziçi University"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05syd6y78",
+  "keys": [
+   "cwur:federal-university-of-parana",
+   "cwur:federal-university-of-paraná"
+  ],
+  "names": [
+   "Federal University of Paraná",
+   "Federal University of Paraná"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00bw8d226",
+  "keys": [
+   "cwur:national-university-of-malaysia-(ukm)",
+   "cwur:national-university-of-malaysia-ukm"
+  ],
+  "names": [
+   "National University of Malaysia (UKM)",
+   "National University of Malaysia (UKM)"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "012mef835",
+  "keys": [
+   "cwur:augusta-university",
+   "cwur:georgia-regents-university"
+  ],
+  "names": [
+   "Augusta University",
+   "Georgia Regents University"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00t3r8h32",
+  "keys": [
+   "cwur:university-of-lubeck",
+   "cwur:university-of-lübeck"
+  ],
+  "names": [
+   "University of Lübeck",
+   "University of Lübeck"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01n78t774",
+  "keys": [
+   "cwur:henryk-niewodniczański-institute-of-nuclear-physics",
+   "cwur:henryk-niewodniczanski-institute-of-nuclear-physics"
+  ],
+  "names": [
+   "Henryk Niewodniczański Institute of Nuclear Physics",
+   "Henryk Niewodniczański Institute of Nuclear Physics"
+  ],
+  "years": [
+   [
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "033p9g875",
+  "keys": [
+   "cwur:toulouse-inp",
+   "cwur:national-polytechnic-institute-of-toulouse"
+  ],
+  "names": [
+   "Toulouse INP",
+   "National Polytechnic Institute of Toulouse"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0406gha72",
+  "keys": [
+   "cwur:university-of-nevada,-las-vegas",
+   "cwur:university-of-nevada-las-vegas"
+  ],
+  "names": [
+   "University of Nevada, Las Vegas",
+   "University of Nevada, Las Vegas"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02qskvh78",
+  "keys": [
+   "cwur:university-of-maryland,-baltimore-county",
+   "cwur:university-of-maryland-baltimore-county"
+  ],
+  "names": [
+   "University of Maryland, Baltimore County",
+   "University of Maryland, Baltimore County"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02mb95055",
+  "keys": [
+   "cwur:birkbeck,-university-of-london",
+   "cwur:birkbeck-university-of-london"
+  ],
+  "names": [
+   "Birkbeck, University of London",
+   "Birkbeck, University of London"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05r78ng12",
+  "keys": [
+   "cwur:university-of-castilla–la-mancha",
+   "cwur:university-of-castilla-la-mancha"
+  ],
+  "names": [
+   "University of Castilla–La Mancha",
+   "University of Castilla–La Mancha"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "010nsgg66",
+  "keys": [
+   "cwur:technical-university-of-braunschweig",
+   "cwur:braunschweig-university-of-technology"
+  ],
+  "names": [
+   "Technical University of Braunschweig",
+   "Braunschweig University of Technology"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02xfp8v59",
+  "keys": [
+   "cwur:university-of-brasilia",
+   "cwur:university-of-brasília"
+  ],
+  "names": [
+   "University of Brasília",
+   "University of Brasília"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00d9ah105",
+  "keys": [
+   "cwur:university-of-california,-merced",
+   "cwur:university-of-california-merced"
+  ],
+  "names": [
+   "University of California, Merced",
+   "University of California, Merced"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "056tb7j80",
+  "keys": [
+   "cwur:national-university-of-cordoba",
+   "cwur:national-university-of-córdoba"
+  ],
+  "names": [
+   "National University of Córdoba",
+   "National University of Córdoba"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01x441g73",
+  "keys": [
+   "cwur:centrale-lille-institut",
+   "cwur:école-centrale-de-lille"
+  ],
+  "names": [
+   "Centrale Lille Institut",
+   "École centrale de Lille"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0041qmd21",
+  "keys": [
+   "cwur:suny-downstate-health-sciences-university",
+   "cwur:suny-downstate-medical-center"
+  ],
+  "names": [
+   "SUNY Downstate Health Sciences University",
+   "SUNY Downstate Medical Center"
+  ],
+  "years": [
+   [
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00xsr9m91",
+  "keys": [
+   "cwur:tiangong-university",
+   "cwur:tianjin-polytechnic-university"
+  ],
+  "names": [
+   "Tiangong University",
+   "Tianjin Polytechnic University"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "033n9gh91",
+  "keys": [
+   "cwur:carl-von-ossietzky-university-of-oldenburg",
+   "cwur:university-of-oldenburg"
+  ],
+  "names": [
+   "Carl von Ossietzky University of Oldenburg",
+   "University of Oldenburg"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04g6bbq64",
+  "keys": [
+   "cwur:adam-mickiewicz-university-in-poznań",
+   "cwur:adam-mickiewicz-university-in-poznan"
+  ],
+  "names": [
+   "Adam Mickiewicz University in Poznań",
+   "Adam Mickiewicz University in Poznań"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05g13zd79",
+  "keys": [
+   "cwur:toronto-metropolitan-university",
+   "cwur:ryerson-university"
+  ],
+  "names": [
+   "Toronto Metropolitan University",
+   "Ryerson University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "026w31v75",
+  "keys": [
+   "cwur:university-of-technology,-malaysia",
+   "cwur:university-of-technology-malaysia"
+  ],
+  "names": [
+   "University of Technology, Malaysia",
+   "University of Technology, Malaysia"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0460jpj73",
+  "keys": [
+   "cwur:university-of-concepcion",
+   "cwur:university-of-concepción"
+  ],
+  "names": [
+   "University of Concepción",
+   "University of Concepción"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01evzkn27",
+  "keys": [
+   "cwur:getulio-vargas-foundation",
+   "cwur:getúlio-vargas-foundation"
+  ],
+  "names": [
+   "Getúlio Vargas Foundation",
+   "Getúlio Vargas Foundation"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02vj4rn06",
+  "keys": [
+   "cwur:zhejiang-a&f-university",
+   "cwur:zhejiang-a-and-f-university"
+  ],
+  "names": [
+   "Zhejiang A&F University",
+   "Zhejiang A&F University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01j9p1r26",
+  "keys": [
+   "cwur:university-of-l'aquila",
+   "cwur:university-of-l-aquila"
+  ],
+  "names": [
+   "University of L'Aquila",
+   "University of L'Aquila"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "038avdt50",
+  "keys": [
+   "cwur:xi'an-university-of-technology",
+   "cwur:xi-an-university-of-technology"
+  ],
+  "names": [
+   "Xi'an University of Technology",
+   "Xi'an University of Technology"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05ezss144",
+  "keys": [
+   "cwur:duy-tan-university",
+   "cwur:duy-tân-university"
+  ],
+  "names": [
+   "Duy Tân University",
+   "Duy Tân University"
+  ],
+  "years": [
+   [
+    2019,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00yae6e25",
+  "keys": [
+   "cwur:university-of-wrocław",
+   "cwur:university-of-wroc-aw",
+   "cwur:university-of-wroclaw"
+  ],
+  "names": [
+   "University of Wrocław",
+   "University of Wrocław",
+   "University of Wrocław"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02x91aj62",
+  "keys": [
+   "cwur:peter-the-great-st.-petersburg-polytechnic-university",
+   "cwur:peter-the-great-st-petersburg-polytechnic-university"
+  ],
+  "names": [
+   "Peter the Great St. Petersburg Polytechnic University",
+   "Peter the Great St. Petersburg Polytechnic University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "044vy1d05",
+  "keys": [
+   "cwur:tokushima-university",
+   "cwur:university-of-tokushima"
+  ],
+  "names": [
+   "Tokushima University",
+   "University of Tokushima"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02rmd1t30",
+  "keys": [
+   "cwur:babeș-bolyai-university",
+   "cwur:babes-bolyai-university"
+  ],
+  "names": [
+   "Babeș-Bolyai University",
+   "Babeș-Bolyai University"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2015,
+    2016,
+    2017,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00qdc6m37",
+  "keys": [
+   "cwur:federal-university-of-sao-carlos",
+   "cwur:federal-university-of-são-carlos"
+  ],
+  "names": [
+   "Federal University of São Carlos",
+   "Federal University of São Carlos"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01qckj285",
+  "keys": [
+   "cwur:university-of-a-coruna",
+   "cwur:university-of-a-coruña"
+  ],
+  "names": [
+   "University of A Coruña",
+   "University of A Coruña"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "052r2xn60",
+  "keys": [
+   "cwur:johannes-kepler-university-linz",
+   "cwur:johannes-kepler-university-of-linz"
+  ],
+  "names": [
+   "Johannes Kepler University Linz",
+   "Johannes Kepler University of Linz"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00jzwgz36",
+  "keys": [
+   "cwur:koc-university",
+   "cwur:koç-university"
+  ],
+  "names": [
+   "Koç University",
+   "Koç University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03srtnf24",
+  "keys": [
+   "cwur:federal-university-of-ceara",
+   "cwur:federal-university-of-ceará"
+  ],
+  "names": [
+   "Federal University of Ceará",
+   "Federal University of Ceará"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00qjgza05",
+  "keys": [
+   "cwur:gabriele-d’annunzio-university",
+   "cwur:gabriele-d-annunzio-university"
+  ],
+  "names": [
+   "Gabriele d’Annunzio University",
+   "Gabriele d’Annunzio University"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "014zrew76",
+  "keys": [
+   "cwur:university-of-orleans",
+   "cwur:university-of-orléans"
+  ],
+  "names": [
+   "University of Orléans",
+   "University of Orléans"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0409dgb37",
+  "keys": [
+   "cwur:federal-university-of-vicosa",
+   "cwur:federal-university-of-viçosa"
+  ],
+  "names": [
+   "Federal University of Viçosa",
+   "Federal University of Viçosa"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04v2j2k71",
+  "keys": [
+   "cwur:xi'an-university-of-architecture-and-technology",
+   "cwur:xi-an-university-of-architecture-and-technology"
+  ],
+  "names": [
+   "Xi'an University of Architecture and Technology",
+   "Xi'an University of Architecture and Technology"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05510vn56",
+  "keys": [
+   "cwur:federico-santa-maria-technical-university",
+   "cwur:federico-santa-maría-technical-university"
+  ],
+  "names": [
+   "Federico Santa María Technical University",
+   "Federico Santa María Technical University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0102mm775",
+  "keys": [
+   "cwur:nicolaus-copernicus-university",
+   "cwur:nicolaus-copernicus-university-in-toruń",
+   "cwur:nicolaus-copernicus-university-in-torun"
+  ],
+  "names": [
+   "Nicolaus Copernicus University",
+   "Nicolaus Copernicus University in Toruń",
+   "Nicolaus Copernicus University in Toruń"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "016st3p78",
+  "keys": [
+   "cwur:lulea-university-of-technology",
+   "cwur:luleå-university-of-technology"
+  ],
+  "names": [
+   "Luleå University of Technology",
+   "Luleå University of Technology"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "052411t69",
+  "keys": [
+   "cwur:courtauld-institute-of-art",
+   "cwur:courtauld-institute-of-art-"
+  ],
+  "names": [
+   "Courtauld Institute of Art",
+   "Courtauld Institute of Art"
+  ],
+  "years": [
+   [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2020
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01azzms13",
+  "keys": [
+   "cwur:miguel-hernandez-university-of-elche",
+   "cwur:miguel-hernández-university-of-elche"
+  ],
+  "names": [
+   "Miguel Hernández University of Elche",
+   "Miguel Hernández University of Elche"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "008fyn775",
+  "keys": [
+   "cwur:wrocław-university-of-science-and-technology",
+   "cwur:wroc-aw-university-of-science-and-technology"
+  ],
+  "names": [
+   "Wrocław University of Science and Technology",
+   "Wrocław University of Science and Technology"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "028qa3n13",
+  "keys": [
+   "cwur:indian-institute-of-science-education-and-research,-pune",
+   "cwur:indian-institute-of-science-education-and-research-pune"
+  ],
+  "names": [
+   "Indian Institute of Science Education and Research, Pune",
+   "Indian Institute of Science Education and Research, Pune"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04mxxkb11",
+  "keys": [
+   "cwur:university-of-cadiz",
+   "cwur:university-of-cádiz"
+  ],
+  "names": [
+   "University of Cádiz",
+   "University of Cádiz"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01qq57711",
+  "keys": [
+   "cwur:andres-bello-university",
+   "cwur:andrés-bello-university"
+  ],
+  "names": [
+   "Andrés Bello University",
+   "Andrés Bello University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "040kfrw16",
+  "keys": [
+   "cwur:suny-upstate-medical-university",
+   "cwur:state-university-of-new-york-upstate-medical-university"
+  ],
+  "names": [
+   "SUNY Upstate Medical University",
+   "State University of New York Upstate Medical University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05wxkj555",
+  "keys": [
+   "cwur:cukurova-university",
+   "cwur:çukurova-university"
+  ],
+  "names": [
+   "Çukurova University",
+   "Çukurova University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "019sbgd69",
+  "keys": [
+   "cwur:medical-university-of-gdańsk",
+   "cwur:medical-university-of-gdansk"
+  ],
+  "names": [
+   "Medical University of Gdańsk",
+   "Medical University of Gdańsk"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01dzn5f42",
+  "keys": [
+   "cwur:istanbul-university-cerrahpaşa",
+   "cwur:istanbul-university-cerrahpasa"
+  ],
+  "names": [
+   "Istanbul University-Cerrahpaşa",
+   "Istanbul University-Cerrahpaşa"
+  ],
+  "years": [
+   [
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0039d5757",
+  "keys": [
+   "cwur:federal-university-of-goias",
+   "cwur:federal-university-of-goiás"
+  ],
+  "names": [
+   "Federal University of Goiás",
+   "Federal University of Goiás"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04r659a56",
+  "keys": [
+   "cwur:university-of-new-england,-australia",
+   "cwur:university-of-new-england-australia",
+   "cwur:university-of-new-england-(australia)"
+  ],
+  "names": [
+   "University of New England, Australia",
+   "University of New England, Australia",
+   "University of New England (Australia)"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "029pk6x14",
+  "keys": [
+   "cwur:abo-akademi-university",
+   "cwur:åbo-akademi-university"
+  ],
+  "names": [
+   "Åbo Akademi University",
+   "Åbo Akademi University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "046fkpt18",
+  "keys": [
+   "cwur:xi'an-university-of-science-and-technology",
+   "cwur:xi-an-university-of-science-and-technology"
+  ],
+  "names": [
+   "Xi'an University of Science and Technology",
+   "Xi'an University of Science and Technology"
+  ],
+  "years": [
+   [
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02nwg5t34",
+  "keys": [
+   "cwur:university-of-the-west-of-england,-bristol",
+   "cwur:university-of-the-west-of-england-bristol"
+  ],
+  "names": [
+   "University of the West of England, Bristol",
+   "University of the West of England, Bristol"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "025602r80",
+  "keys": [
+   "cwur:sant'anna-school-of-advanced-studies",
+   "cwur:sant-anna-school-of-advanced-studies"
+  ],
+  "names": [
+   "Sant'Anna School of Advanced Studies",
+   "Sant'Anna School of Advanced Studies"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0547yzj13",
+  "keys": [
+   "cwur:yıldız-technical-university",
+   "cwur:y-ld-z-technical-university"
+  ],
+  "names": [
+   "Yıldız Technical University",
+   "Yıldız Technical University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03sgyqj04",
+  "keys": [
+   "cwur:ecole-nationale-superieure-de-chimie-de-montpellier",
+   "cwur:école-nationale-supérieure-de-chimie-de-montpellier"
+  ],
+  "names": [
+   "École nationale supérieure de chimie de Montpellier",
+   "École nationale supérieure de chimie de Montpellier"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00dbd8b73",
+  "keys": [
+   "cwur:dokuz-eylul-university",
+   "cwur:dokuz-eylül-university"
+  ],
+  "names": [
+   "Dokuz Eylül University",
+   "Dokuz Eylül University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03kjjhe36",
+  "keys": [
+   "cwur:tokyo-women's-medical-university",
+   "cwur:tokyo-women-s-medical-university"
+  ],
+  "names": [
+   "Tokyo Women's Medical University",
+   "Tokyo Women's Medical University"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02wnmk332",
+  "keys": [
+   "cwur:brazilian-center-for-research-in-physics-(cbpf)",
+   "cwur:brazilian-center-for-research-in-physics-cbpf"
+  ],
+  "names": [
+   "Brazilian Center for Research in Physics (CBPF)",
+   "Brazilian Center for Research in Physics (CBPF)"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02jmfj006",
+  "keys": [
+   "cwur:vietnam-national-university,-hanoi",
+   "cwur:vietnam-national-university-hanoi"
+  ],
+  "names": [
+   "Vietnam National University, Hanoi",
+   "Vietnam National University, Hanoi"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "011dv8m48",
+  "keys": [
+   "cwur:university-of-gdańsk",
+   "cwur:university-of-gdansk"
+  ],
+  "names": [
+   "University of Gdańsk",
+   "University of Gdańsk"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "001p3jz28",
+  "keys": [
+   "cwur:birla-institute-of-technology-and-science,-pilani",
+   "cwur:birla-institute-of-technology-and-science-pilani"
+  ],
+  "names": [
+   "Birla Institute of Technology and Science, Pilani",
+   "Birla Institute of Technology and Science, Pilani"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "037b5pv06",
+  "keys": [
+   "cwur:university-of-pecs",
+   "cwur:university-of-pécs"
+  ],
+  "names": [
+   "University of Pécs",
+   "University of Pécs"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05ggn0a85",
+  "keys": [
+   "cwur:university-of-chemistry-and-technology,-prague",
+   "cwur:university-of-chemistry-and-technology-prague"
+  ],
+  "names": [
+   "University of Chemistry and Technology, Prague",
+   "University of Chemistry and Technology, Prague"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02dn9h927",
+  "keys": [
+   "cwur:peoples'-friendship-university-of-russia",
+   "cwur:peoples-friendship-university-of-russia"
+  ],
+  "names": [
+   "Peoples' Friendship University of Russia",
+   "Peoples' Friendship University of Russia"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04yzxz566",
+  "keys": [
+   "cwur:ca'-foscari-university-of-venice",
+   "cwur:ca-foscari-university-of-venice"
+  ],
+  "names": [
+   "Ca' Foscari University of Venice",
+   "Ca' Foscari University of Venice"
+  ],
+  "years": [
+   [
+    2016,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0122p5f64",
+  "keys": [
+   "cwur:university-of-jaen",
+   "cwur:university-of-jaén"
+  ],
+  "names": [
+   "University of Jaén",
+   "University of Jaén"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "006x4sc24",
+  "keys": [
+   "cwur:gdańsk-university-of-technology",
+   "cwur:gdansk-university-of-technology"
+  ],
+  "names": [
+   "Gdańsk University of Technology",
+   "Gdańsk University of Technology"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05sxf4h28",
+  "keys": [
+   "cwur:federal-university-of-espirito-santo",
+   "cwur:federal-university-of-espírito-santo"
+  ],
+  "names": [
+   "Federal University of Espírito Santo",
+   "Federal University of Espírito Santo"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "047yk3s18",
+  "keys": [
+   "cwur:catholic-university-of-america",
+   "cwur:the-catholic-university-of-america"
+  ],
+  "names": [
+   "Catholic University of America",
+   "The Catholic University of America"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04x3wvr31",
+  "keys": [
+   "cwur:federal-university-of-uberlandia",
+   "cwur:federal-university-of-uberlândia"
+  ],
+  "names": [
+   "Federal University of Uberlândia",
+   "Federal University of Uberlândia"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00p9vpz11",
+  "keys": [
+   "cwur:federal-university-of-paraiba",
+   "cwur:federal-university-of-paraíba"
+  ],
+  "names": [
+   "Federal University of Paraíba",
+   "Federal University of Paraíba"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03q9sr818",
+  "keys": [
+   "cwur:federal-university-of-para",
+   "cwur:federal-university-of-pará"
+  ],
+  "names": [
+   "Federal University of Pará",
+   "Federal University of Pará"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01kh5gc44",
+  "keys": [
+   "cwur:indian-institute-of-technology-(bhu)-varanasi",
+   "cwur:indian-institute-of-technology-bhu-varanasi"
+  ],
+  "names": [
+   "Indian Institute of Technology (BHU) Varanasi",
+   "Indian Institute of Technology (BHU) Varanasi"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0175hh227",
+  "keys": [
+   "cwur:conservatoire-national-des-arts-et-metiers",
+   "cwur:conservatoire-national-des-arts-et-métiers"
+  ],
+  "names": [
+   "Conservatoire national des arts et métiers",
+   "Conservatoire national des arts et métiers"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0433abe34",
+  "keys": [
+   "cwur:k.-n.-toosi-university-of-technology",
+   "cwur:k-n-toosi-university-of-technology"
+  ],
+  "names": [
+   "K. N. Toosi University of Technology",
+   "K. N. Toosi University of Technology"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00djv2c17",
+  "keys": [
+   "cwur:indian-institute-of-science-education-and-research,-kolkata",
+   "cwur:indian-institute-of-science-education-and-research-kolkata"
+  ],
+  "names": [
+   "Indian Institute of Science Education and Research, Kolkata",
+   "Indian Institute of Science Education and Research, Kolkata"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03zmrmn05",
+  "keys": [
+   "cwur:xi'an-jiaotong-liverpool-university",
+   "cwur:xi-an-jiaotong-liverpool-university"
+  ],
+  "names": [
+   "Xi'an Jiaotong-Liverpool University",
+   "Xi'an Jiaotong-Liverpool University"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01cg9ws23",
+  "keys": [
+   "cwur:transilvania-university-of-brașov",
+   "cwur:transilvania-university-of-brasov"
+  ],
+  "names": [
+   "Transilvania University of Brașov",
+   "Transilvania University of Brașov"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03d7sax13",
+  "keys": [
+   "cwur:south-central-minzu-university",
+   "cwur:south-central-university-for-nationalities"
+  ],
+  "names": [
+   "South-Central Minzu University",
+   "South Central University for Nationalities"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01w6qp003",
+  "keys": [
+   "cwur:university-of-veterinary-medicine,-vienna",
+   "cwur:university-of-veterinary-medicine-vienna"
+  ],
+  "names": [
+   "University of Veterinary Medicine, Vienna",
+   "University of Veterinary Medicine, Vienna"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05bn3m307",
+  "keys": [
+   "cwur:university-of-technology-of-belfort-montbeliard",
+   "cwur:university-of-technology-of-belfort-montbéliard"
+  ],
+  "names": [
+   "University of Technology of Belfort-Montbéliard",
+   "University of Technology of Belfort-Montbéliard"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "011gmn932",
+  "keys": [
+   "cwur:national-institute-of-technology,-rourkela",
+   "cwur:national-institute-of-technology-rourkela"
+  ],
+  "names": [
+   "National Institute of Technology, Rourkela",
+   "National Institute of Technology, Rourkela"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03je5c526",
+  "keys": [
+   "cwur:ataturk-university",
+   "cwur:atatürk-university"
+  ],
+  "names": [
+   "Atatürk University",
+   "Atatürk University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04k031t90",
+  "keys": [
+   "cwur:ecole-nationale-veterinaire-d'alfort",
+   "cwur:ecole-nationale-veterinaire-d-alfort",
+   "cwur:école-nationale-vétérinaire-d'alfort"
+  ],
+  "names": [
+   "École nationale vétérinaire d'Alfort",
+   "École nationale vétérinaire d'Alfort",
+   "École nationale vétérinaire d'Alfort"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00waaqh38",
+  "keys": [
+   "cwur:vietnam-national-university,-ho-chi-minh-city",
+   "cwur:vietnam-national-university-ho-chi-minh-city"
+  ],
+  "names": [
+   "Vietnam National University, Ho Chi Minh City",
+   "Vietnam National University, Ho Chi Minh City"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "022zbs961",
+  "keys": [
+   "cwur:university-of-yaounde-i",
+   "cwur:university-of-yaoundé-i"
+  ],
+  "names": [
+   "University of Yaoundé I",
+   "University of Yaoundé I"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02tzt0b78",
+  "keys": [
+   "cwur:university-of-leon",
+   "cwur:university-of-león"
+  ],
+  "names": [
+   "University of León",
+   "University of León"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "000917t60",
+  "keys": [
+   "cwur:autonomous-university-of-san-luis-potosi",
+   "cwur:autonomous-university-of-san-luis-potosí"
+  ],
+  "names": [
+   "Autonomous University of San Luis Potosí",
+   "Autonomous University of San Luis Potosí"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00h55v928",
+  "keys": [
+   "cwur:capital-university",
+   "cwur:helwan-university"
+  ],
+  "names": [
+   "Capital University",
+   "Helwan University"
+  ],
+  "years": [
+   [
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04xbn6x09",
+  "keys": [
+   "cwur:national-institute-for-space-research-(inpe)",
+   "cwur:national-institute-for-space-research-inpe"
+  ],
+  "names": [
+   "National Institute for Space Research (INPE)",
+   "National Institute for Space Research (INPE)"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "048nfjm95",
+  "keys": [
+   "cwur:maynooth-university",
+   "cwur:national-university-of-ireland,-maynooth"
+  ],
+  "names": [
+   "Maynooth University",
+   "National University of Ireland, Maynooth"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0104rcc94",
+  "keys": [
+   "cwur:university-of-silesia-in-katowice",
+   "cwur:university-of-silesia"
+  ],
+  "names": [
+   "University of Silesia in Katowice",
+   "University of Silesia"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0020snb74",
+  "keys": [
+   "cwur:ecole-de-technologie-superieure",
+   "cwur:école-de-technologie-supérieure"
+  ],
+  "names": [
+   "École de technologie supérieure",
+   "École de technologie supérieure"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02avqqw26",
+  "keys": [
+   "cwur:california-state-university,-fullerton",
+   "cwur:california-state-university-fullerton"
+  ],
+  "names": [
+   "California State University, Fullerton",
+   "California State University, Fullerton"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00vasag41",
+  "keys": [
+   "cwur:university-of-neuchatel",
+   "cwur:university-of-neuchâtel"
+  ],
+  "names": [
+   "University of Neuchâtel",
+   "University of Neuchâtel"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05s6rge65",
+  "keys": [
+   "cwur:ecole-centrale-de-lyon",
+   "cwur:école-centrale-de-lyon"
+  ],
+  "names": [
+   "École centrale de Lyon",
+   "École centrale de Lyon"
+  ],
+  "years": [
+   [
+    2015,
+    2016,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "003d3xx08",
+  "keys": [
+   "cwur:university-of-almeria",
+   "cwur:university-of-almería"
+  ],
+  "names": [
+   "University of Almería",
+   "University of Almería"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02xhnzg94",
+  "keys": [
+   "cwur:manhattan-university",
+   "cwur:manhattan-college"
+  ],
+  "names": [
+   "Manhattan University",
+   "Manhattan College"
+  ],
+  "years": [
+   [
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04bqqa360",
+  "keys": [
+   "cwur:state-university-of-maringa",
+   "cwur:state-university-of-maringá"
+  ],
+  "names": [
+   "State University of Maringá",
+   "State University of Maringá"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "001gpfp45",
+  "keys": [
+   "cwur:california-polytechnic-state-university,-san-luis-obispo",
+   "cwur:california-polytechnic-state-university-san-luis-obispo"
+  ],
+  "names": [
+   "California Polytechnic State University, San Luis Obispo",
+   "California Polytechnic State University, San Luis Obispo"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00qsyw664",
+  "keys": [
+   "cwur:istanbul-aydın-university",
+   "cwur:istanbul-ayd-n-university"
+  ],
+  "names": [
+   "Istanbul Aydın University",
+   "Istanbul Aydın University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03e26wv14",
+  "keys": [
+   "cwur:california-state-university,-sacramento",
+   "cwur:california-state-university-sacramento"
+  ],
+  "names": [
+   "California State University, Sacramento",
+   "California State University, Sacramento"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01fh86n78",
+  "keys": [
+   "cwur:autonomous-university-of-nuevo-leon",
+   "cwur:autonomous-university-of-nuevo-león"
+  ],
+  "names": [
+   "Autonomous University of Nuevo León",
+   "Autonomous University of Nuevo León"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04fzhyx73",
+  "keys": [
+   "cwur:taizhou-university-(zhejiang)",
+   "cwur:taizhou-university"
+  ],
+  "names": [
+   "Taizhou University (Zhejiang)",
+   "Taizhou University"
+  ],
+  "years": [
+   [
+    2025,
+    2026
+   ],
+   [
+    2022,
+    2023,
+    2024
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04qmmjx98",
+  "keys": [
+   "cwur:osnabruck-university",
+   "cwur:osnabrück-university"
+  ],
+  "names": [
+   "Osnabrück University",
+   "Osnabrück University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "001yc7927",
+  "keys": [
+   "cwur:hyogo-medical-university",
+   "cwur:hyogo-college-of-medicine"
+  ],
+  "names": [
+   "Hyogo Medical University",
+   "Hyogo College of Medicine"
+  ],
+  "years": [
+   [
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "022kvet57",
+  "keys": [
+   "cwur:alexandru-ioan-cuza-university-of-iaşi",
+   "cwur:alexandru-ioan-cuza-university-of-iasi"
+  ],
+  "names": [
+   "Alexandru Ioan Cuza University of Iaşi",
+   "Alexandru Ioan Cuza University of Iaşi"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0583a0t97",
+  "keys": [
+   "cwur:west-university-of-timișoara",
+   "cwur:west-university-of-timisoara"
+  ],
+  "names": [
+   "West University of Timișoara",
+   "West University of Timișoara"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02ma57s91",
+  "keys": [
+   "cwur:university-of-santiago,-chile",
+   "cwur:university-of-santiago-chile"
+  ],
+  "names": [
+   "University of Santiago, Chile",
+   "University of Santiago, Chile"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03vrj4p82",
+  "keys": [
+   "cwur:federal-university-of-sao-joao-del-rei",
+   "cwur:federal-university-of-são-joão-del-rei"
+  ],
+  "names": [
+   "Federal University of São João del-Rei",
+   "Federal University of São João del-Rei"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "002v2kq79",
+  "keys": [
+   "cwur:federal-university-of-technology---parana",
+   "cwur:federal-university-of-technology-parana",
+   "cwur:federal-university-of-technology---paraná"
+  ],
+  "names": [
+   "Federal University of Technology - Paraná",
+   "Federal University of Technology - Paraná",
+   "Federal University of Technology - Paraná"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02cafbr77",
+  "keys": [
+   "cwur:pontifical-catholic-university-of-valparaiso",
+   "cwur:pontifical-catholic-university-of-valparaíso"
+  ],
+  "names": [
+   "Pontifical Catholic University of Valparaíso",
+   "Pontifical Catholic University of Valparaíso"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00p7p3302",
+  "keys": [
+   "cwur:poznań-university-of-technology",
+   "cwur:poznan-university-of-technology"
+  ],
+  "names": [
+   "Poznań University of Technology",
+   "Poznań University of Technology"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "005f5hv41",
+  "keys": [
+   "cwur:california-state-university,-northridge",
+   "cwur:california-state-university-northridge"
+  ],
+  "names": [
+   "California State University, Northridge",
+   "California State University, Northridge"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "031y8am81",
+  "keys": [
+   "cwur:nanjing-university-of-finance-&-economics",
+   "cwur:nanjing-university-of-finance-and-economics"
+  ],
+  "names": [
+   "Nanjing University of Finance & Economics",
+   "Nanjing University of Finance & Economics"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02w2y2t16",
+  "keys": [
+   "cwur:leuphana-university-of-luneburg",
+   "cwur:leuphana-university-of-lüneburg"
+  ],
+  "names": [
+   "Leuphana University of Lüneburg",
+   "Leuphana University of Lüneburg"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03enmdz06",
+  "keys": [
+   "cwur:california-state-university,-fresno",
+   "cwur:california-state-university-fresno"
+  ],
+  "names": [
+   "California State University, Fresno",
+   "California State University, Fresno"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05mgp8x93",
+  "keys": [
+   "cwur:army-engineering-university-of-pla",
+   "cwur:pla-university-of-science-and-technology"
+  ],
+  "names": [
+   "Army Engineering University of PLA",
+   "PLA University of Science and Technology"
+  ],
+  "years": [
+   [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03stptj97",
+  "keys": [
+   "cwur:izmir-institute-of-technology",
+   "cwur:i̇zmir-institute-of-technology"
+  ],
+  "names": [
+   "İzmir Institute of Technology",
+   "İzmir Institute of Technology"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01frn9647",
+  "keys": [
+   "cwur:university-of-pau-and-pays-de-l'adour",
+   "cwur:university-of-pau-and-pays-de-l-adour"
+  ],
+  "names": [
+   "University of Pau and Pays de l'Adour",
+   "University of Pau and Pays de l'Adour"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03d1maw17",
+  "keys": [
+   "cwur:university-of-namur",
+   "cwur:universite-de-namur"
+  ],
+  "names": [
+   "University of Namur",
+   "Université de Namur"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00yze4d93",
+  "keys": [
+   "cwur:bahceşehir-university",
+   "cwur:bahcesehir-university",
+   "cwur:bahçeşehir-university"
+  ],
+  "names": [
+   "Bahçeşehir University",
+   "Bahçeşehir University",
+   "Bahçeşehir University"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0080fxk18",
+  "keys": [
+   "cwur:california-state-university,-long-beach",
+   "cwur:california-state-university-long-beach"
+  ],
+  "names": [
+   "California State University, Long Beach",
+   "California State University, Long Beach"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03tth1e03",
+  "keys": [
+   "cwur:poznań-university-of-life-sciences",
+   "cwur:poznan-university-of-life-sciences"
+  ],
+  "names": [
+   "Poznań University of Life Sciences",
+   "Poznań University of Life Sciences"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05teb7b63",
+  "keys": [
+   "cwur:fırat-university",
+   "cwur:f-rat-university"
+  ],
+  "names": [
+   "Fırat University",
+   "Fırat University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04xe01d27",
+  "keys": [
+   "cwur:university-of-tarapaca",
+   "cwur:university-of-tarapacá"
+  ],
+  "names": [
+   "University of Tarapacá",
+   "University of Tarapacá"
+  ],
+  "years": [
+   [
+    2025,
+    2026
+   ],
+   [
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "037cnag11",
+  "keys": [
+   "cwur:university-of-missouri-st.-louis",
+   "cwur:university-of-missouri-st-louis"
+  ],
+  "names": [
+   "University of Missouri-St. Louis",
+   "University of Missouri-St. Louis"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01xxp6985",
+  "keys": [
+   "cwur:kōchi-university",
+   "cwur:kochi-university"
+  ],
+  "names": [
+   "Kōchi University",
+   "Kōchi University"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00b3mhg89",
+  "keys": [
+   "cwur:tamil-nadu-dr.-m.g.r.-medical-university",
+   "cwur:tamil-nadu-dr-m-g-r-medical-university"
+  ],
+  "names": [
+   "Tamil Nadu Dr. M.G.R. Medical University",
+   "Tamil Nadu Dr. M.G.R. Medical University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "051h0cw83",
+  "keys": [
+   "cwur:iuliu-hațieganu-university-of-medicine-and-pharmacy",
+   "cwur:iuliu-hatieganu-university-of-medicine-and-pharmacy"
+  ],
+  "names": [
+   "Iuliu Hațieganu University of Medicine and Pharmacy",
+   "Iuliu Hațieganu University of Medicine and Pharmacy"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01cbtr271",
+  "keys": [
+   "cwur:ecole-superieure-de-chimie,-physique,-electronique-de-lyon",
+   "cwur:ecole-superieure-de-chimie-physique-electronique-de-lyon",
+   "cwur:école-supérieure-de-chimie,-physique,-électronique-de-lyon",
+   "cwur:école-supérieure-de-chimie-physique-électronique-de-lyon"
+  ],
+  "names": [
+   "École supérieure de chimie, physique, électronique de Lyon",
+   "École supérieure de chimie, physique, électronique de Lyon",
+   "École supérieure de chimie, physique, électronique de Lyon",
+   "École Supérieure de Chimie Physique Électronique de Lyon"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2021,
+    2022
+   ],
+   [
+    2020
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02s4gkg68",
+  "keys": [
+   "cwur:adıyaman-university",
+   "cwur:ad-yaman-university"
+  ],
+  "names": [
+   "Adıyaman University",
+   "Adıyaman University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "047x65e68",
+  "keys": [
+   "cwur:national-institute-of-technology,-tiruchirappalli",
+   "cwur:national-institute-of-technology-tiruchirappalli"
+  ],
+  "names": [
+   "National Institute of Technology, Tiruchirappalli",
+   "National Institute of Technology, Tiruchirappalli"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01xe86309",
+  "keys": [
+   "cwur:national-institute-of-amazonian-research-(inpa)",
+   "cwur:national-institute-of-amazonian-research-inpa"
+  ],
+  "names": [
+   "National Institute of Amazonian Research (INPA)",
+   "National Institute of Amazonian Research (INPA)"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "045hgzm75",
+  "keys": [
+   "cwur:selcuk-university",
+   "cwur:selçuk-university"
+  ],
+  "names": [
+   "Selçuk University",
+   "Selçuk University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "014837179",
+  "keys": [
+   "cwur:iscte-–-university-institute-of-lisbon",
+   "cwur:iscte-university-institute-of-lisbon"
+  ],
+  "names": [
+   "ISCTE – University Institute of Lisbon",
+   "ISCTE – University Institute of Lisbon"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "039965637",
+  "keys": [
+   "cwur:pavol-jozef-safarik-university-in-kosice",
+   "cwur:pavol-jozef-šafárik-university-in-košice"
+  ],
+  "names": [
+   "Pavol Jozef Šafárik University in Košice",
+   "Pavol Jozef Šafárik University in Košice"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03qc8vh97",
+  "keys": [
+   "cwur:university-of-tras-os-montes-and-alto-douro",
+   "cwur:university-of-trás-os-montes-and-alto-douro"
+  ],
+  "names": [
+   "University of Trás-os-Montes and Alto Douro",
+   "University of Trás-os-Montes and Alto Douro"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00h9jrb69",
+  "keys": [
+   "cwur:university-of-valparaiso",
+   "cwur:university-of-valparaíso"
+  ],
+  "names": [
+   "University of Valparaíso",
+   "University of Valparaíso"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0294hxs80",
+  "keys": [
+   "cwur:california-state-university,-los-angeles",
+   "cwur:california-state-university-los-angeles"
+  ],
+  "names": [
+   "California State University, Los Angeles",
+   "California State University, Los Angeles"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "043axf581",
+  "keys": [
+   "cwur:st.-marianna-university-school-of-medicine",
+   "cwur:st-marianna-university-school-of-medicine"
+  ],
+  "names": [
+   "St. Marianna University School of Medicine",
+   "St. Marianna University School of Medicine"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0057ax056",
+  "keys": [
+   "cwur:king-mongkut's-university-of-technology-thonburi",
+   "cwur:king-mongkut-s-university-of-technology-thonburi"
+  ],
+  "names": [
+   "King Mongkut's University of Technology Thonburi",
+   "King Mongkut's University of Technology Thonburi"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02h1e8605",
+  "keys": [
+   "cwur:erzincan-binali-yıldırım-university",
+   "cwur:erzincan-binali-y-ld-r-m-university"
+  ],
+  "names": [
+   "Erzincan Binali Yıldırım University",
+   "Erzincan Binali Yıldırım University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "015h0qg34",
+  "keys": [
+   "cwur:maria-curie-skłodowska-university",
+   "cwur:maria-curie-sk-odowska-university"
+  ],
+  "names": [
+   "Maria Curie-Skłodowska University",
+   "Maria Curie-Skłodowska University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "049asqa32",
+  "keys": [
+   "cwur:sabancı-university",
+   "cwur:sabanc-university"
+  ],
+  "names": [
+   "Sabancı University",
+   "Sabancı University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02n9z0v62",
+  "keys": [
+   "cwur:amity-university,-noida",
+   "cwur:amity-university"
+  ],
+  "names": [
+   "Amity University, Noida",
+   "Amity University"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02yrs2n53",
+  "keys": [
+   "cwur:constructor-university",
+   "cwur:jacobs-university",
+   "cwur:jacobs-university-bremen"
+  ],
+  "names": [
+   "Constructor University",
+   "Jacobs University",
+   "Jacobs University Bremen"
+  ],
+  "years": [
+   [
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   [
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "028k5qw24",
+  "keys": [
+   "cwur:ondokuz-mayıs-university",
+   "cwur:ondokuz-may-s-university"
+  ],
+  "names": [
+   "Ondokuz Mayıs University",
+   "Ondokuz Mayıs University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01rpe9k96",
+  "keys": [
+   "cwur:tokat-gaziosmanpaşa-university",
+   "cwur:tokat-gaziosmanpasa-university"
+  ],
+  "names": [
+   "Tokat Gaziosmanpaşa University",
+   "Tokat Gaziosmanpaşa University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04fzm7v55",
+  "keys": [
+   "cwur:university-of-zielona-gora",
+   "cwur:university-of-zielona-góra"
+  ],
+  "names": [
+   "University of Zielona Góra",
+   "University of Zielona Góra"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01394d192",
+  "keys": [
+   "cwur:hungarian-university-of-agriculture-and-life-sciences",
+   "cwur:szent-istván-university"
+  ],
+  "names": [
+   "Hungarian University of Agriculture and Life Sciences",
+   "Szent István University"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02xrw9r68",
+  "keys": [
+   "cwur:university-of-quebec-at-trois-rivieres",
+   "cwur:university-of-québec-at-trois-rivières"
+  ],
+  "names": [
+   "University of Québec at Trois-Rivières",
+   "University of Québec at Trois-Rivières"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "018pp1107",
+  "keys": [
+   "cwur:arts-et-metiers-sciences-et-technologies",
+   "cwur:arts-et-métiers-sciences-et-technologies",
+   "cwur:arts-et-métiers-paristech"
+  ],
+  "names": [
+   "Arts et Métiers Sciences et Technologies",
+   "Arts et Métiers Sciences et Technologies",
+   "Arts et Métiers ParisTech"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2020,
+    2021,
+    2022
+   ],
+   [
+    2019
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00y4ya841",
+  "keys": [
+   "cwur:medical-university-of-białystok",
+   "cwur:medical-university-of-bia-ystok"
+  ],
+  "names": [
+   "Medical University of Białystok",
+   "Medical University of Białystok"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02rb21j89",
+  "keys": [
+   "cwur:indian-institute-of-science-education-and-research,-bhopal",
+   "cwur:indian-institute-of-science-education-and-research-bhopal"
+  ],
+  "names": [
+   "Indian Institute of Science Education and Research, Bhopal",
+   "Indian Institute of Science Education and Research, Bhopal"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01jjhfr75",
+  "keys": [
+   "cwur:ozyeğin-university",
+   "cwur:ozyegin-university",
+   "cwur:özyeğin-university"
+  ],
+  "names": [
+   "Özyeğin University",
+   "Özyeğin University",
+   "Özyeğin University"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00183pc12",
+  "keys": [
+   "cwur:kharkiv-institute-of-physics-and-technology",
+   "cwur:kharkov-institute-of-physics-and-technology"
+  ],
+  "names": [
+   "Kharkiv Institute of Physics and Technology",
+   "Kharkov Institute of Physics and Technology"
+  ],
+  "years": [
+   [
+    2025,
+    2026
+   ],
+   [
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02gyps716",
+  "keys": [
+   "cwur:university-of-evora",
+   "cwur:university-of-évora"
+  ],
+  "names": [
+   "University of Évora",
+   "University of Évora"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00vvvt117",
+  "keys": [
+   "cwur:sookmyung-women's-university",
+   "cwur:sookmyung-women-s-university"
+  ],
+  "names": [
+   "Sookmyung Women's University",
+   "Sookmyung Women's University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02ezch769",
+  "keys": [
+   "cwur:polytechnic-university-of-hauts-de-france",
+   "cwur:university-of-valenciennes-and-hainaut-cambresis"
+  ],
+  "names": [
+   "Polytechnic University of Hauts-de-France",
+   "University of Valenciennes and Hainaut-Cambresis"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0326knt82",
+  "keys": [
+   "cwur:adolfo-ibanez-university",
+   "cwur:adolfo-ibáñez-university"
+  ],
+  "names": [
+   "Adolfo Ibáñez University",
+   "Adolfo Ibáñez University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01dzjez04",
+  "keys": [
+   "cwur:eskişehir-osmangazi-university",
+   "cwur:eskisehir-osmangazi-university"
+  ],
+  "names": [
+   "Eskişehir Osmangazi University",
+   "Eskişehir Osmangazi University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02x1vjk79",
+  "keys": [
+   "cwur:pontifical-catholic-university-of-parana",
+   "cwur:pontifical-catholic-university-of-paraná"
+  ],
+  "names": [
+   "Pontifical Catholic University of Paraná",
+   "Pontifical Catholic University of Paraná"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05wp7an13",
+  "keys": [
+   "cwur:malmo-university",
+   "cwur:malmö-university"
+  ],
+  "names": [
+   "Malmö University",
+   "Malmö University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01vztzd79",
+  "keys": [
+   "cwur:indian-institute-of-science-education-and-research,-mohali",
+   "cwur:indian-institute-of-science-education-and-research-mohali"
+  ],
+  "names": [
+   "Indian Institute of Science Education and Research, Mohali",
+   "Indian Institute of Science Education and Research, Mohali"
+  ],
+  "years": [
+   [
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04ezk3x31",
+  "keys": [
+   "cwur:university-of-toulouse-jean-jaures",
+   "cwur:university-of-toulouse-jean-jaurès"
+  ],
+  "names": [
+   "University of Toulouse-Jean Jaurès",
+   "University of Toulouse-Jean Jaurès"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04fjtte88",
+  "keys": [
+   "cwur:suleyman-demirel-university",
+   "cwur:süleyman-demirel-university"
+  ],
+  "names": [
+   "Süleyman Demirel University",
+   "Süleyman Demirel University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04fp4ps48",
+  "keys": [
+   "cwur:franklin-&-marshall-college",
+   "cwur:franklin-and-marshall-college"
+  ],
+  "names": [
+   "Franklin & Marshall College",
+   "Franklin & Marshall College"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00965bg92",
+  "keys": [
+   "cwur:university-of-nis",
+   "cwur:university-of-niš"
+  ],
+  "names": [
+   "University of Niš",
+   "University of Niš"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01pe3t004",
+  "keys": [
+   "cwur:indian-institute-of-science-education-and-research,-thiruvananthapuram",
+   "cwur:indian-institute-of-science-education-and-research-thiruvananthapuram"
+  ],
+  "names": [
+   "Indian Institute of Science Education and Research, Thiruvananthapuram",
+   "Indian Institute of Science Education and Research, Thiruvananthapuram"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00bgtad15",
+  "keys": [
+   "cwur:st.-john's-university",
+   "cwur:st-john-s-university"
+  ],
+  "names": [
+   "St. John's University",
+   "St. John's University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01khx4a30",
+  "keys": [
+   "cwur:goldsmiths,-university-of-london",
+   "cwur:goldsmiths-university-of-london"
+  ],
+  "names": [
+   "Goldsmiths, University of London",
+   "Goldsmiths, University of London"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03t54am93",
+  "keys": [
+   "cwur:jonkoping-university",
+   "cwur:jönköping-university"
+  ],
+  "names": [
+   "Jönköping University",
+   "Jönköping University"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05cs8k179",
+  "keys": [
+   "cwur:wrocław-university-of-environmental-and-life-sciences",
+   "cwur:wroc-aw-university-of-environmental-and-life-sciences"
+  ],
+  "names": [
+   "Wrocław University of Environmental and Life Sciences",
+   "Wrocław University of Environmental and Life Sciences"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03pfsnq21",
+  "keys": [
+   "cwur:university-of-rzeszow",
+   "cwur:university-of-rzeszów"
+  ],
+  "names": [
+   "University of Rzeszów",
+   "University of Rzeszów"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01yhahq71",
+  "keys": [
+   "cwur:whu-–-otto-beisheim-school-of-management",
+   "cwur:whu-otto-beisheim-school-of-management"
+  ],
+  "names": [
+   "WHU – Otto Beisheim School of Management",
+   "WHU – Otto Beisheim School of Management"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01av3m334",
+  "keys": [
+   "cwur:federal-university-of-triangulo-mineiro",
+   "cwur:federal-university-of-triângulo-mineiro"
+  ],
+  "names": [
+   "Federal University of Triângulo Mineiro",
+   "Federal University of Triângulo Mineiro"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0596m7f19",
+  "keys": [
+   "cwur:west-pomeranian-university-of-technology,-szczecin",
+   "cwur:west-pomeranian-university-of-technology-szczecin"
+  ],
+  "names": [
+   "West Pomeranian University of Technology, Szczecin",
+   "West Pomeranian University of Technology, Szczecin"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05xm08015",
+  "keys": [
+   "cwur:technical-university-of-kosice",
+   "cwur:technical-university-of-košice"
+  ],
+  "names": [
+   "Technical University of Košice",
+   "Technical University of Košice"
+  ],
+  "years": [
+   [
+    2023,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00kwnx126",
+  "keys": [
+   "cwur:federal-university-of-piaui",
+   "cwur:federal-university-of-piauí"
+  ],
+  "names": [
+   "Federal University of Piauí",
+   "Federal University of Piauí"
+  ],
+  "years": [
+   [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "01px5cv07",
+  "keys": [
+   "cwur:reichman-university",
+   "cwur:interdisciplinary-center-herzliya"
+  ],
+  "names": [
+   "Reichman University",
+   "Interdisciplinary Center Herzliya"
+  ],
+  "years": [
+   [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03pcc9z86",
+  "keys": [
+   "cwur:university-of-franche-comte",
+   "cwur:university-of-franche-comté"
+  ],
+  "names": [
+   "University of Franche-Comté",
+   "University of Franche-Comté"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2023,
+    2024,
+    2025
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04gyj6s21",
+  "keys": [
+   "cwur:institut-superieur-de-l'aeronautique-et-de-l'espace",
+   "cwur:institut-superieur-de-l-aeronautique-et-de-l-espace",
+   "cwur:institut-supérieur-de-l'aéronautique-et-de-l'espace"
+  ],
+  "names": [
+   "Institut supérieur de l'aéronautique et de l'espace",
+   "Institut supérieur de l'aéronautique et de l'espace",
+   "Institut supérieur de l'aéronautique et de l'espace"
+  ],
+  "years": [
+   [
+    2024,
+    2025
+   ],
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02v9bqx10",
+  "keys": [
+   "cwur:başkent-university",
+   "cwur:baskent-university"
+  ],
+  "names": [
+   "Başkent University",
+   "Başkent University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05gxnyn08",
+  "keys": [
+   "cwur:indiana-university-–-purdue-university-indianapolis",
+   "cwur:indiana-university-purdue-university-indianapolis"
+  ],
+  "names": [
+   "Indiana University – Purdue University Indianapolis",
+   "Indiana University – Purdue University Indianapolis"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "040f08y74",
+  "keys": [
+   "cwur:st-george's,-university-of-london",
+   "cwur:st-george-s-university-of-london"
+  ],
+  "names": [
+   "St George's, University of London",
+   "St George's, University of London"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00e96v939",
+  "keys": [
+   "cwur:university-of-evry-val-d'essonne",
+   "cwur:university-of-evry-val-d-essonne",
+   "cwur:university-of-évry-val-d'essonne"
+  ],
+  "names": [
+   "University of Évry Val d'Essonne",
+   "University of Évry Val d'Essonne",
+   "University of Évry Val d'Essonne"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2024
+   ],
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03v8adn41",
+  "keys": [
+   "cwur:queens-college,-city-university-of-new-york",
+   "cwur:queens-college-city-university-of-new-york"
+  ],
+  "names": [
+   "Queens College, City University of New York",
+   "Queens College, City University of New York"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "056wqre19",
+  "keys": [
+   "cwur:cankaya-university",
+   "cwur:çankaya-university"
+  ],
+  "names": [
+   "Çankaya University",
+   "Çankaya University"
+  ],
+  "years": [
+   [
+    2023,
+    2024
+   ],
+   [
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "010zh7098",
+  "keys": [
+   "cwur:saint-mary's-university",
+   "cwur:saint-mary-s-university"
+  ],
+  "names": [
+   "Saint Mary's University",
+   "Saint Mary's University"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "03yvabt26",
+  "keys": [
+   "cwur:institute-of-ecology-(inecol)",
+   "cwur:institute-of-ecology-inecol"
+  ],
+  "names": [
+   "Institute of Ecology (INECOL)",
+   "Institute of Ecology (INECOL)"
+  ],
+  "years": [
+   [
+    2020,
+    2021,
+    2022,
+    2024
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "033vfbz75",
+  "keys": [
+   "cwur:malardalen-university",
+   "cwur:mälardalen-university"
+  ],
+  "names": [
+   "Mälardalen University",
+   "Mälardalen University"
+  ],
+  "years": [
+   [
+    2023,
+    2024
+   ],
+   [
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02wk2vx54",
+  "keys": [
+   "cwur:ss.-cyril-and-methodius-university-in-skopje",
+   "cwur:ss-cyril-and-methodius-university-in-skopje"
+  ],
+  "names": [
+   "Ss. Cyril and Methodius University in Skopje",
+   "Ss. Cyril and Methodius University in Skopje"
+  ],
+  "years": [
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024
+   ],
+   [
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02d9dg697",
+  "keys": [
+   "cwur:ecole-des-hautes-etudes-en-sciences-sociales",
+   "cwur:école-des-hautes-études-en-sciences-sociales"
+  ],
+  "names": [
+   "École des Hautes Études en Sciences Sociales",
+   "École des Hautes Études en Sciences Sociales"
+  ],
+  "years": [
+   [
+    2023
+   ],
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "0272rjm42",
+  "keys": [
+   "cwur:dogus-university",
+   "cwur:doğuş-university"
+  ],
+  "names": [
+   "Doğuş University",
+   "Doğuş University"
+  ],
+  "years": [
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05kzadn81",
+  "keys": [
+   "cwur:nara-women-s-university",
+   "cwur:nara-women's-university"
+  ],
+  "names": [
+   "Nara Women's University",
+   "Nara Women's University"
+  ],
+  "years": [
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00afdp487",
+  "keys": [
+   "cwur:victor-babes-university-of-medicine-and-pharmacy-timisoara",
+   "cwur:victor-babeș-university-of-medicine-and-pharmacy,-timișoara"
+  ],
+  "names": [
+   "Victor Babeș University of Medicine and Pharmacy, Timișoara",
+   "Victor Babeș University of Medicine and Pharmacy, Timișoara"
+  ],
+  "years": [
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04y5kwa70",
+  "keys": [
+   "cwur:university-of-technology-of-compiegne",
+   "cwur:university-of-technology-of-compiègne"
+  ],
+  "names": [
+   "University of Technology of Compiègne",
+   "University of Technology of Compiègne"
+  ],
+  "years": [
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00nt6ka44",
+  "keys": [
+   "cwur:cag-university",
+   "cwur:çağ-university"
+  ],
+  "names": [
+   "Çağ University",
+   "Çağ University"
+  ],
+  "years": [
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04asck240",
+  "keys": [
+   "cwur:inonu-university",
+   "cwur:i̇nönü-university"
+  ],
+  "names": [
+   "İnönü University",
+   "İnönü University"
+  ],
+  "years": [
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "041jyzp61",
+  "keys": [
+   "cwur:van-yuzuncu-y-l-university",
+   "cwur:van-yüzüncü-yıl-university"
+  ],
+  "names": [
+   "Van Yüzüncü Yıl University",
+   "Van Yüzüncü Yıl University"
+  ],
+  "years": [
+   [
+    2023
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05hy3tk52",
+  "keys": [
+   "cwur:école-polytechnique",
+   "cwur:ecole-polytechnique"
+  ],
+  "names": [
+   "École Polytechnique",
+   "École Polytechnique"
+  ],
+  "years": [
+   [
+    2018,
+    2019
+   ],
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "02n7qrg46",
+  "keys": [
+   "cwur:paris-diderot-university",
+   "cwur:paris-diderot-university---paris-7",
+   "cwur:paris-diderot-university-paris-7"
+  ],
+  "names": [
+   "Paris Diderot University",
+   "Paris Diderot University - Paris 7",
+   "Paris Diderot University - Paris 7"
+  ],
+  "years": [
+   [
+    2018,
+    2019
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   [
+    2013
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "05sbt2524",
+  "keys": [
+   "cwur:grenoble-inp",
+   "cwur:grenoble-institute-of-technology"
+  ],
+  "names": [
+   "Grenoble INP",
+   "Grenoble Institute of Technology"
+  ],
+  "years": [
+   [
+    2019
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "019tcpt25",
+  "keys": [
+   "cwur:centralesupélec",
+   "cwur:centralesupelec"
+  ],
+  "names": [
+   "CentraleSupélec",
+   "CentraleSupélec"
+  ],
+  "years": [
+   [
+    2018,
+    2019
+   ],
+   [
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "00hx6zz33",
+  "keys": [
+   "cwur:école-normale-supérieure-paris-saclay",
+   "cwur:ecole-normale-superieure-paris-saclay"
+  ],
+  "names": [
+   "École normale supérieure Paris-Saclay",
+   "École normale supérieure Paris-Saclay"
+  ],
+  "years": [
+   [
+    2018,
+    2019
+   ],
+   [
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "cwur",
+  "ror": "04zrf7b53",
+  "keys": [
+   "cwur:university-of-kaiserslautern",
+   "cwur:kaiserslautern-university-of-technology"
+  ],
+  "names": [
+   "University of Kaiserslautern",
+   "Kaiserslautern University of Technology"
+  ],
+  "years": [
+   [
+    2018
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "the",
+  "ror": "01wjejq96",
+  "keys": [
+   "the:yonsei-university-seoul-campus",
+   "the:yonsei-university"
+  ],
+  "names": [
+   "Yonsei University (Seoul campus)",
+   "Yonsei University"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017
+   ]
+  ]
+ },
+ {
+  "source": "the",
+  "ror": "047ybhc09",
+  "keys": [
+   "the:city-st-georgesuniversity-oflondon",
+   "the:city-university-london"
+  ],
+  "names": [
+   "City St George’s, University of London",
+   "City, University of London"
+  ],
+  "years": [
+   [
+    2026
+   ],
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ]
+  ]
+ },
+ {
+  "source": "the",
+  "ror": "02rx3b187",
+  "keys": [
+   "the:universite-grenoble-alpes",
+   "the:grenoble-alpes-university"
+  ],
+  "names": [
+   "Université Grenoble Alpes",
+   "Grenoble Alpes University"
+  ],
+  "years": [
+   [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "the",
+  "ror": "032db5x82",
+  "keys": [
+   "the:university-south-florida",
+   "the:university-south-florida-tampa"
+  ],
+  "names": [
+   "University of South Florida",
+   "University of South Florida (Tampa)"
+  ],
+  "years": [
+   [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "the",
+  "ror": "0116zj450",
+  "keys": [
+   "the:universitas-indonesia",
+   "the:university-indonesia"
+  ],
+  "names": [
+   "Universitas Indonesia",
+   "University of Indonesia"
+  ],
+  "years": [
+   [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2025,
+    2026
+   ],
+   [
+    2024
+   ]
+  ]
+ },
+ {
+  "source": "the",
+  "ror": "01394d192",
+  "keys": [
+   "the:hungarian-university-agriculture-and-life-sciences",
+   "the:szent-istvan-university"
+  ],
+  "names": [
+   "Hungarian University of Agriculture and Life Sciences",
+   "Szent István University"
+  ],
+  "years": [
+   [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2020,
+    2021
+   ]
+  ]
+ },
+ {
+  "source": "the",
+  "ror": "001yc7927",
+  "keys": [
+   "the:hyogo-medical-university",
+   "the:hyogo-college-medicine"
+  ],
+  "names": [
+   "Hyogo Medical University",
+   "Hyogo College of Medicine"
+  ],
+  "years": [
+   [
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+   ]
+  ]
+ },
+ {
+  "source": "academyinfo",
+  "ror": "02mf8ey61",
+  "keys": [
+   "academyinfo:0002748",
+   "academyinfo:0000042"
+  ],
+  "names": [
+   "가야대학교(김해)",
+   "가야대학교"
+  ],
+  "years": [
+   [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013
+   ]
+  ]
+ },
+ {
+  "source": "academyinfo",
+  "ror": "02xf7p935",
+  "keys": [
+   "academyinfo:0002660",
+   "academyinfo:0000041"
+  ],
+  "names": [
+   "인천대학교",
+   "인천대학교"
+  ],
+  "years": [
+   [
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012
+   ]
+  ]
+ },
+ {
+  "source": "academyinfo",
+  "ror": "006wqrx41",
+  "keys": [
+   "academyinfo:0003022",
+   "academyinfo:0002756",
+   "academyinfo:0000384"
+  ],
+  "names": [
+   "한국전통문화대학교",
+   "한국전통문화대학교(일반)",
+   "한국전통문화대학교"
+  ],
+  "years": [
+   [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   [
+    2014,
+    2015,
+    2016,
+    2017
+   ],
+   [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013
+   ]
+  ]
+ }
+]

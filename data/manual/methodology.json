@@ -1,0 +1,443 @@
+{
+ "_note": "평가기관 공식 방법론 페이지에서 확인한 지표·가중치(2026-11-25 열람). 문구는 우리말로 풀어 썼다. 확인하지 못한 기관·연도는 비워 둔다.",
+ "agencies": {
+  "arwu": {
+   "name_ko": "ARWU 세계대학학술순위",
+   "name_en": "Academic Ranking of World Universities (ShanghaiRanking)",
+   "publisher": "ShanghaiRanking Consultancy",
+   "first_edition": 2003,
+   "has_composite": true,
+   "methodology_url": "https://www.shanghairanking.com/methodology/arwu/2025",
+   "home_url": "https://www.shanghairanking.com/rankings/arwu/2025",
+   "survey": false,
+   "weights": {
+    "editions": "2025년판 공식 방법론 페이지 기준",
+    "items": [
+     {
+      "key": "Alumni",
+      "ko": "노벨상·필즈상 수상 동문",
+      "group": "education",
+      "w": 10
+     },
+     {
+      "key": "Award",
+      "ko": "노벨상·필즈상 수상 교수",
+      "group": "faculty",
+      "w": 20
+     },
+     {
+      "key": "HiCi",
+      "ko": "피인용 상위 연구자(클래리베이트)",
+      "group": "research",
+      "w": 20
+     },
+     {
+      "key": "N&S",
+      "ko": "네이처·사이언스 논문",
+      "group": "research",
+      "w": 20
+     },
+     {
+      "key": "PUB",
+      "ko": "SCIE·SSCI 논문 수",
+      "group": "research",
+      "w": 20
+     },
+     {
+      "key": "PCP",
+      "ko": "교원 1인당 학술 성과",
+      "group": "size",
+      "w": 10
+     }
+    ]
+   },
+   "changes": [
+    {
+     "edition": 2004,
+     "kind": "indicator",
+     "ko": "2003년판에는 Alumni(수상 동문) 지표가 없었고 2004년판부터 들어갔다.",
+     "evidence": "2003·2004년판 공개 API 지표 목록 비교",
+     "break": true
+    },
+    {
+     "edition": 2017,
+     "kind": "scope",
+     "ko": "발표 대학이 500곳에서 800곳으로 늘었다.",
+     "evidence": "연도별 공개 결과 행 수",
+     "break": false
+    },
+    {
+     "edition": 2018,
+     "kind": "scope",
+     "ko": "발표 대학이 1,000곳으로 늘었다.",
+     "evidence": "연도별 공개 결과 행 수",
+     "break": false
+    }
+   ],
+   "rank_reporting": "1~100위는 개별 순위, 그 아래는 구간(예: 101-150)으로 발표"
+  },
+  "arwu_gras": {
+   "name_ko": "ARWU 학문별 순위(GRAS)",
+   "name_en": "Global Ranking of Academic Subjects",
+   "publisher": "ShanghaiRanking Consultancy",
+   "first_edition": 2017,
+   "has_composite": true,
+   "methodology_url": "https://www.shanghairanking.com/methodology/gras/2025",
+   "home_url": "https://www.shanghairanking.com/rankings/gras/2025",
+   "survey": false,
+   "weights_note": "학문마다 지표 조합과 가중치가 다르다(Q1·CNCI·IC·TJ·Award 등). 학문별 가중치 표는 공식 페이지에서 읽지 못해 수록하지 않았다.",
+   "changes": []
+  },
+  "cwur": {
+   "name_ko": "CWUR 세계대학순위",
+   "name_en": "Center for World University Rankings",
+   "publisher": "Center for World University Rankings",
+   "first_edition": 2012,
+   "has_composite": true,
+   "methodology_url": "https://cwur.org/methodology/world-university-rankings.php",
+   "home_url": "https://cwur.org/2026.php",
+   "survey": false,
+   "weights": {
+    "editions": "현재 공식 방법론 페이지 기준(2026-11-25 열람)",
+    "items": [
+     {
+      "key": "Education",
+      "ko": "교육(동문의 학술 성취)",
+      "group": "education",
+      "w": 25
+     },
+     {
+      "key": "Employability",
+      "ko": "취업(동문의 직업 성취)",
+      "group": "employability",
+      "w": 25
+     },
+     {
+      "key": "Faculty",
+      "ko": "교수(최고 수준 학술상 수상)",
+      "group": "faculty",
+      "w": 10
+     },
+     {
+      "key": "Research output",
+      "ko": "연구 산출(논문 수)",
+      "group": "research",
+      "w": 10
+     },
+     {
+      "key": "High-quality publications",
+      "ko": "최상위 학술지 논문",
+      "group": "research",
+      "w": 10
+     },
+     {
+      "key": "Influence",
+      "ko": "영향력 높은 학술지 논문",
+      "group": "research",
+      "w": 10
+     },
+     {
+      "key": "Citations",
+      "ko": "고피인용 논문",
+      "group": "research",
+      "w": 10
+     }
+    ]
+   },
+   "changes": [
+    {
+     "edition": 2014,
+     "kind": "indicator+scope",
+     "ko": "발표 대학이 100곳에서 1,000곳으로 늘고 Broad Impact 지표가 추가됐다.",
+     "evidence": "2013·2014년판 공개 표의 지표 열 비교",
+     "break": true
+    },
+    {
+     "edition": 2018,
+     "kind": "indicator",
+     "ko": "연구 지표가 Research Output·Quality Publications로 바뀌고 Broad Impact·Patents가 빠졌다.",
+     "evidence": "2017·2018년판 공개 표의 지표 열 비교",
+     "break": true
+    },
+    {
+     "edition": 2019,
+     "kind": "indicator+scope",
+     "ko": "발표 대학이 2,000곳으로 늘고 연구 지표가 Research Performance 하나로 묶여 표시됐다.",
+     "evidence": "2018·2019년판 공개 표의 지표 열 비교",
+     "break": true
+    }
+   ],
+   "rank_reporting": "전 구간 개별 순위"
+  },
+  "leiden": {
+   "name_ko": "CWTS 라이덴 랭킹",
+   "name_en": "CWTS Leiden Ranking Traditional Edition",
+   "publisher": "Centre for Science and Technology Studies, Leiden University",
+   "first_edition": 2011,
+   "has_composite": false,
+   "methodology_url": "https://traditional.leidenranking.com/information/indicators",
+   "home_url": "https://traditional.leidenranking.com/",
+   "license": "CC BY 4.0",
+   "survey": false,
+   "weights_note": "종합점수가 없다. 라이덴은 대학 성과를 숫자 하나로 나타내는 것이 의미 없다고 본다. 논문 수(P), 피인용 상위 10% 논문 수·비율(P·PP(top 10%)), 공동연구, 오픈액세스, 성별 지표를 따로 낸다.",
+   "counting_note": "피인용 영향 지표는 분수 계산(fractional counting)이 권장 방식이다. 공동연구·오픈액세스·성별 지표는 항상 전체 계산(full counting)이다.",
+   "fields": [
+    "All sciences",
+    "Biomedical and health sciences",
+    "Life and earth sciences",
+    "Mathematics and computer science",
+    "Physical sciences and engineering",
+    "Social sciences and humanities"
+   ],
+   "changes": [
+    {
+     "edition": 2026,
+     "kind": "edition",
+     "ko": "Web of Science 기반 전통판(Traditional Edition)의 마지막 판. 2027년부터는 OpenAlex 기반 공개판(Open Edition)만 이어진다.",
+     "evidence": "traditional.leidenranking.com 안내",
+     "break": false
+    }
+   ],
+   "rank_reporting": "순위를 매기지 않는다. 이 서비스는 사용자가 고른 지표값 순서로만 정렬한다"
+  },
+  "the": {
+   "name_ko": "THE 세계대학순위",
+   "name_en": "Times Higher Education World University Rankings",
+   "publisher": "Times Higher Education",
+   "has_composite": true,
+   "methodology_url": "https://www.timeshighereducation.com/world-university-rankings/world-university-rankings-2025-methodology",
+   "survey": true,
+   "collected": true,
+   "weights": {
+    "editions": "2024·2025년판 공식 방법론 페이지 기준",
+    "items": [
+     {
+      "key": "Teaching reputation",
+      "ko": "교육 평판 조사",
+      "group": "reputation",
+      "w": 15
+     },
+     {
+      "key": "Staff-to-student ratio",
+      "ko": "교원 대비 학생 수",
+      "group": "education",
+      "w": 4.5
+     },
+     {
+      "key": "Doctorate-to-bachelor's ratio",
+      "ko": "학사 대비 박사 수",
+      "group": "education",
+      "w": 2
+     },
+     {
+      "key": "Doctorates-awarded-to-academic-staff ratio",
+      "ko": "교원 대비 박사 배출",
+      "group": "education",
+      "w": 5.5
+     },
+     {
+      "key": "Institutional income",
+      "ko": "기관 수입",
+      "group": "education",
+      "w": 2.5
+     },
+     {
+      "key": "Research reputation",
+      "ko": "연구 평판 조사",
+      "group": "reputation",
+      "w": 18
+     },
+     {
+      "key": "Research income",
+      "ko": "연구 수입",
+      "group": "research",
+      "w": 5.5
+     },
+     {
+      "key": "Research productivity",
+      "ko": "연구 생산성",
+      "group": "research",
+      "w": 5.5
+     },
+     {
+      "key": "Citation impact",
+      "ko": "피인용 영향력",
+      "group": "research",
+      "w": 15
+     },
+     {
+      "key": "Research strength",
+      "ko": "연구 강도",
+      "group": "research",
+      "w": 5
+     },
+     {
+      "key": "Research excellence",
+      "ko": "연구 탁월성",
+      "group": "research",
+      "w": 5
+     },
+     {
+      "key": "Research influence",
+      "ko": "연구 파급력",
+      "group": "research",
+      "w": 5
+     },
+     {
+      "key": "International students",
+      "ko": "외국인 학생 비율",
+      "group": "international",
+      "w": 2.5
+     },
+     {
+      "key": "International staff",
+      "ko": "외국인 교원 비율",
+      "group": "international",
+      "w": 2.5
+     },
+     {
+      "key": "International co-authorship",
+      "ko": "국제 공동연구",
+      "group": "international",
+      "w": 2.5
+     },
+     {
+      "key": "Industry income",
+      "ko": "산업체 수입",
+      "group": "industry",
+      "w": 2
+     },
+     {
+      "key": "Patents",
+      "ko": "특허 인용",
+      "group": "industry",
+      "w": 2
+     }
+    ]
+   },
+   "changes": [
+    {
+     "edition": 2011,
+     "kind": "methodology",
+     "ko": "THE가 밝힌 첫 번째 대규모 방법론 개편.",
+     "evidence": "THE 2024 방법론 변경 안내",
+     "break": true
+    },
+    {
+     "edition": 2024,
+     "kind": "methodology",
+     "ko": "지표가 13개에서 18개로 늘고 '인용' 영역(30%)이 '연구 질' 영역으로 바뀌었다. 산업 영역은 2.5%에서 4%가 되며 특허가 추가됐다.",
+     "evidence": "THE 2024 방법론 변경 안내",
+     "break": true
+    }
+   ],
+   "first_edition": 2011,
+   "home_url": "https://www.timeshighereducation.com/world-university-rankings/2026/world-ranking",
+   "rank_reporting": "상위권은 개별 순위(공동 순위는 '='), 그 아래는 구간. 'Reporter'는 자료만 내고 순위가 없는 대학"
+  },
+  "qs": {
+   "name_ko": "QS 세계대학순위",
+   "name_en": "QS World University Rankings",
+   "publisher": "QS Quacquarelli Symonds",
+   "survey": null,
+   "collected": false,
+   "changes": [],
+   "home_url": "https://www.topuniversities.com/world-university-rankings"
+  },
+  "usnews": {
+   "name_ko": "U.S. News 세계 대학순위",
+   "name_en": "U.S. News Best Global Universities",
+   "publisher": "U.S. News & World Report",
+   "survey": null,
+   "collected": false,
+   "not_collected_reason": "공식 사이트 응답이 없어 이용약관·방법론을 확인하지 못했다.",
+   "changes": []
+  },
+  "joongang": {
+   "name_ko": "중앙일보 대학평가",
+   "name_en": "JoongAng Ilbo University Evaluation",
+   "publisher": "중앙일보",
+   "first_edition": 1994,
+   "has_composite": true,
+   "collected": true,
+   "survey": true,
+   "home_url": "https://news.nate.com/view/20261124n01417",
+   "methodology_url": "https://m.news.nate.com/view/20261124n01411",
+   "weights": {
+    "editions": "2026년 종합평가(240점 만점, 공식 발표 그래픽 기준)",
+    "items": [
+     {
+      "key": "교수연구",
+      "ko": "교수 연구(외부·교내 연구비, 논문·피인용, 기술이전 등 10개 지표)",
+      "group": "research",
+      "w": 33.33333333333333
+     },
+     {
+      "key": "교육여건",
+      "ko": "교육 여건(장학금, 교육비, 기부금, 기숙사, 외국인 학생 등 8개 지표)",
+      "group": "education",
+      "w": 22.916666666666664
+     },
+     {
+      "key": "학생성과",
+      "ko": "학생 성과(취업률, 진학률, 중도포기율, 창업 등 10개 지표)",
+      "group": "employability",
+      "w": 31.25
+     },
+     {
+      "key": "평판도",
+      "ko": "평판도 조사(기업·고교·교사·학부모)",
+      "group": "reputation",
+      "w": 12.5
+     }
+    ]
+   },
+   "weights_note": "점수는 만점 대비 비율(%)로 환산해 그렸다. 2025년은 290점 만점(교수연구 95, 교육여건 75, 학생성과 80, 평판도 40).",
+   "changes": [
+    {
+     "edition": 2026,
+     "kind": "methodology",
+     "ko": "총점이 290점에서 240점으로 바뀌고 지표·배점이 조정됐다(교수연구 95→80, 교육여건 75→55, 학생성과 80→75, 평판도 40→30).",
+     "evidence": "2025·2026 중앙일보 '어떻게 평가했나' 그래픽",
+     "break": true
+    }
+   ],
+   "rank_reporting": "종합평가 대상 4년제 대학(2025년 53곳, 2026년 55곳) 중 상위 30위를 기사로 공개. 점수는 정수, 같은 점수는 공동 순위. KAIST·POSTECH 등은 종합평가가 아닌 학문분야 평가 대상"
+  },
+  "hankyung": {
+   "name_ko": "INUE·한경 대학평가",
+   "name_en": "INUE·Hankyung Korean University Rankings",
+   "publisher": "한국경제신문·대학평가연구원(INUE)",
+   "first_edition": 2025,
+   "has_composite": true,
+   "collected": true,
+   "survey": false,
+   "home_url": "https://www.hankyung.com/article/2025092443477",
+   "weights": {
+    "editions": "2025년(공식 발표 표 기준)",
+    "items": [
+     {
+      "key": "연구성과",
+      "ko": "연구 성과(평판도, 외부연구비, 교원 1인당 연구비·논문, 기술이전, 특허)",
+      "group": "research",
+      "w": 38
+     },
+     {
+      "key": "교육혁신",
+      "ko": "교육 혁신",
+      "group": "education",
+      "w": 37
+     },
+     {
+      "key": "지속가능성",
+      "ko": "지속가능성",
+      "group": "sustainability",
+      "w": 25
+     }
+    ]
+   },
+   "changes": [],
+   "rank_reporting": "상위 114개 대학 종합순위와 부문 점수(소수 둘째 자리)를 표로 공개"
+  }
+ }
+}

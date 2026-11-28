@@ -1,0 +1,1465 @@
+{
+"GH": {
+"ko": "가나",
+"en": "Ghana",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "288"
+},
+"GA": {
+"ko": "가봉",
+"en": "Gabon",
+"continent": "africa",
+"region_ko": "중앙아프리카",
+"m49": "266"
+},
+"GY": {
+"ko": "가이아나",
+"en": "Guyana",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "328"
+},
+"GM": {
+"ko": "감비아",
+"en": "Gambia",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "270"
+},
+"GT": {
+"ko": "과테말라",
+"en": "Guatemala",
+"continent": "north_america",
+"region_ko": "중앙아메리카",
+"m49": "320"
+},
+"GD": {
+"ko": "그레나다",
+"en": "Grenada",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "308"
+},
+"GR": {
+"ko": "그리스",
+"en": "Greece",
+"continent": "europe",
+"region_ko": "남유럽",
+"m49": "300"
+},
+"GN": {
+"ko": "기니",
+"en": "Guinea",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "324"
+},
+"GW": {
+"ko": "기니비사우",
+"en": "Guinea-Bissau",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "624"
+},
+"NA": {
+"ko": "나미비아",
+"en": "Namibia",
+"continent": "africa",
+"region_ko": "남아프리카",
+"m49": "516"
+},
+"NR": {
+"ko": "나우루",
+"en": "Nauru",
+"continent": "oceania",
+"region_ko": "미크로네시아",
+"m49": "520"
+},
+"NG": {
+"ko": "나이지리아",
+"en": "Nigeria",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "566"
+},
+"SS": {
+"ko": "남수단",
+"en": "South Sudan",
+"continent": "africa",
+"region_ko": "중앙아프리카",
+"m49": "728"
+},
+"ZA": {
+"ko": "남아프리카공화국",
+"en": "South Africa",
+"continent": "africa",
+"region_ko": "남아프리카",
+"m49": "710"
+},
+"NL": {
+"ko": "네덜란드",
+"en": "Netherlands",
+"continent": "europe",
+"region_ko": "서유럽",
+"m49": "528"
+},
+"NP": {
+"ko": "네팔",
+"en": "Nepal",
+"continent": "asia",
+"region_ko": "남아시아",
+"m49": "524"
+},
+"NO": {
+"ko": "노르웨이",
+"en": "Norway",
+"continent": "europe",
+"region_ko": "북유럽",
+"m49": "578"
+},
+"NZ": {
+"ko": "뉴질랜드",
+"en": "New Zealand",
+"continent": "oceania",
+"region_ko": "오스트레일리아·뉴질랜드",
+"m49": "554"
+},
+"NE": {
+"ko": "니제르",
+"en": "Niger",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "562"
+},
+"NI": {
+"ko": "니카라과",
+"en": "Nicaragua",
+"continent": "north_america",
+"region_ko": "중앙아메리카",
+"m49": "558"
+},
+"KR": {
+"ko": "대한민국",
+"en": "South Korea",
+"continent": "asia",
+"region_ko": "동아시아",
+"m49": "410"
+},
+"DK": {
+"ko": "덴마크",
+"en": "Denmark",
+"continent": "europe",
+"region_ko": "북유럽",
+"m49": "208"
+},
+"DM": {
+"ko": "도미니카 연방",
+"en": "Dominica",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "212"
+},
+"DO": {
+"ko": "도미니카공화국",
+"en": "Dominican Republic",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "214"
+},
+"DE": {
+"ko": "독일",
+"en": "Germany",
+"continent": "europe",
+"region_ko": "서유럽",
+"m49": "276"
+},
+"TL": {
+"ko": "동티모르",
+"en": "Timor-Leste",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "626"
+},
+"LA": {
+"ko": "라오스",
+"en": "Laos",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "418"
+},
+"LR": {
+"ko": "라이베리아",
+"en": "Liberia",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "430"
+},
+"LV": {
+"ko": "라트비아",
+"en": "Latvia",
+"continent": "europe",
+"region_ko": "북유럽",
+"m49": "428"
+},
+"RU": {
+"ko": "러시아",
+"en": "Russia",
+"continent": "europe",
+"region_ko": "동유럽",
+"m49": "643"
+},
+"LB": {
+"ko": "레바논",
+"en": "Lebanon",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "422"
+},
+"LS": {
+"ko": "레소토",
+"en": "Lesotho",
+"continent": "africa",
+"region_ko": "남아프리카",
+"m49": "426"
+},
+"RO": {
+"ko": "루마니아",
+"en": "Romania",
+"continent": "europe",
+"region_ko": "남동유럽",
+"m49": "642"
+},
+"LU": {
+"ko": "룩셈부르크",
+"en": "Luxembourg",
+"continent": "europe",
+"region_ko": "서유럽",
+"m49": "442"
+},
+"RW": {
+"ko": "르완다",
+"en": "Rwanda",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "646"
+},
+"LY": {
+"ko": "리비아",
+"en": "Libya",
+"continent": "africa",
+"region_ko": "북아프리카",
+"m49": "434"
+},
+"LT": {
+"ko": "리투아니아",
+"en": "Lithuania",
+"continent": "europe",
+"region_ko": "북유럽",
+"m49": "440"
+},
+"LI": {
+"ko": "리히텐슈타인",
+"en": "Liechtenstein",
+"continent": "europe",
+"region_ko": "서유럽",
+"m49": "438"
+},
+"MG": {
+"ko": "마다가스카르",
+"en": "Madagascar",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "450"
+},
+"MH": {
+"ko": "마셜 제도",
+"en": "Marshall Islands",
+"continent": "oceania",
+"region_ko": "미크로네시아",
+"m49": "584"
+},
+"MW": {
+"ko": "말라위",
+"en": "Malawi",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "454"
+},
+"MY": {
+"ko": "말레이시아",
+"en": "Malaysia",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "458"
+},
+"ML": {
+"ko": "말리",
+"en": "Mali",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "466"
+},
+"MX": {
+"ko": "멕시코",
+"en": "Mexico",
+"continent": "north_america",
+"region_ko": "북아메리카",
+"m49": "484"
+},
+"MC": {
+"ko": "모나코",
+"en": "Monaco",
+"continent": "europe",
+"region_ko": "서유럽",
+"m49": "492"
+},
+"MA": {
+"ko": "모로코",
+"en": "Morocco",
+"continent": "africa",
+"region_ko": "북아프리카",
+"m49": "504"
+},
+"MU": {
+"ko": "모리셔스",
+"en": "Mauritius",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "480"
+},
+"MR": {
+"ko": "모리타니",
+"en": "Mauritania",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "478"
+},
+"MZ": {
+"ko": "모잠비크",
+"en": "Mozambique",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "508"
+},
+"ME": {
+"ko": "몬테네그로",
+"en": "Montenegro",
+"continent": "europe",
+"region_ko": "남동유럽",
+"m49": "499"
+},
+"MD": {
+"ko": "몰도바",
+"en": "Moldova",
+"continent": "europe",
+"region_ko": "동유럽",
+"m49": "498"
+},
+"MV": {
+"ko": "몰디브",
+"en": "Maldives",
+"continent": "asia",
+"region_ko": "남아시아",
+"m49": "462"
+},
+"MT": {
+"ko": "몰타",
+"en": "Malta",
+"continent": "europe",
+"region_ko": "남유럽",
+"m49": "470"
+},
+"MN": {
+"ko": "몽골",
+"en": "Mongolia",
+"continent": "asia",
+"region_ko": "동아시아",
+"m49": "496"
+},
+"US": {
+"ko": "미국",
+"en": "United States",
+"continent": "north_america",
+"region_ko": "북아메리카",
+"m49": "840"
+},
+"MM": {
+"ko": "미얀마",
+"en": "Myanmar",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "104"
+},
+"FM": {
+"ko": "미크로네시아 연방",
+"en": "Micronesia",
+"continent": "oceania",
+"region_ko": "미크로네시아",
+"m49": "583"
+},
+"VU": {
+"ko": "바누아투",
+"en": "Vanuatu",
+"continent": "oceania",
+"region_ko": "멜라네시아",
+"m49": "548"
+},
+"BH": {
+"ko": "바레인",
+"en": "Bahrain",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "048"
+},
+"BB": {
+"ko": "바베이도스",
+"en": "Barbados",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "052"
+},
+"VA": {
+"ko": "바티칸 시국",
+"en": "Vatican City",
+"continent": "europe",
+"region_ko": "남유럽",
+"m49": "336"
+},
+"BS": {
+"ko": "바하마",
+"en": "Bahamas",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "044"
+},
+"BD": {
+"ko": "방글라데시",
+"en": "Bangladesh",
+"continent": "asia",
+"region_ko": "남아시아",
+"m49": "050"
+},
+"BJ": {
+"ko": "베냉",
+"en": "Benin",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "204"
+},
+"VE": {
+"ko": "베네수엘라",
+"en": "Venezuela",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "862"
+},
+"VN": {
+"ko": "베트남",
+"en": "Vietnam",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "704"
+},
+"BE": {
+"ko": "벨기에",
+"en": "Belgium",
+"continent": "europe",
+"region_ko": "서유럽",
+"m49": "056"
+},
+"BY": {
+"ko": "벨라루스",
+"en": "Belarus",
+"continent": "europe",
+"region_ko": "동유럽",
+"m49": "112"
+},
+"BZ": {
+"ko": "벨리즈",
+"en": "Belize",
+"continent": "north_america",
+"region_ko": "중앙아메리카",
+"m49": "084"
+},
+"BA": {
+"ko": "보스니아 헤르체고비나",
+"en": "Bosnia and Herzegovina",
+"continent": "europe",
+"region_ko": "남동유럽",
+"m49": "070"
+},
+"BW": {
+"ko": "보츠와나",
+"en": "Botswana",
+"continent": "africa",
+"region_ko": "남아프리카",
+"m49": "072"
+},
+"BO": {
+"ko": "볼리비아",
+"en": "Bolivia",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "068"
+},
+"BI": {
+"ko": "부룬디",
+"en": "Burundi",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "108"
+},
+"BF": {
+"ko": "부르키나파소",
+"en": "Burkina Faso",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "854"
+},
+"BT": {
+"ko": "부탄",
+"en": "Bhutan",
+"continent": "asia",
+"region_ko": "남아시아",
+"m49": "064"
+},
+"MK": {
+"ko": "북마케도니아",
+"en": "North Macedonia",
+"continent": "europe",
+"region_ko": "남동유럽",
+"m49": "807"
+},
+"KP": {
+"ko": "북한",
+"en": "North Korea",
+"continent": "asia",
+"region_ko": "동아시아",
+"m49": "408"
+},
+"BG": {
+"ko": "불가리아",
+"en": "Bulgaria",
+"continent": "europe",
+"region_ko": "남동유럽",
+"m49": "100"
+},
+"BR": {
+"ko": "브라질",
+"en": "Brazil",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "076"
+},
+"BN": {
+"ko": "브루나이",
+"en": "Brunei",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "096"
+},
+"WS": {
+"ko": "사모아",
+"en": "Samoa",
+"continent": "oceania",
+"region_ko": "폴리네시아",
+"m49": "882"
+},
+"SA": {
+"ko": "사우디아라비아",
+"en": "Saudi Arabia",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "682"
+},
+"SM": {
+"ko": "산마리노",
+"en": "San Marino",
+"continent": "europe",
+"region_ko": "남유럽",
+"m49": "674"
+},
+"ST": {
+"ko": "상투메 프린시페",
+"en": "São Tomé and Príncipe",
+"continent": "africa",
+"region_ko": "중앙아프리카",
+"m49": "678"
+},
+"SN": {
+"ko": "세네갈",
+"en": "Senegal",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "686"
+},
+"RS": {
+"ko": "세르비아",
+"en": "Serbia",
+"continent": "europe",
+"region_ko": "남동유럽",
+"m49": "688"
+},
+"SC": {
+"ko": "세이셸",
+"en": "Seychelles",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "690"
+},
+"LC": {
+"ko": "세인트루시아",
+"en": "Saint Lucia",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "662"
+},
+"VC": {
+"ko": "세인트빈센트 그레나딘",
+"en": "Saint Vincent and the Grenadines",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "670"
+},
+"KN": {
+"ko": "세인트키츠 네비스",
+"en": "Saint Kitts and Nevis",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "659"
+},
+"SO": {
+"ko": "소말리아",
+"en": "Somalia",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "706"
+},
+"SB": {
+"ko": "솔로몬 제도",
+"en": "Solomon Islands",
+"continent": "oceania",
+"region_ko": "멜라네시아",
+"m49": "090"
+},
+"SD": {
+"ko": "수단",
+"en": "Sudan",
+"continent": "africa",
+"region_ko": "북아프리카",
+"m49": "729"
+},
+"SR": {
+"ko": "수리남",
+"en": "Suriname",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "740"
+},
+"LK": {
+"ko": "스리랑카",
+"en": "Sri Lanka",
+"continent": "asia",
+"region_ko": "남아시아",
+"m49": "144"
+},
+"SE": {
+"ko": "스웨덴",
+"en": "Sweden",
+"continent": "europe",
+"region_ko": "북유럽",
+"m49": "752"
+},
+"CH": {
+"ko": "스위스",
+"en": "Switzerland",
+"continent": "europe",
+"region_ko": "서유럽",
+"m49": "756"
+},
+"ES": {
+"ko": "스페인",
+"en": "Spain",
+"continent": "europe",
+"region_ko": "남유럽",
+"m49": "724"
+},
+"SK": {
+"ko": "슬로바키아",
+"en": "Slovakia",
+"continent": "europe",
+"region_ko": "중부 유럽",
+"m49": "703"
+},
+"SI": {
+"ko": "슬로베니아",
+"en": "Slovenia",
+"continent": "europe",
+"region_ko": "중부 유럽",
+"m49": "705"
+},
+"SY": {
+"ko": "시리아",
+"en": "Syria",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "760"
+},
+"SL": {
+"ko": "시에라리온",
+"en": "Sierra Leone",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "694"
+},
+"SG": {
+"ko": "싱가포르",
+"en": "Singapore",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "702"
+},
+"AE": {
+"ko": "아랍에미리트",
+"en": "United Arab Emirates",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "784"
+},
+"AM": {
+"ko": "아르메니아",
+"en": "Armenia",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "051"
+},
+"AR": {
+"ko": "아르헨티나",
+"en": "Argentina",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "032"
+},
+"IS": {
+"ko": "아이슬란드",
+"en": "Iceland",
+"continent": "europe",
+"region_ko": "북유럽",
+"m49": "352"
+},
+"HT": {
+"ko": "아이티",
+"en": "Haiti",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "332"
+},
+"IE": {
+"ko": "아일랜드",
+"en": "Ireland",
+"continent": "europe",
+"region_ko": "북유럽",
+"m49": "372"
+},
+"AZ": {
+"ko": "아제르바이잔",
+"en": "Azerbaijan",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "031"
+},
+"AF": {
+"ko": "아프가니스탄",
+"en": "Afghanistan",
+"continent": "asia",
+"region_ko": "남아시아",
+"m49": "004"
+},
+"AD": {
+"ko": "안도라",
+"en": "Andorra",
+"continent": "europe",
+"region_ko": "남유럽",
+"m49": "020"
+},
+"AL": {
+"ko": "알바니아",
+"en": "Albania",
+"continent": "europe",
+"region_ko": "남동유럽",
+"m49": "008"
+},
+"DZ": {
+"ko": "알제리",
+"en": "Algeria",
+"continent": "africa",
+"region_ko": "북아프리카",
+"m49": "012"
+},
+"AO": {
+"ko": "앙골라",
+"en": "Angola",
+"continent": "africa",
+"region_ko": "중앙아프리카",
+"m49": "024"
+},
+"AG": {
+"ko": "앤티가 바부다",
+"en": "Antigua and Barbuda",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "028"
+},
+"ER": {
+"ko": "에리트레아",
+"en": "Eritrea",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "232"
+},
+"SZ": {
+"ko": "에스와티니",
+"en": "Eswatini",
+"continent": "africa",
+"region_ko": "남아프리카",
+"m49": "748"
+},
+"EE": {
+"ko": "에스토니아",
+"en": "Estonia",
+"continent": "europe",
+"region_ko": "북유럽",
+"m49": "233"
+},
+"EC": {
+"ko": "에콰도르",
+"en": "Ecuador",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "218"
+},
+"ET": {
+"ko": "에티오피아",
+"en": "Ethiopia",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "231"
+},
+"SV": {
+"ko": "엘살바도르",
+"en": "El Salvador",
+"continent": "north_america",
+"region_ko": "중앙아메리카",
+"m49": "222"
+},
+"GB": {
+"ko": "영국",
+"en": "United Kingdom",
+"continent": "europe",
+"region_ko": "북유럽",
+"m49": "826"
+},
+"YE": {
+"ko": "예멘",
+"en": "Yemen",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "887"
+},
+"OM": {
+"ko": "오만",
+"en": "Oman",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "512"
+},
+"AU": {
+"ko": "오스트레일리아",
+"en": "Australia",
+"continent": "oceania",
+"region_ko": "오스트레일리아·뉴질랜드",
+"m49": "036"
+},
+"AT": {
+"ko": "오스트리아",
+"en": "Austria",
+"continent": "europe",
+"region_ko": "중부 유럽",
+"m49": "040"
+},
+"HN": {
+"ko": "온두라스",
+"en": "Honduras",
+"continent": "north_america",
+"region_ko": "중앙아메리카",
+"m49": "340"
+},
+"JO": {
+"ko": "요르단",
+"en": "Jordan",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "400"
+},
+"UG": {
+"ko": "우간다",
+"en": "Uganda",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "800"
+},
+"UY": {
+"ko": "우루과이",
+"en": "Uruguay",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "858"
+},
+"UZ": {
+"ko": "우즈베키스탄",
+"en": "Uzbekistan",
+"continent": "asia",
+"region_ko": "중앙아시아",
+"m49": "860"
+},
+"UA": {
+"ko": "우크라이나",
+"en": "Ukraine",
+"continent": "europe",
+"region_ko": "동유럽",
+"m49": "804"
+},
+"IQ": {
+"ko": "이라크",
+"en": "Iraq",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "368"
+},
+"IR": {
+"ko": "이란",
+"en": "Iran",
+"continent": "asia",
+"region_ko": "남아시아",
+"m49": "364"
+},
+"IL": {
+"ko": "이스라엘",
+"en": "Israel",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "376"
+},
+"EG": {
+"ko": "이집트",
+"en": "Egypt",
+"continent": "africa",
+"region_ko": "북아프리카",
+"m49": "818"
+},
+"IT": {
+"ko": "이탈리아",
+"en": "Italy",
+"continent": "europe",
+"region_ko": "남유럽",
+"m49": "380"
+},
+"IN": {
+"ko": "인도",
+"en": "India",
+"continent": "asia",
+"region_ko": "남아시아",
+"m49": "356"
+},
+"ID": {
+"ko": "인도네시아",
+"en": "Indonesia",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "360"
+},
+"JP": {
+"ko": "일본",
+"en": "Japan",
+"continent": "asia",
+"region_ko": "동아시아",
+"m49": "392"
+},
+"JM": {
+"ko": "자메이카",
+"en": "Jamaica",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "388"
+},
+"ZM": {
+"ko": "잠비아",
+"en": "Zambia",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "894"
+},
+"GQ": {
+"ko": "적도기니",
+"en": "Equatorial Guinea",
+"continent": "africa",
+"region_ko": "중앙아프리카",
+"m49": "226"
+},
+"GE": {
+"ko": "조지아",
+"en": "Georgia",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "268"
+},
+"CN": {
+"ko": "중국",
+"en": "China",
+"continent": "asia",
+"region_ko": "동아시아",
+"m49": "156"
+},
+"CF": {
+"ko": "중앙아프리카공화국",
+"en": "Central African Republic",
+"continent": "africa",
+"region_ko": "중앙아프리카",
+"m49": "140"
+},
+"DJ": {
+"ko": "지부티",
+"en": "Djibouti",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "262"
+},
+"ZW": {
+"ko": "짐바브웨",
+"en": "Zimbabwe",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "716"
+},
+"TD": {
+"ko": "차드",
+"en": "Chad",
+"continent": "africa",
+"region_ko": "중앙아프리카",
+"m49": "148"
+},
+"CZ": {
+"ko": "체코",
+"en": "Czechia",
+"continent": "europe",
+"region_ko": "중부 유럽",
+"m49": "203"
+},
+"CL": {
+"ko": "칠레",
+"en": "Chile",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "152"
+},
+"CM": {
+"ko": "카메룬",
+"en": "Cameroon",
+"continent": "africa",
+"region_ko": "중앙아프리카",
+"m49": "120"
+},
+"CV": {
+"ko": "카보베르데",
+"en": "Cape Verde",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "132"
+},
+"KZ": {
+"ko": "카자흐스탄",
+"en": "Kazakhstan",
+"continent": "asia",
+"region_ko": "중앙아시아",
+"m49": "398"
+},
+"QA": {
+"ko": "카타르",
+"en": "Qatar",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "634"
+},
+"KH": {
+"ko": "캄보디아",
+"en": "Cambodia",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "116"
+},
+"CA": {
+"ko": "캐나다",
+"en": "Canada",
+"continent": "north_america",
+"region_ko": "북아메리카",
+"m49": "124"
+},
+"KE": {
+"ko": "케냐",
+"en": "Kenya",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "404"
+},
+"KM": {
+"ko": "코모로",
+"en": "Comoros",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "174"
+},
+"CR": {
+"ko": "코스타리카",
+"en": "Costa Rica",
+"continent": "north_america",
+"region_ko": "중앙아메리카",
+"m49": "188"
+},
+"CI": {
+"ko": "코트디부아르",
+"en": "Ivory Coast",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "384"
+},
+"CO": {
+"ko": "콜롬비아",
+"en": "Colombia",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "170"
+},
+"CG": {
+"ko": "콩고 공화국",
+"en": "Congo",
+"continent": "africa",
+"region_ko": "중앙아프리카",
+"m49": "178"
+},
+"CD": {
+"ko": "콩고민주공화국",
+"en": "DR Congo",
+"continent": "africa",
+"region_ko": "중앙아프리카",
+"m49": "180"
+},
+"CU": {
+"ko": "쿠바",
+"en": "Cuba",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "192"
+},
+"KW": {
+"ko": "쿠웨이트",
+"en": "Kuwait",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "414"
+},
+"HR": {
+"ko": "크로아티아",
+"en": "Croatia",
+"continent": "europe",
+"region_ko": "남동유럽",
+"m49": "191"
+},
+"KG": {
+"ko": "키르기스스탄",
+"en": "Kyrgyzstan",
+"continent": "asia",
+"region_ko": "중앙아시아",
+"m49": "417"
+},
+"KI": {
+"ko": "키리바시",
+"en": "Kiribati",
+"continent": "oceania",
+"region_ko": "미크로네시아",
+"m49": "296"
+},
+"CY": {
+"ko": "키프로스",
+"en": "Cyprus",
+"continent": "europe",
+"region_ko": "남유럽",
+"m49": "196"
+},
+"TJ": {
+"ko": "타지키스탄",
+"en": "Tajikistan",
+"continent": "asia",
+"region_ko": "중앙아시아",
+"m49": "762"
+},
+"TZ": {
+"ko": "탄자니아",
+"en": "Tanzania",
+"continent": "africa",
+"region_ko": "동아프리카",
+"m49": "834"
+},
+"TH": {
+"ko": "태국",
+"en": "Thailand",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "764"
+},
+"TG": {
+"ko": "토고",
+"en": "Togo",
+"continent": "africa",
+"region_ko": "서아프리카",
+"m49": "768"
+},
+"TO": {
+"ko": "통가",
+"en": "Tonga",
+"continent": "oceania",
+"region_ko": "폴리네시아",
+"m49": "776"
+},
+"TM": {
+"ko": "투르크메니스탄",
+"en": "Turkmenistan",
+"continent": "asia",
+"region_ko": "중앙아시아",
+"m49": "795"
+},
+"TV": {
+"ko": "투발루",
+"en": "Tuvalu",
+"continent": "oceania",
+"region_ko": "폴리네시아",
+"m49": "798"
+},
+"TN": {
+"ko": "튀니지",
+"en": "Tunisia",
+"continent": "africa",
+"region_ko": "북아프리카",
+"m49": "788"
+},
+"TR": {
+"ko": "튀르키예",
+"en": "Türkiye",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "792"
+},
+"TT": {
+"ko": "트리니다드 토바고",
+"en": "Trinidad and Tobago",
+"continent": "north_america",
+"region_ko": "카리브해",
+"m49": "780"
+},
+"PA": {
+"ko": "파나마",
+"en": "Panama",
+"continent": "north_america",
+"region_ko": "중앙아메리카",
+"m49": "591"
+},
+"PY": {
+"ko": "파라과이",
+"en": "Paraguay",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "600"
+},
+"PK": {
+"ko": "파키스탄",
+"en": "Pakistan",
+"continent": "asia",
+"region_ko": "남아시아",
+"m49": "586"
+},
+"PG": {
+"ko": "파푸아뉴기니",
+"en": "Papua New Guinea",
+"continent": "oceania",
+"region_ko": "멜라네시아",
+"m49": "598"
+},
+"PW": {
+"ko": "팔라우",
+"en": "Palau",
+"continent": "oceania",
+"region_ko": "미크로네시아",
+"m49": "585"
+},
+"PS": {
+"ko": "팔레스타인",
+"en": "Palestine",
+"continent": "asia",
+"region_ko": "서아시아",
+"m49": "275"
+},
+"PE": {
+"ko": "페루",
+"en": "Peru",
+"continent": "south_america",
+"region_ko": "남아메리카",
+"m49": "604"
+},
+"PT": {
+"ko": "포르투갈",
+"en": "Portugal",
+"continent": "europe",
+"region_ko": "남유럽",
+"m49": "620"
+},
+"PL": {
+"ko": "폴란드",
+"en": "Poland",
+"continent": "europe",
+"region_ko": "중부 유럽",
+"m49": "616"
+},
+"FR": {
+"ko": "프랑스",
+"en": "France",
+"continent": "europe",
+"region_ko": "서유럽",
+"m49": "250"
+},
+"FJ": {
+"ko": "피지",
+"en": "Fiji",
+"continent": "oceania",
+"region_ko": "멜라네시아",
+"m49": "242"
+},
+"FI": {
+"ko": "핀란드",
+"en": "Finland",
+"continent": "europe",
+"region_ko": "북유럽",
+"m49": "246"
+},
+"PH": {
+"ko": "필리핀",
+"en": "Philippines",
+"continent": "asia",
+"region_ko": "동남아시아",
+"m49": "608"
+},
+"HU": {
+"ko": "헝가리",
+"en": "Hungary",
+"continent": "europe",
+"region_ko": "중부 유럽",
+"m49": "348"
+},
+"HK": {
+"ko": "홍콩",
+"en": "Hong Kong",
+"continent": "asia",
+"region_ko": null,
+"m49": "344"
+},
+"TW": {
+"ko": "대만",
+"en": "Taiwan",
+"continent": "asia",
+"region_ko": null,
+"m49": "158"
+},
+"MO": {
+"ko": "마카오",
+"en": "Macao",
+"continent": "asia",
+"region_ko": null,
+"m49": "446"
+},
+"PR": {
+"ko": "푸에르토리코",
+"en": "Puerto Rico",
+"continent": "americas",
+"region_ko": null,
+"m49": "630"
+},
+"XK": {
+"ko": "코소보",
+"en": "Kosovo",
+"continent": "europe",
+"region_ko": null,
+"m49": null
+},
+"GL": {
+"ko": "그린란드",
+"en": "Greenland",
+"continent": "americas",
+"region_ko": null,
+"m49": "304"
+},
+"RE": {
+"ko": "레위니옹",
+"en": "Réunion",
+"continent": "africa",
+"region_ko": null,
+"m49": "638"
+},
+"GP": {
+"ko": "과들루프",
+"en": "Guadeloupe",
+"continent": "americas",
+"region_ko": null,
+"m49": "312"
+},
+"NC": {
+"ko": "누벨칼레도니",
+"en": "New Caledonia",
+"continent": "oceania",
+"region_ko": null,
+"m49": "540"
+},
+"PF": {
+"ko": "프랑스령 폴리네시아",
+"en": "French Polynesia",
+"continent": "oceania",
+"region_ko": null,
+"m49": "258"
+},
+"GU": {
+"ko": "괌",
+"en": "Guam",
+"continent": "oceania",
+"region_ko": null,
+"m49": "316"
+},
+"FO": {
+"ko": "페로 제도",
+"en": "Faroe Islands",
+"continent": "europe",
+"region_ko": null,
+"m49": "234"
+},
+"CW": {
+"ko": "퀴라소",
+"en": "Curaçao",
+"continent": "americas",
+"region_ko": null,
+"m49": "531"
+},
+"BM": {
+"ko": "버뮤다",
+"en": "Bermuda",
+"continent": "americas",
+"region_ko": null,
+"m49": "060"
+}
+}
