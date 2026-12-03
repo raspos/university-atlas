@@ -139,3 +139,7 @@ python -m pytest -q tests             # (저장소 루트에서, PYTHONPATH=pipe
 모형 2.0.0-beta.2. 공개 수치 정밀도를 보존했고 여섯 모형의 순위·점수 재현 검사가 통과했다. CLI 자동 갱신과 Python 26개·웹 5개·13개 화면 검증을 완료했다. 공개·푸시만 승인 대기다. 상세: [추가 기획서 반영 보고서](UI_UX_2026-12-03.md).
 
 2026-12-03 사용자가 GitHub 게시와 `univ-atlas.databrew.co.kr` 공개를 승인했다. 기존 공개·푸시 승인 대기 문구는 이 요청으로 해소되었으며, GitHub Pages의 main 배포로 진행한다.
+
+## 10. 영어 버전
+
+13개 전체 화면에 한국어·영어 전환을 추가했다. 영어 주소는 `https://univ-atlas.databrew.co.kr/#/?lang=en`이며 화면·유형 선택을 유지한다. 평가 대상 153곳의 영문명은 기존 식별 자료를 사용한다. 공개 JSON·모형·점수는 변경하지 않았다. 유지보수와 검증 기록은 [ENGLISH_VERSION.md](ENGLISH_VERSION.md).

@@ -25,3 +25,7 @@ python -m ua.refresh
 웹: React + TypeScript + Vite + Recharts + d3-geo, HashRouter(공유 URL `#/u/<대학 ID>`, `#/compare?ids=a,b`).
 
 최초 웹 의존성 설치는 web 폴더에서 `npm ci`. 갱신 명령은 원자료 정제 → 식별 → 모형·보고서·충족률·버전 생성 → 감사와 로컬 데이터 교체 → Python·웹 테스트 → 웹 빌드를 수행하며 실패한 단계에서 멈춘다. Git commit·push·외부 배포는 실행하지 않는다. 공식 순위 확정과 공개·푸시는 별도 사용자 승인 후 진행한다.
+
+## English version
+
+[Open University Atlas in English](https://univ-atlas.databrew.co.kr/#/?lang=en). Use the header language switch to keep your current page and university type. [Localization and validation notes](docs/ENGLISH_VERSION.md).

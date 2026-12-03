@@ -33,3 +33,5 @@ table.data tr:hover td { background: #F1ECE1; }
 .atlas-ranking-table > tbody > tr > td:first-child { padding-left: 10px; }
 .atlas-sim-row { transition: top 500ms cubic-bezier(.2,.8,.2,1); }
 @media (prefers-reduced-motion: reduce) { .atlas-sim-row { transition: none; } }
+
+html[lang="en"] .brand-translation { display: none; }
