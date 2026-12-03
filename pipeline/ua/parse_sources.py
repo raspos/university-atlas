@@ -154,9 +154,7 @@ TREND_FIELDS = {
     "041_faculty": [("전임교원 계", "faculty", "명"), ("비전임교원 계", "faculty_non", "명")],
     "047_spf": [("전임교원1인당학생수(학생정원기준)", "spf", "명"), ("전임교원1인당학생수(재학생기준)", "spf_enrolled", "명")],
     "043_faculty_ratio": [("전임교원 확보율(학생정원 기준)", "faculty_ratio", "%")],
-    "051_papers": [("전임교원1인당논문실적(국내)", "papers_dom_pf", "편"), ("전임교원1인당논문실적(국제)", "papers_intl_pf", "편"),
-                   ("논문실적(국제, SCI급/SCOPUS학술지)", "papers_sci", "편")],
-    "067_tuition": [("평균등록금(전체)", "tuition", "원·천원")],
+    "067_tuition": [("평균등록금(전체)", "tuition", "원·천원"), ("의학계열 학생정원", "med_quota", "명")],
     "073_edu_spend": [("총교육비", "edu_spend_total", "원·천원"), ("학생1인당교육비", "edu_spend", "원·천원")],
     "075_research_fund": [("교외 합계", "research_ext", "천원"), ("교내 합계", "research_int", "천원"),
                           ("전임교원 1인당 연구비(교외)", "research_ext_pf", "천원"), ("전임교원 1인당 연구비(교내)", "research_int_pf", "천원")],
@@ -164,9 +162,16 @@ TREND_FIELDS = {
     "093_dorm": [("기숙사수용률", "dorm", "%")],
     "085_tech_transfer": [("기술이전 건수", "tech_transfer_n", "건"), ("기술이전 수입료", "tech_transfer_fee", "천원")],
     "087_patent": [("국내특허 등록", "patent_dom", "건"), ("해외특허 등록", "patent_intl", "건")],
+    "051_papers": [("전임교원1인당논문실적(국내)", "papers_dom_pf", "편"), ("전임교원1인당논문실적(국제)", "papers_intl_pf", "편"),
+                   ("논문실적(국제, SCI급/SCOPUS학술지)", "papers_sci", "편"), ("전임\n교원", "faculty_papers", "명"),
+                   ("전임교원1인당논문실적(국제, SCI급/SCOPUS학술지)", "papers_sci_pf", "편")],
+    "089_land_ratio": [("재학생기준 교지확보율", "land_ratio", "%")],
+    "091_building_ratio": [("교사시설확보율(재학생기준)", "building_ratio", "%")],
+    "095_endowment_ratio": [("수익용기본재산확보율", "endowment_ratio", "%")],
+    "097_legal_burden": [("부담율", "legal_burden", "%")],
 }
 # 비율·1인당 값: 같은 행의 분모(입학정원·재학생·전임교원)가 0이면 0을 '해당 없음'(결측)으로 본다
-RATIO_KEYS = {"fill_rate", "competition", "enrolled_fill", "dropout", "employment", "spf", "spf_enrolled", "faculty_ratio",
+RATIO_KEYS = {"land_ratio", "building_ratio", "papers_sci_pf", "fill_rate", "competition", "enrolled_fill", "dropout", "employment", "spf", "spf_enrolled", "faculty_ratio",
               "papers_dom_pf", "papers_intl_pf", "tuition", "edu_spend", "research_ext_pf", "research_int_pf", "scholarship", "dorm"}
 DENOM_COLS = ["입학정원(학부)", "입학정원", "재학생수(학부)", "재학생수", "재학생", "전임교원수(학부+대학원)", "전임교원수", "졸업자"]
 BASE_COLS = ["공시연도", "대표학교코드", "학교코드", "학교명", "본분교명", "대학구분", "학교종류", "설립유형",
@@ -256,6 +261,31 @@ def parse_academyinfo():
     for s in schools.values():
         s.pop("_yr", None)
         s["names"] = {str(k): v for k, v in sorted(s["names"].items())}
+    # 진학률: 학과별 원자료(202·400)를 학교·공시연도로 합산해 다시 계산(진학자 / 졸업자 × 100)
+    adv = collections.defaultdict(lambda: [0, 0])
+    for stem in ("202_advance_raw_0823", "400_advance_raw_24"):
+        p = d / f"{stem}.xlsx"
+        if not p.exists():
+            continue
+        wb, _ = _open_xlsx(p)
+        ws = wb.worksheets[0]
+        ws.reset_dimensions()
+        it = ws.iter_rows(values_only=True)
+        head = [str(h).strip() if h is not None else "" for h in next(it)]
+        hi = {h: i for i, h in enumerate(head)}
+        gcols = [hi[c] for c in ("졸업자_남", "졸업자_여")]
+        acols = [i for h, i in hi.items() if (h.startswith("국내_계_") or (h.startswith("국외_") and not h.startswith("국외_계")))]
+        for r in it:
+            if not r or r[0] is None:
+                continue
+            k = (str(r[hi["학교코드"]]), int(r[hi["공시연도"]]))
+            adv[k][0] += sum(to_num(r[i]) or 0 for i in gcols)
+            adv[k][1] += sum(to_num(r[i]) or 0 for i in acols)
+    for (code, yr), (g, a) in adv.items():
+        if code in schools and g > 0:
+            values.append({"code": code, "year": yr, "base_year": None, "key": "advance_grads", "value": g, "raw": str(g), "unit": "명", "file": "advance", "col": "졸업자 합계"})
+            values.append({"code": code, "year": yr, "base_year": None, "key": "advance_n", "value": a, "raw": str(a), "unit": "명", "file": "advance", "col": "진학자 합계"})
+            values.append({"code": code, "year": yr, "base_year": None, "key": "advance_rate", "value": round(100 * a / g, 2), "raw": None, "unit": "%", "file": "advance", "col": "진학자/졸업자(재계산)"})
     write_json(config.CLEAN / "academyinfo_schools.json", list(schools.values()))
     write_json(config.CLEAN / "academyinfo_values.json", values)
     write_json(config.CLEAN / "academyinfo_parse_log.json", {"missing_cols": missing_cols, "repaired_metadata": repaired, "skipped_second_half_rows": skipped_half, "zero_as_na": zero_na}, compact=False)

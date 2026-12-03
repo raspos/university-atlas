@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import KrChart from "../components/KrChart";
+import AtlasDNA from "../components/AtlasDNA";
 import RankChart, { type RankSeries } from "../components/RankChart";
 import { CompareButton, Empty, Loading, Notes, Section, Tabs } from "../components/ui";
 import { useData, type Meta, type RankItem, type Univ } from "../lib/data";
@@ -102,7 +103,9 @@ export default function University() {
         </div>
       </header>
 
-      <Section title="주요 대학평가 결과">
+      {p.country === "KR" && <AtlasDNA eid={p.id} />}
+
+      <Section title="기존 대학평가 결과">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
           {[...INTL_AGS, ...(p.country === "KR" ? KR_AGS : [])].filter((ag) => meta.agency_editions[ag]?.length).map((ag) => (
             <Latest key={ag} label={AGENCY_FULL[ag]} item={lat(ag)} had={latest(ag)?.ed} href={AGENCY_SOURCE_URL[ag](latestEd(ag)!)} />
@@ -122,7 +125,7 @@ export default function University() {
             </> : <p className="text-[14px] text-ink-muted py-2">수록 안 됨</p>}
           </div>
         </div>
-        <Notes><p>평가기관마다 따로 적는다. 평균이나 종합점수는 내지 않는다. '수록 기록 없음'은 이 서비스가 그 평가에서 이 대학을 찾지 못했다는 뜻이다. 대학 식별이 확정되지 않아 다른 이름으로 따로 실렸을 수도 있다.</p></Notes>
+        <Notes><p>평가기관 결과는 기관마다 따로 적고, 서로 합치지 않는다. '수록 기록 없음'은 이 서비스가 그 평가에서 이 대학을 찾지 못했다는 뜻이다. 대학 식별이 확정되지 않아 다른 이름으로 따로 실렸을 수도 있다.</p></Notes>
       </Section>
 
       {series.length > 0 && (

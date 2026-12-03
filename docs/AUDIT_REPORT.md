@@ -18,12 +18,13 @@
 | 10 | 원본 ↔ 배포값 대조(표본) | 정상 | 표본 전부 일치 |
 | 11 | 방법론 단절 판의 변동 미계산 | 정상 | 단절 판 모두 변동 없음 처리 |
 | 12 | 출처 URL | 정상 | 18개 모두 200 |
-| 13 | 자체 종합순위·점수 미생성(라이덴 표에 순위 필드 없음) | 정상 | 없음 |
+| 13 | 라이덴 표에 순위 필드 없음(지표값만) | 정상 | 없음 |
 | 10.2 | 원본 ↔ 배포값 대조(CWUR·GRAS·THE·대학알리미·라이덴 표본) | 정상 | 표본 전부 일치 |
 | 14 | 대학알리미 연도 보존(정제본 → 배포본) | 정상 | 모든 지표 연도 보존 |
 | 15 | 국가별 상위권 대학 수 재계산(ARWU 4개 판 × 10·100위) | 정상 | 일치 |
 | 16 | 발견 수치 독립 재계산(ARWU 원자료 국가 문자열) | 정상 | 첫 판·최신 판 미·중·일·한 500위 안 대학 수 일치 |
 | 17 | 대학알리미 교차 대조(대학주요정보 2026 ↔ 공시 추이) | 정상 | 비교 727건, 차이 0건 [] |
+| 18 | ATLAS INDEX(가중치 합·지표 중복·결측 대체 없음·제외 사유·독립 재계산) | 정상 | 170개 대학 전부 재계산 순위 일치 |
 
 ## 수록 규모
 
@@ -42,9 +43,9 @@
 ```
 {
  "academyinfo|conflict_same_ror": 13,
- "academyinfo|linked": 208,
+ "academyinfo|linked": 210,
  "academyinfo|no_ko_label": 39,
- "academyinfo|not_main_campus": 54,
+ "academyinfo|not_main_campus": 52,
  "arwu|ambiguous": 6,
  "arwu|conflict_same_ror": 20,
  "arwu|linked": 2442,
@@ -75,11 +76,45 @@
  "kr_eval_unmatched": [],
  "ranking_tables": 604,
  "kr_year_dropped_mostly_zero": [
+  "building_ratio:2008",
+  "building_ratio:2009",
+  "building_ratio:2010",
+  "building_ratio:2011",
+  "building_ratio:2012",
+  "building_ratio:2013",
   "enrolled_fill:2008",
   "enrolled_fill:2009",
   "enrolled_fill:2010",
   "enrolled_fill:2011",
   "enrolled_fill:2012",
+  "land_ratio:2008",
+  "land_ratio:2009",
+  "land_ratio:2010",
+  "land_ratio:2011",
+  "land_ratio:2012",
+  "land_ratio:2013",
+  "land_ratio:2024",
+  "land_ratio:2025",
+  "land_ratio:2026",
+  "med_quota:2008",
+  "med_quota:2009",
+  "med_quota:2010",
+  "med_quota:2011",
+  "med_quota:2012",
+  "med_quota:2013",
+  "med_quota:2014",
+  "med_quota:2015",
+  "med_quota:2016",
+  "med_quota:2017",
+  "med_quota:2018",
+  "med_quota:2019",
+  "med_quota:2020",
+  "med_quota:2021",
+  "med_quota:2022",
+  "med_quota:2023",
+  "med_quota:2024",
+  "med_quota:2025",
+  "med_quota:2026",
   "spf_enrolled:2008",
   "spf_enrolled:2009",
   "spf_enrolled:2010",
@@ -88,7 +123,7 @@
   "spf_enrolled:2013"
  ],
  "kr_dup_base_year_dropped": 3885,
- "kr_zero_as_na": 1509,
+ "kr_zero_as_na": 1660,
  "kr_money_unit_converted_years": [
   "edu_spend:2010",
   "edu_spend:2011",

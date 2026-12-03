@@ -1,6 +1,6 @@
 """정제 데이터 → 배포 후보(data/staging). validate 를 통과하면 publish 가 web/public/data 로 옮긴다.
 
-자체 종합순위·점수를 만들지 않는다. 평가기관이 발표한 순위·점수와 공시값만 옮기고,
+평가기관 아카이브 부분은 발표된 순위·점수와 공시값만 옮긴다(평가기관 결과를 합치지 않는다). 자체 평가모형은 atlas_index.py 가 따로 만든다.
 집계(상위 N위 안 대학 수, 순위 상관 등)는 기관별로 따로 계산한다.
 """
 import collections, json, math, re, shutil, statistics
@@ -466,6 +466,8 @@ def main():
     write_json(config.DATA / "build_log.json", dict(log), compact=False)
     from . import findings
     findings.main()
+    from . import atlas_index   # ATLAS INDEX 2.0(자체 평가모형)
+    atlas_index.main()
     print(json.dumps(dict(log), ensure_ascii=False)[:2000])
 
 

@@ -222,5 +222,13 @@
  "academyinfo:0000248": {
   "ror": "019cns802",
   "note": "2026-11-26 수기 확인: 현행 본교 학교코드 ↔ ROR 'Jeju International University'"
+ },
+ "academyinfo:0000150": {
+  "ror": "0160gc229",
+  "note": "2026-12-03 수기 확인: 연세대학교(미래) 분교 ↔ ROR 'Yonsei University Mirae Campus'(원주)"
+ },
+ "academyinfo:0000101": {
+  "ror": "01dsa5866",
+  "note": "2026-12-03 수기 확인: 동국대학교(WISE) 분교 ↔ ROR 'Dongguk University WISE'(경주)"
  }
 }

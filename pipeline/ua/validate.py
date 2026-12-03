@@ -180,12 +180,12 @@ def main(check_urls=True):
                 bad.append((u, code))
     check(12, "출처 URL", not bad, bad or f"{len(urls)}개 모두 200", blocking=False)
 
-    # 자체 순위·점수 생성 금지 확인: 배포 파일에 평가기관이 주지 않은 'score'·'rank' 필드를 만든 곳이 없는지
+    # 라이덴은 순위를 발표하지 않으므로 라이덴 표에 순위 필드를 만들지 않았는지
     own = []
     for p in (ST / "leiden").rglob("*.json"):
         if any(("rank" in r or "r" in r) for r in read_json(p)[:3]):
             own.append(str(p))
-    check(13, "자체 종합순위·점수 미생성(라이덴 표에 순위 필드 없음)", not own, own[:5] or "없음")
+    check(13, "라이덴 표에 순위 필드 없음(지표값만)", not own, own[:5] or "없음")
 
     # 10-2. CWUR·GRAS·대학알리미·라이덴 원본 ↔ 배포값 대조(표본)
     import re as _re, html as _html
@@ -319,6 +319,46 @@ def main(check_urls=True):
         res["info"]["academyinfo_cross_check"] = {"compared": n_cmp, "differ": len(diff), "sample": diff[:10]}
         check(17, "대학알리미 교차 대조(대학주요정보 2026 ↔ 공시 추이)", len(diff) <= max(3, n_cmp * 0.01),
               f"비교 {n_cmp}건, 차이 {len(diff)}건 {diff[:5]}", blocking=False)
+
+    # 18. ATLAS INDEX 감사
+    ap = ST / "atlas" / "ranking.json"
+    if ap.exists():
+        AR = read_json(ap); AM = read_json(ST / "atlas" / "model.json"); AE = read_json(ST / "atlas" / "excluded.json")
+        prob = []
+        wsum = sum(AM["weights"]["consensus_available"].values())
+        if abs(wsum - 1) > 1e-6:
+            prob.append(f"가중치 합 {wsum}")
+        doms = collections.Counter(i["key"] for i in AM["indicators"])
+        if any(c > 1 for c in doms.values()):
+            prob.append("한 지표가 두 영역에 중복")
+        nulls = [u["name"] for u in AR["univ"] if any(v is None for v in u["values"].values())]
+        if nulls:
+            prob.append(f"평가 대학 중 결측값 {len(nulls)}곳(대체값 없이 평가됨)")
+        if any(not e.get("reason") for e in AE):
+            prob.append("사유 없는 제외")
+        # 독립 재계산: 저장된 Z점수 → 영역 평균 → 가중합 → 순위가 저장된 순위와 같은지
+        import numpy as _np
+        ind = {i["key"]: i["domain"] for i in AM["indicators"]}
+        w = AM["weights"]["consensus_available"]
+        sc = []
+        for u in AR["univ"]:
+            dsum = collections.defaultdict(list)
+            for k, z in u["z"].items():
+                dsum[ind[k]].append(z)
+            sc.append(sum(w[d] * _np.mean(v) for d, v in dsum.items()))
+        order = _np.argsort(-_np.array(sc), kind="stable")
+        rr = {}
+        prev, pr = None, 0
+        for pos, i in enumerate(order):
+            s_ = round(float(sc[i]), 9)
+            if s_ != prev:
+                pr, prev = pos + 1, s_
+            rr[i] = pr
+        bad_rank = [AR["univ"][i]["name"] for i in range(len(sc)) if rr[i] != AR["univ"][i]["rank"]]
+        if bad_rank:
+            prob.append(f"재계산 순위 불일치 {len(bad_rank)}곳 {bad_rank[:3]}")
+        res["info"]["atlas"] = {"evaluated": AR["n"], "excluded": len(AE), "weights_sum": round(wsum, 6), "seed": AM["montecarlo"]["seed"]}
+        check(18, "ATLAS INDEX(가중치 합·지표 중복·결측 대체 없음·제외 사유·독립 재계산)", not prob, prob or f"{AR['n']}개 대학 전부 재계산 순위 일치")
 
     # 연결 현황
     st = collections.Counter((v["source"], "linked" if v["ror"] else v["basis"].split(":")[0]) for v in links.values())

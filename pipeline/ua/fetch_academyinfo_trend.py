@@ -30,6 +30,14 @@ WANT = {
     "077": "small_class",      # 소규모 강좌 비율
     "087": "patent",           # 국내특허 출원
     "085": "tech_transfer",    # 기술이전 수입료
+    # ATLAS INDEX 2.0 추가(2026-12-03)
+    "089": "land_ratio",       # 교지확보율
+    "091": "building_ratio",   # 교사시설 확보율
+    "095": "endowment_ratio",  # 수익용 기본재산 확보율
+    "097": "legal_burden",     # 법정부담금 부담률
+    "083": "loan_rate",        # 학자금 대출 이용률
+    "202": "advance_raw_0823", # (원자료) 졸업생 진학 현황 2008~2023, 학과별
+    "400": "advance_raw_24",   # (원자료) 졸업생 진학 현황 2024~, 학과별
 }
 
 

@@ -7640,16 +7640,6 @@
   "basis": "no_ko_label"
  },
  {
-  "key": "academyinfo:0000101",
-  "source": "academyinfo",
-  "src_id": "0000101",
-  "name": "동국대학교(WISE)",
-  "country_src": "KR",
-  "iso": "KR",
-  "ror": null,
-  "basis": "not_main_campus"
- },
- {
   "key": "academyinfo:0000330",
   "source": "academyinfo",
   "src_id": "0000330",
@@ -7744,16 +7734,6 @@
   "source": "academyinfo",
   "src_id": "0000148",
   "name": "안양대학교",
-  "country_src": "KR",
-  "iso": "KR",
-  "ror": null,
-  "basis": "not_main_campus"
- },
- {
-  "key": "academyinfo:0000150",
-  "source": "academyinfo",
-  "src_id": "0000150",
-  "name": "연세대학교(미래)",
   "country_src": "KR",
   "iso": "KR",
   "ror": null,
