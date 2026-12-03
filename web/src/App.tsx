@@ -43,7 +43,7 @@ function Header() {
             </NavLink>
           ))}
         </nav>
-        <a href="https://raspos.github.io/databrew/" className="hidden lg:block text-[12px] text-ink-muted hover:text-navy shrink-0">databrew</a>
+        <a href="https://databrew.co.kr/" className="hidden lg:block text-[12px] text-ink-muted hover:text-navy shrink-0">databrew</a>
         <button className="lg:hidden ml-auto h-9 px-3 rounded border border-ivory-line text-[14px]" aria-expanded={open} aria-controls="mnav" onClick={() => setOpen(!open)}>
           메뉴
         </button>
@@ -56,7 +56,7 @@ function Header() {
               <span className="serif text-[11px] tracking-[0.12em] text-ink-muted">{en}</span>
             </NavLink>
           ))}
-          <a href="https://raspos.github.io/databrew/" className="block px-4 py-3 text-[13px] text-ink-muted">databrew</a>
+          <a href="https://databrew.co.kr/" className="block px-4 py-3 text-[13px] text-ink-muted">databrew</a>
         </nav>
       )}
     </header>

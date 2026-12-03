@@ -4,7 +4,7 @@
 - 영문명: UNIVERSITY ATLAS
 - 분류: EDUCATION
 - 슬로건: 하나의 대학, 여러 개의 평가, 변화하는 경쟁력.
-- 저장소: university-atlas (배포 주소는 저장소 생성 후 확정. GitHub Pages 기준 예상 https://raspos.github.io/university-atlas/)
+- 저장소: university-atlas (배포 주소는 저장소 생성 후 확정. https://univ-atlas.databrew.co.kr/)
 - 썸네일: `web/public/og.png` (1200×630, ARWU 500위 안 미국·중국 대학 수 2003–2026 실제 데이터)
 
 ## 소개 (짧게)
