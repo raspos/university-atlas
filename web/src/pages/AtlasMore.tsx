@@ -56,7 +56,7 @@ export function MomentumPage() {
       </div>
       <Notes>
         <p>값은 점수 변화(전국 평균 50·표준편차 10 기준 점수 단위)입니다. {m.to}년의 표준화 기준(평균·표준편차·윈저라이징 경계)을 과거 연도에 그대로 적용했고, 금액 지표는 그해 전국 중앙값 대비 값으로 바꿔 물가·명목 상승 효과를 지웠습니다.</p>
-        <p>논문 피인용 지표는 각 시점의 4년 논문 기간(예: {m.from}년 공시 ↔ {m.from - 4}–{m.from - 1}년 논문)을 썼습니다. 취업률·외국인 학생 등은 대학알리미 정의가 바뀐 2013년 이후 자료만 쓰므로 10년 비교({m.to === 2025 ? "2015" : ""}년~)에도 같은 정의입니다.</p>
+        <p>논문 피인용 지표를 포함하는 평가에서는 각 시점의 4년 논문 기간(예: {m.from}년 공시 ↔ {m.from - 4}–{m.from - 1}년 논문)을 사용합니다. 취업률·외국인 학생 등은 대학알리미 정의가 바뀐 2013년 이후 자료만 쓰므로 10년 비교({m.to === 2025 ? "2015" : ""}년~)에도 같은 정의입니다.</p>
         <p>순위 변화가 아니라 점수 변화입니다. 다른 대학이 함께 오르면 순위는 그대로일 수 있습니다.</p>
       </Notes>
     </div>
@@ -135,13 +135,13 @@ export function StabilityPage() {
       <PageHead kicker="ATLAS STABILITY" title="대학 경쟁력의 신뢰도">가중치와 평가 방식을 바꿔도 순위가 얼마나 유지되는지 봅니다.</PageHead>
       <Section title="모형별 순위와 가중치 흔들기 결과" right={<Select label="대상" value={String(n)} onChange={(v) => setN(Number(v))} options={[["20", "상위 20"], ["40", "상위 40"], ["80", "상위 80"]]} />}>
         <div className="scroll-x"><table className="data min-w-[760px]">
-          <thead><tr><th>ATLAS</th><th>대학</th>{models.map((m) => <th key={m} className="text-right">{MODEL_KO[m]}</th>)}<th className="text-right">모형 최고–최저</th><th>가중치 흔들기 90% 범위</th><th className="text-right">10위 안</th><th className="text-right">20위 안</th><th className="text-right">50위 안</th></tr></thead>
-          <tbody>{rows.map(({ u, min, max }) => (
+          <thead><tr><th>ATLAS</th><th>대학</th>{models.map((m) => <th key={m} className="text-right">{MODEL_KO[m]}</th>)}<th className="text-right">모형 최고–최저</th><th className="text-right">평균 순위</th><th className="text-right">변동폭</th><th>가중치 흔들기 90% 범위</th><th className="text-right">10위 안</th><th className="text-right">20위 안</th><th className="text-right">50위 안</th></tr></thead>
+          <tbody>{rows.map(({ u, min, max, mean }) => (
             <tr key={u.unit}>
               <td className="num font-bold text-navy">{u.rank}</td>
               <td className="whitespace-nowrap"><Name u={u} /></td>
               {models.map((m) => <td key={m} className="num text-right">{u.model_ranks[m]}</td>)}
-              <td className="num text-right">{min}–{max}</td>
+              <td className="num text-right">{min}–{max}</td><td className="num text-right">{mean.toFixed(1)}</td><td className="num text-right">{max - min}</td>
               <td>
                 <svg width={W} height="14" aria-label={`${u.mc.p5}위에서 ${u.mc.p95}위`}>
                   <line x1="0" x2={W} y1="7" y2="7" stroke="var(--grid)" />

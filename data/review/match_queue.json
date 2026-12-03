@@ -7400,16 +7400,6 @@
   "basis": "not_main_campus"
  },
  {
-  "key": "academyinfo:0000215",
-  "source": "academyinfo",
-  "src_id": "0000215",
-  "name": "가톨릭꽃동네대학교",
-  "country_src": "KR",
-  "iso": "KR",
-  "ror": null,
-  "basis": "no_ko_label"
- },
- {
   "key": "academyinfo:0000048",
   "source": "academyinfo",
   "src_id": "0000048",
@@ -7428,16 +7418,6 @@
   "iso": "KR",
   "ror": null,
   "basis": "not_main_campus"
- },
- {
-  "key": "academyinfo:0000079",
-  "source": "academyinfo",
-  "src_id": "0000079",
-  "name": "강서대학교",
-  "country_src": "KR",
-  "iso": "KR",
-  "ror": null,
-  "basis": "no_ko_label"
  },
  {
   "key": "academyinfo:0003364",
@@ -7560,16 +7540,6 @@
   "basis": "no_ko_label"
  },
  {
-  "key": "academyinfo:0000073",
-  "source": "academyinfo",
-  "src_id": "0000073",
-  "name": "광신대학교",
-  "country_src": "KR",
-  "iso": "KR",
-  "ror": null,
-  "basis": "no_ko_label"
- },
- {
   "key": "academyinfo:0003312",
   "source": "academyinfo",
   "src_id": "0003312",
@@ -7668,16 +7638,6 @@
   "iso": "KR",
   "ror": null,
   "basis": "not_main_campus"
- },
- {
-  "key": "academyinfo:0000205",
-  "source": "academyinfo",
-  "src_id": "0000205",
-  "name": "서울한영대학교",
-  "country_src": "KR",
-  "iso": "KR",
-  "ror": null,
-  "basis": "no_ko_label"
  },
  {
   "key": "academyinfo:0000139",
@@ -7864,16 +7824,6 @@
   "source": "academyinfo",
   "src_id": "0003183",
   "name": "태재대학교",
-  "country_src": "KR",
-  "iso": "KR",
-  "ror": null,
-  "basis": "no_ko_label"
- },
- {
-  "key": "academyinfo:0000191",
-  "source": "academyinfo",
-  "src_id": "0000191",
-  "name": "한국성서대학교",
   "country_src": "KR",
   "iso": "KR",
   "ror": null,

@@ -51,6 +51,7 @@ function Header() {
           <span className="text-[18px] font-bold text-navy">대학의 좌표</span>
           <span className="serif text-[12px] tracking-[0.12em] text-burgundy hidden sm:inline">UNIVERSITY ATLAS</span>
         </Link>
+        {!inArchive && <span className="text-[11px] font-medium text-burgundy border border-burgundy/25 rounded px-1.5 py-0.5">BETA</span>}
         <nav className="hidden lg:flex ml-auto gap-0.5 items-center" aria-label="주 메뉴">
           {MENU.map(([to, ko]) => (
             <NavLink key={to} to={to} end={to === "/"} className={({ isActive }) => `whitespace-nowrap px-2.5 py-1.5 text-[14px] rounded ${isActive ? "text-navy font-bold bg-navy-soft" : "text-ink-soft hover:text-navy"}`}>{ko}</NavLink>
@@ -100,7 +101,7 @@ function Footer() {
           <details className="mt-3">
             <summary className="text-ink-muted hover:text-navy">＋ 자료 출처</summary>
             <ul className="mt-2 space-y-1 pl-4 border-l-2 border-ivory-line">
-              <li>ATLAS INDEX: DataBrew가 대학알리미 공시(공공누리 제1유형)와 OpenAlex 논문 데이터(CC0)로 산출한 자체 평가입니다. 기존 평가기관의 순위는 점수 계산에 쓰지 않았습니다.</li>
+              <li>ATLAS INDEX: DataBrew가 공개 데이터를 바탕으로 산출한 자체 평가입니다. 적용 지표와 출처는 평가 방법에서 공개합니다. 기존 평가기관의 순위는 점수 계산에 쓰지 않았습니다.</li>
               <li>ARWU·GRAS: ShanghaiRanking Consultancy (<a className="underline" href="https://www.shanghairanking.com/">shanghairanking.com</a>) · THE (<a className="underline" href="https://www.timeshighereducation.com/">timeshighereducation.com</a>) · CWUR (<a className="underline" href="https://cwur.org/">cwur.org</a>)</li>
               <li>중앙일보 대학평가 · INUE·한경 대학평가(기사 공개 표)</li>
               <li>CWTS Leiden Ranking Traditional Edition 2026, CC BY 4.0 (<a className="underline" href="https://doi.org/10.5281/zenodo.23597012">doi:10.5281/zenodo.23597012</a>)</li>

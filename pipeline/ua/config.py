@@ -14,7 +14,7 @@ DOCS = ROOT / "docs"
 UA = "university-atlas-pipeline/0.1 (data journalism research; low-rate)"
 
 # 수집일 기준. 갱신 때 바꾼다.
-COLLECTED_AT = "2026-11-25"
+COLLECTED_AT = os.environ.get("UA_SNAPSHOT_DATE", "2026-12-03")
 
 LEIDEN_EDITIONS = {
     # 판: (Zenodo record, 파일명)  — 모두 CC BY 4.0 (Zenodo 메타데이터로 확인)

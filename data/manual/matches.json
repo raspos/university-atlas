@@ -230,5 +230,25 @@
  "academyinfo:0000101": {
   "ror": "01dsa5866",
   "note": "2026-12-03 수기 확인: 동국대학교(WISE) 분교 ↔ ROR 'Dongguk University WISE'(경주)"
+ },
+ "academyinfo:0000191": {
+  "ror": "05h6xaj60",
+  "note": "2026-12-03 수기 확인: 한국성서대학교 공식 한·영명(Korean Bible University)과 bible.ac.kr 도메인이 ROR v2.16의 공식명·웹사이트와 일치. 근거 https://www.bible.ac.kr/ ; https://ror.org/05h6xaj60"
+ },
+ "academyinfo:0000215": {
+  "ror": "05wgsx832",
+  "note": "2026-12-03 수기 확인: 대학알리미의 꽃동네대학교→가톨릭꽃동네대학교 교명 이력, 대교협 회원대학 명부의 kkot.ac.kr 도메인과 ROR Kkottongnae University의 eng.kkot.ac.kr 일치. 근거 https://www.kcue.or.kr/_upload/pds/2025/11/12/application_1991f6c799c7704697c852e19876713e.pdf ; https://ror.org/05wgsx832"
+ },
+ "academyinfo:0000079": {
+  "ror": "05ar41694",
+  "note": "2026-12-03 수기 확인: 대학알리미 그리스도대학교→케이씨대학교→강서대학교 교명 이력, 공식 홈페이지 kcu.ac.kr와 ROR Korea Christian University의 eng.kcu.ac.kr 일치. 공식 교명 변경 기록 https://gangseo.ac.kr/kcua/boardView?boardNum=18388&menuCode=BC0701&thisPage=1 ; https://www.kcu.ac.kr/ ; https://ror.org/05ar41694"
+ },
+ "academyinfo:0000073": {
+  "ror": "048t58j41",
+  "note": "2026-12-03 수기 확인: 광신대학교 공식 자체평가보고서의 1954년 설립·광주 소재·kwangshin.ac.kr 도메인이 ROR Kwangshin University와 일치. 근거 https://kwangshin.ac.kr/upload/evaluation.pdf?ver=2 ; https://ror.org/048t58j41"
+ },
+ "academyinfo:0000205": {
+  "ror": "00ed89w50",
+  "note": "2026-12-03 수기 확인: 대학알리미 한영신학대학교→서울한영대학교 교명 이력과 공식 대학원 연혁의 2017-01-01 변경 일치. ROR의 옛 한국어 이름 한영신학대학교와 같은 기관이며 설립연도는 ROR·공식 연혁이 달라 연결 근거로 사용하지 않음. 근거 https://higs.shyu.ac.kr/fro_end/html/dep_01/1200.php ; https://ror.org/00ed89w50"
  }
 }

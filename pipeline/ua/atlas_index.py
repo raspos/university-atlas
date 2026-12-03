@@ -12,6 +12,7 @@ from sklearn.cluster import KMeans
 from sklearn.metrics import silhouette_score
 from . import config
 from .common import read_json, write_json
+from .citations import citation_indicators
 
 ST = config.DATA / "staging" / "atlas"
 BASE_YEAR = 2025           # 취업률이 있는 최신 공시연도
@@ -145,15 +146,7 @@ def unit_indicators(v, members, unit, year, ror_of, oa):
     # OpenAlex: ROR 이 있는 단위만(분교는 본교와 분리된 기록이 없어 결측)
     ror = ror_of.get(unit)
     rec_oa = oa.get(ror, {}) if ror else {}
-    w = OA_WINDOW.get(year)
-    n_all = rec_oa.get(f"{w}|all")
-    if n_all and n_all >= 50:
-        out["oa_pptop10"] = 100 * rec_oa.get(f"{w}|top10", 0) / n_all
-        out["oa_pptop1"] = 100 * rec_oa.get(f"{w}|top1", 0) / n_all
-        out["oa_works"] = n_all
-    else:
-        out["oa_pptop10"] = out["oa_pptop1"] = None
-        out["oa_works"] = n_all
+    out.update(citation_indicators(rec_oa, OA_WINDOW.get(year)))
     return out
 
 
@@ -540,8 +533,9 @@ def main():
                    "best": int(col.min()), "worst": int(col.max()),
                    "top10": round(float((col <= 10).mean()), 4), "top20": round(float((col <= 20).mean()), 4), "top50": round(float((col <= 50).mean()), 4)},
             "cluster": int(best_lab[i]), "similar": near,
-            "values": {k: (round(float(r[k]), 4) if r[k] is not None else None) for k in keys},
-            "z": {k: round(float(Z[i, j]), 6) for j, k in enumerate(keys)},
+            "values": {k: (float(r[k]) if r[k] is not None else None) for k in keys},
+            "z": {k: float(Z[i, j]) for j, k in enumerate(keys)},
+            "size_z": float(size_z[i]),
             "value_return": round(float(r["edu_spend"] / r["tuition"]), 4) if r.get("tuition") else None,
             "history": {str(y): round(50 + 10 * (mom_scores[y][u][0] - models["consensus"]["score"].mean()) / sd_base, 2)
                         for y in [BASE_YEAR] + PAST_YEARS if u in mom_scores.get(y, {})},
@@ -577,10 +571,10 @@ def main():
         "indicators": [{"key": k, **ind_meta[k], "desc": desc[k], "vif": round(float(vif[j]), 3)} for j, k in enumerate(keys)],
         "excluded_indicators": [{"name": a, "reason": b} for a, b in EXCLUDED_INDICATORS],
         "weights": {"initial": initial, "reclassified_all": cons_all, "per_agency": per_ag, "consensus_available": w_cons,
-                    "pca": {k: round(float(x), 4) for k, x in pca_w.items()}, "entropy": {k: round(float(x), 4) for k, x in ent_w.items()},
+                    "pca": {k: float(x) for k, x in pca_w.items()}, "entropy": {k: float(x) for k, x in ent_w.items()},
                     "size_variant": w_size},
         "models": {m: {"ko": x["ko"], "desc": x["desc"], "level": x["level"], "same_as": x.get("same_as"),
-                       "weights": {k: round(float(w), 4) for k, w in x["weights"].items()}} for m, x in models.items()},
+                       "weights": {k: float(w) for k, w in x["weights"].items()}} for m, x in models.items()},
         "pca": {"components": pcs, "kept": pc_keep, "pc1_mixed_signs": pc_mixed},
         "corr": corr, "high_corr_pairs": high_pairs, "normalization": norm_cmp, "model_corr": model_corr,
         "sensitivity": sens, "montecarlo": mc, "clusters": {"k": best_k, "silhouette": sil}, "structure": struct, "structure_reg": struct_reg,
@@ -590,6 +584,22 @@ def main():
     write_json(ST / "excluded.json", excl)
     write_json(ST / "momentum.json", momentum)
     write_json(ST / "gap.json", gap)
+    # 대학별 데이터 충족률은 평가 제외 대학까지 같은 지표 집합으로 공개한다.
+    coverage = []
+    reasons = {e["unit"]: e["reason"] for e in excl}
+    for unit, mem in members.items():
+        cur = unit_indicators(v, mem, unit, BASE_YEAR, ror_of, oa) or {}
+        past = unit_indicators(v, mem, unit, BASE_YEAR - 5, ror_of, oa)
+        cur["growth5"] = 100 * (cur["students"] / past["students"] - 1) if past and past.get("students") and cur.get("students") else None
+        missing = [key for key in keys if cur.get(key) is None]
+        coverage.append({"unit": unit, "name": name_of(unit), "required": len(keys), "available": len(keys) - len(missing),
+                         "coverage": round(100 * (len(keys) - len(missing)) / len(keys), 2),
+                         "evaluated": unit not in reasons, "reason": reasons.get(unit), "missing": missing,
+                         "ror": ror_of.get(unit), "oa_works": cur.get("oa_works")})
+    from .atlas_delivery import generate
+    generate(ST, coverage)
+    from .atlas_method import write_method
+    write_method(ST, config.DOCS / "ATLAS_METHOD.md")
     print("evaluated", n, "excluded", len(excl), "k", best_k, "top5", [(u["rank"], u["name"], u["score"]) for u in univ[:5]])
 
 

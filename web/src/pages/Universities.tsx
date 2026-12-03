@@ -26,9 +26,9 @@ export default function Universities() {
         <Select label="나라" value={c} onChange={(v) => { setSp(v ? { c: v } : {}, { replace: true }); setLimit(120); }}
           options={[["", `전체 (${rows.length.toLocaleString()})`], ...Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([k, n]) => [k, `${countryName(meta, k)} (${n})`] as [string, string])]} />
       </div>
-      <ul className="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6">
+      <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6">
         {list.slice(0, limit).map((r) => (
-          <li key={r[0]} className="flex items-center gap-2 border-b border-ivory-line py-2">
+          <li key={r[0]} className="min-w-0 flex items-center gap-2 border-b border-ivory-line py-2">
             <Link to={`/u/${r[0]}`} className="min-w-0 flex-1">
               <span className="block truncate font-medium text-navy hover:underline">{r[1] ?? r[2]}</span>
               <span className="block truncate text-[12px] text-ink-muted">{r[1] && r[2] ? r[2] : countryName(meta, r[3])}{r[4] ? ` · ${r[4]}` : ""}</span>

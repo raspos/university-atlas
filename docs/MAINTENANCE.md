@@ -52,3 +52,27 @@ ID 중복, 한 판 안 중복 연결(종합·학문별), 원자료 국가와 ROR
 ## 자동 갱신
 
 `.github/workflows/pages.yml`은 커밋된 `web/public/data`로 빌드·배포만 한다. 원자료 자동 수집은 넣지 않았다(ARWU·CWUR는 약관이 없어 사람이 확인하고 돌리는 편이 안전하다. 대학알리미는 다운로드 사유 등록이 필요하다).
+
+## OpenAlex 피인용 집계 재개
+
+`python -m ua.fetch_openalex`를 저장소 루트에서 실행한다(PYTHONPATH=pipeline). 선택적으로 `OPENALEX_API_KEY` 환경변수의 키를 Authorization 헤더로 전송한다. 키는 코드·로그·프런트엔드·Git에 기록하지 않는다. 키 발급에는 사용자의 이메일 제공과 인증이 필요하며 승인 없이 대신 신청하지 않는다.
+
+- 4개 작업 스레드가 전체 요청 간격 0.25초를 공유한다.
+- 모든 대학의 최신 기간부터 수집한 뒤 과거 기간을 순서대로 받는다.
+- 성공한 요청마다 `data/raw/openalex/kr_counts.json`을 임시 파일로 쓴 뒤 원자적으로 교체한다. 재실행 시 저장된 0을 포함한 완료 값을 건너뛴다. 같은 파일을 쓰는 수집기는 한 번에 하나만 실행한다.
+- 일일 한도 소진이면 저장 후 종료 코드 2로 중단한다. 초당 제한·일시적 서버 오류는 Retry-After를 반영해 제한적으로 재시도하고, 장시간 대기·권한 오류는 다음 실행이나 사용자 확인으로 넘긴다. 무료 일일 한도는 한국시간 09:00에 초기화된다.
+- `meta.json`의 status, target_institutions, current_complete, all_windows_complete, stop_reasons를 확인한다. collected_at은 실제 실행 시각(UTC)이다.
+- 한 논문 기간의 all·top10·top1 집계가 모두 있고 all이 50편 이상이어야 피인용 비율을 계산한다. 미수집은 0으로 채우지 않는다. 모형의 90% 포함 기준도 그대로 유지한다.
+- 자료 수집 후 `build_release` → `publish` → 웹 빌드와 화면 점검 순서로 검증한다. 로컬 배포 데이터 갱신과 공개 Git push를 구분하며, 공개·푸시는 사용자 승인 후 진행한다.
+
+공식 정책: https://help.openalex.org/api/authentication/ · https://help.openalex.org/api/errors/ (2026-12-03 확인).
+
+## 2.0 자동 갱신 명령
+
+저장소 루트에서 `PYTHONPATH=pipeline`을 설정한 뒤 `python -m ua.refresh`를 실행한다. 원자료 정제 → ROR 식별 → 평가·충족률·버전·분석 보고서 생성 → 감사와 로컬 데이터 교체 → Python 테스트 → 웹 테스트 → 프로덕션 빌드 순서이며 첫 실패에서 중단한다. 최초 웹 의존성은 web에서 `npm ci`로 설치한다. 이 명령은 Git 커밋·푸시·외부 공개를 수행하지 않는다.
+
+`--plan`은 실행 계획만 출력한다. `--fetch-openalex`는 정제·식별 뒤 OpenAlex 미수집 집계를 먼저 수집한다. 키는 OPENALEX_API_KEY 환경변수로만 전달한다. 기존에 제한된 QS·U.S. News나 사유 등록이 필요한 대학알리미 다운로드는 자동 요청하지 않는다.
+
+새 자동 산출물: `atlas/coverage.json`(193개 평가 단위별 지표 충족률·미확보 사유), `atlas/reproducibility.json`(모형·원천 버전과 SHA-256), `docs/ATLAS_RESULTS.md`(모형별 TOP 30·영역별 TOP 10·5년 상승 TOP 20·민감도·미확보 현황·추천 모형·기사화 후보 10개). 공식 모형 확정 전 BETA·연구용 표시를 유지한다.
+
+변경 없는 대용량 입력은 정제본을 재사용한다. 원자료·파서 변경을 감지해 필요한 그룹만 정제하며, 전체 재정제는 `--reparse`를 사용한다. 스냅샷 날짜는 한국시간 오늘이 기본이고 `--snapshot-date YYYY-MM-DD`로 지정한다. 수집 API 키는 환경변수로만 주입하며 기록하지 않는다.

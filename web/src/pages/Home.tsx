@@ -50,7 +50,7 @@ function TopList({ title, rows, names, meta, to, note }: {
   title: string; rows: { id: string; label: string }[]; names: Map<string, SearchRow>; meta: Meta; to: string; note?: string;
 }) {
   return (
-    <div>
+    <div className="min-w-0">
       <div className="flex items-baseline justify-between border-b-2 border-navy pb-1.5">
         <h3 className="font-bold text-navy text-[15px]">{title}</h3>
         <Link to={to} className="text-[12px] text-ink-muted hover:text-navy shrink-0 ml-2">전체 보기</Link>

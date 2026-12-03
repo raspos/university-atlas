@@ -30,6 +30,7 @@ export type Indicator = {
   desc: { n: number; mean: number; sd: number; min: number; p25: number; median: number; p75: number; max: number; skew: number; kurtosis: number; outliers_iqr: number; winsor: [number, number]; log: boolean };
 };
 export type Model = {
+  openalex: { coverage: number; used: boolean };
   year: number; n_evaluated: number; n_excluded: number; min_students: number;
   indicators: Indicator[]; excluded_indicators: { name: string; reason: string }[];
   weights: { initial: Record<string, number>; reclassified_all: Record<string, number>; per_agency: Record<string, Record<string, number>>; consensus_available: Record<string, number>; pca: Record<string, number>; entropy: Record<string, number>; size_variant: Record<string, number> };
@@ -50,24 +51,31 @@ export type Gap = Record<string, { agency: string; edition: number; n: number; s
   rows: { unit: string; agency_rank: string; agency_order: number; atlas_order: number; diff: number }[] }>;
 export type Excluded = { unit: string; name: string; estab: string; reason: string }[];
 
-export function rankBy(univ: AtlasUniv[], w: Record<string, number>) {
+// 공개 점수와 같은 소수 둘째 자리 기준을 거쳐 한 자리로 표시한다.
+export const displayAtlasScore = (score: number) => Number(score.toFixed(2)).toFixed(1);
+
+export function rankBy(univ: AtlasUniv[], w: Record<string, number>, indicatorDomains?: Record<string, string>) {
   const keys = Object.keys(w).filter((k) => w[k] > 0);
-  const tot = keys.reduce((a, k) => a + w[k], 0) || 1;
+  if (keys.length === 0) return [];
+  const tot = keys.reduce((a, k) => a + w[k], 0);
   const sc = univ.map((u) => {
     let s = 0, ok = true;
     for (const k of keys) {
-      const v = u.domains[k];
+      const zs = Object.entries(indicatorDomains ?? {}).filter(([, domain]) => domain === k).map(([key]) => u.z[key]);
+      const v = zs.length ? 50 + 10 * zs.reduce((sum, z) => sum + z, 0) / zs.length : u.domains[k];
       if (v == null) { ok = false; break; }
       s += (w[k] / tot) * v;
     }
     return { u, s: ok ? s : null };
   });
   const valid = sc.filter((x) => x.s != null).sort((a, b) => (b.s as number) - (a.s as number));
+  const mean = valid.reduce((sum, x) => sum + (x.s as number), 0) / (valid.length || 1);
+  const sd = Math.sqrt(valid.reduce((sum, x) => sum + ((x.s as number) - mean) ** 2, 0) / (valid.length || 1));
   let prev: number | null = null, prevRank = 0;
   return valid.map((x, i) => {
     const r = Math.round((x.s as number) * 1e6) !== prev ? i + 1 : prevRank;
     prev = Math.round((x.s as number) * 1e6); prevRank = r;
-    return { ...x, rank: r };
+    return { ...x, s: sd ? 50 + 10 * ((x.s as number) - mean) / sd : 50, rank: r };
   });
 }
 export const typeOf = (u: AtlasUniv) => (u.special ? "과학기술 특성화" : u.campus === "분교" ? "분교" : "일반");

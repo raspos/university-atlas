@@ -5,7 +5,7 @@ export function PageHead({ kicker, title, children }: { kicker: string; title: s
   return (
     <header className="pt-8 pb-6 border-b border-ivory-line">
       <p className="text-[11px] tracking-[0.18em] text-burgundy font-medium">{kicker}</p>
-      <h1 className="mt-1 text-[28px] md:text-[34px] font-bold text-navy leading-tight">{title}</h1>
+      <h1 className="mt-1 text-[28px] md:text-[34px] font-bold text-navy leading-tight break-keep">{title}</h1>
       {children && <div className="mt-3 text-ink-soft text-[15px] max-w-2xl">{children}</div>}
     </header>
   );
@@ -43,10 +43,10 @@ export function Select({ label, value, onChange, options, className = "" }: {
   label: string; value: string; onChange: (v: string) => void; options: [string, string][]; className?: string;
 }) {
   return (
-    <label className={`inline-flex flex-col gap-1 text-[12px] text-ink-muted ${className}`}>
+    <label className={`inline-flex min-w-0 max-w-full flex-col gap-1 text-[12px] text-ink-muted ${className}`}>
       {label}
-      <select value={value} onChange={(e) => onChange(e.target.value)}
-        className="h-9 rounded border border-ivory-line bg-white px-2 text-[14px] text-ink min-w-[7rem]">
+      <select aria-label={label} value={value} onChange={(e) => onChange(e.target.value)}
+        className="h-9 rounded border border-ivory-line bg-white px-2 text-[14px] text-ink min-w-[7rem] max-w-full">
         {options.map(([v, l]) => (
           <option key={v} value={v}>{l}</option>
         ))}

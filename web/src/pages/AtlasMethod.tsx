@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import AtlasReproducibility from "../components/AtlasReproducibility";
 import { Loading, Notes, PageHead, Section } from "../components/ui";
 import { DOMAIN_KO, MODEL_KO, type Excluded, type Model, type Ranking } from "../lib/atlas";
 import { useData } from "../lib/data";
@@ -17,6 +18,8 @@ export default function AtlasMethod() {
   return (
     <div>
       <PageHead kicker="ATLAS METHOD" title="ATLAS INDEX는 이렇게 만들었다">{R.year}년 공시 기준 {M.n_evaluated}개 대학, {M.indicators.length}개 지표, 5개 영역.</PageHead>
+
+      <AtlasReproducibility />
 
       <Section title="1. 가중치: 5개 평가기관의 지표 구성을 통합">
         <div className="scroll-x"><table className="data min-w-[640px]">
@@ -48,7 +51,7 @@ export default function AtlasMethod() {
         {M.high_corr_pairs.length > 0 && <p className="mt-3 text-[13px] text-ink-soft">스피어만 상관 0.8 이상인 지표 쌍: {M.high_corr_pairs.map(([a, b, r]) => `${M.indicators.find((i) => i.key === a)?.ko} · ${M.indicators.find((i) => i.key === b)?.ko} (${r})`).join(", ")}</p>}
         <Notes>
           <p>지표는 높을수록 좋은 방향으로 맞춘 뒤, 치우친 금액·논문 지표는 로그로 바꾸고 상하위 1%를 경계값으로 눌러(윈저라이징) Z점수로 표준화했습니다. 금액 지표는 그해 전국 중앙값 대비 값입니다. 영역 점수는 영역 안 지표 Z점수의 평균입니다. 극단값은 사분위범위 3배 밖의 대학 수입니다.</p>
-          <p>피인용 지표는 OpenAlex의 분야·연도 정규화 피인용 백분위로 센 상위 10%·1% 논문 비율이며, 최근 4년 논문(예: {R.year}년 평가 ↔ {R.year - 4}–{R.year - 1}년 논문) 50편 이상인 대학만 계산했습니다.</p>
+          <p>{M.openalex.used ? <>피인용 지표는 OpenAlex의 분야·연도 정규화 피인용 백분위로 센 상위 10%·1% 논문 비율이며, 최근 4년 논문(예: {R.year}년 평가 ↔ {R.year - 4}–{R.year - 1}년 논문) 50편 이상인 대학만 계산했습니다.</> : <>OpenAlex 피인용 지표는 수집 충족률 {f(100 * M.openalex.coverage, 0)}%로 포함 기준(90%)에 못 미쳐 이번 점수에서 제외했습니다. 부분 수집값은 0으로 채우지 않습니다.</>}</p>
         </Notes>
       </Section>
 
@@ -85,8 +88,8 @@ export default function AtlasMethod() {
 
       <Section title="4. 대학 유형(군집)과 구조 요인">
         <p className="text-[14px] text-ink-soft mb-3">영역 점수로 k-평균 군집 분석(k={M.clusters.k}, 실루엣 {M.clusters.silhouette[String(M.clusters.k)]}).</p>
-        <table className="data"><thead><tr><th>유형</th><th className="text-right">대학 수</th>{["research", "education", "outcomes", "sustainability", "international"].map((d) => <th key={d} className="text-right">{DOMAIN_KO[d]}</th>)}</tr></thead>
-          <tbody>{R.clusters.map((c) => <tr key={c.id}><td>{c.label}</td><td className="num text-right">{c.n}</td>{Object.values(c.centroid).map((v, i) => <td key={i} className="num text-right">{f(50 + 10 * v)}</td>)}</tr>)}</tbody></table>
+        <div className="scroll-x"><table className="data min-w-[640px]"><thead><tr><th>유형</th><th className="text-right">대학 수</th>{["research", "education", "outcomes", "sustainability", "international"].map((d) => <th key={d} className="text-right">{DOMAIN_KO[d]}</th>)}</tr></thead>
+          <tbody>{R.clusters.map((c) => <tr key={c.id}><td className="whitespace-nowrap">{c.label}</td><td className="num text-right">{c.n}</td>{Object.values(c.centroid).map((v, i) => <td key={i} className="num text-right">{f(50 + 10 * v)}</td>)}</tr>)}</tbody></table></div>
         <h3 className="mt-5 font-bold text-navy text-[15px] mb-2">구조 요인별 평균 점수</h3>
         <table className="data"><thead><tr><th>요인</th><th className="text-right">해당</th><th className="text-right">비해당</th><th className="text-right">평균 점수(해당/비해당)</th><th className="text-right">p값</th></tr></thead>
           <tbody>{M.structure.map((s) => <tr key={s.factor}><td>{s.factor}</td><td className="num text-right">{s.n_yes}</td><td className="num text-right">{s.n_no}</td><td className="num text-right">{f(s.mean_t_yes)} / {f(s.mean_t_no)}</td><td className="num text-right">{s.mannwhitney_p < 0.001 ? "<0.001" : f(s.mannwhitney_p, 3)}</td></tr>)}</tbody></table>

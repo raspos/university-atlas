@@ -1,7 +1,8 @@
 {
  "blocking": [],
  "warnings": [
-  "[5] 공동 순위 다음 순위 건너뛰기(1,2,2,4): [('the', 2016, 104, 105), ('the', 2017, 132, 133), ('the', 2019, 42, 43), ('the', 2022, 92, 93), ('the', 2025, 79, 80), ('the', 2026, 82, 83)]"
+  "[5] 공동 순위 다음 순위 건너뛰기(1,2,2,4): [('the', 2016, 104, 105), ('the', 2017, 132, 133), ('the', 2019, 42, 43), ('the', 2022, 92, 93), ('the', 2025, 79, 80), ('the', 2026, 82, 83)]",
+  "[12] 출처 URL: [('https://ror.org/04h9pn542', 429), ('https://www.topuniversities.com/world-university-rankings', 403)]"
  ],
  "info": {
   "kr_year_gaps": {},
@@ -225,15 +226,15 @@
    "sample": []
   },
   "atlas": {
-   "evaluated": 170,
-   "excluded": 23,
+   "evaluated": 153,
+   "excluded": 40,
    "weights_sum": 1.0,
    "seed": 20261203
   },
   "link_stats": {
    "academyinfo|conflict_same_ror": 13,
-   "academyinfo|linked": 210,
-   "academyinfo|no_ko_label": 39,
+   "academyinfo|linked": 215,
+   "academyinfo|no_ko_label": 34,
    "academyinfo|not_main_campus": 52,
    "arwu|ambiguous": 6,
    "arwu|conflict_same_ror": 20,
@@ -477,8 +478,17 @@
   {
    "no": 12,
    "name": "출처 URL",
-   "ok": true,
-   "detail": "18개 모두 200"
+   "ok": false,
+   "detail": [
+    [
+     "https://ror.org/04h9pn542",
+     429
+    ],
+    [
+     "https://www.topuniversities.com/world-university-rankings",
+     403
+    ]
+   ]
   },
   {
    "no": 13,
@@ -520,7 +530,7 @@
    "no": 18,
    "name": "ATLAS INDEX(가중치 합·지표 중복·결측 대체 없음·제외 사유·독립 재계산)",
    "ok": true,
-   "detail": "170개 대학 전부 재계산 순위 일치"
+   "detail": "153개 대학 전부 재계산 순위 일치"
   }
  ]
 }

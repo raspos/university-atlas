@@ -16,7 +16,7 @@ export default function AtlasDNA({ eid }: { eid: string }) {
   const hist = Object.entries(u.history).map(([y, s]) => ({ y: Number(y), s })).sort((a, b) => a.y - b.y);
   const cl = R.clusters.find((c) => c.id === u.cluster);
   return (
-    <Section title="ATLAS DNA" sub={`ATLAS INDEX ${R.year} · ${R.n}개 대학 평가`}>
+    <Section title="ATLAS DNA" sub={`ATLAS INDEX ${R.year} · ${R.n}개 대학 평가 · BETA 연구용`}>
       <div className="grid gap-6 md:grid-cols-[220px_1fr_1fr]">
         <div>
           <p className="text-[12px] text-ink-muted">경쟁력 순위</p>
