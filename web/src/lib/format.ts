@@ -65,3 +65,11 @@ export function downloadText(name: string, text: string, type = "text/csv") {
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }
+
+// Source units remain in model metadata; monetary indicators share the profile display scale.
+export function formatAtlasIndicator(key: string, value: number | null, sourceUnit: string) {
+  if (value == null) return {value: "N/A", unit: sourceUnit};
+  const money = ["edu_spend","scholarship","res_ext_pf","res_int_pf"].includes(key);
+  const scale = key.startsWith("res_") ? 10 : 10000;
+  return {value: (money ? value / scale : value).toLocaleString("ko-KR", {maximumFractionDigits: money ? 0 : 2}), unit: money ? "만원" : sourceUnit};
+}

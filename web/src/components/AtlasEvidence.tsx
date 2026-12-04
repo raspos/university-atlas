@@ -1,5 +1,6 @@
 import { useTranslation, Link } from "../lib/i18n";
 import { DOMAINS, DOMAIN_COLOR, DOMAIN_KO, MODEL_KO, type AtlasUniv, type Model } from "../lib/atlas";
+import { formatAtlasIndicator } from "../lib/format";
 import { Notes, Segmented } from "./ui";
 
 export type EvidenceTab = "score" | "domains" | "change";
@@ -26,7 +27,9 @@ export default function AtlasEvidence({
       ? selectedModel.weights[key]
       : selectedModel.weights[domain] / model.indicators.filter((i) => i.domain === domain).length;
 
+  const lastBreak = Math.max(0, ...(u.series_breaks ?? []).map(e => Number(e.date.slice(0,4))));
   const hist = Object.entries(u.history)
+    .filter(([year]) => Number(year) >= lastBreak)
     .map(([y, s]) => ({ y: Number(y), s }))
     .sort((a, b) => a.y - b.y);
 
@@ -70,6 +73,7 @@ export default function AtlasEvidence({
         </div>
       </div>
 
+      {!!u.series_breaks?.length && <p className="mt-3 text-[12px] text-warn">{tr("통합에 따른 시계열 단절")} · {u.series_breaks.map(e => e.date).join(", ")}</p>}
       {tab === "score" && (
         <div className="mt-3.5 space-y-2.5">
           <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-5">
@@ -108,7 +112,7 @@ export default function AtlasEvidence({
           </div>
           <Notes>
             <p>
-              {tr("영역 점수는 전국 평균 50·표준편차 10 기준입니다.")}{" "}
+              {tr("영역 점수는 영역 내 지표 Z 평균 × 10 + 50입니다. 영역 자체의 표준편차가 10인 것은 아닙니다.")}{" "}
               {selectedModel.level === "indicator" && tr("PCA·ENTROPY는 지표별 가중치를 직접 적용합니다.")}
             </p>
           </Notes>
@@ -145,9 +149,9 @@ export default function AtlasEvidence({
                         </span>
                       </td>
                       <td className="num text-right font-medium text-ink">
-                        {u.values[i.key]?.toLocaleString("ko-KR", { maximumFractionDigits: 2 })}
+                        <span title={`${u.values[i.key]} ${i.unit}`}>{formatAtlasIndicator(i.key,u.values[i.key],i.unit).value}</span>
                       </td>
-                      <td className="text-[12px] text-ink-muted">{tr(i.unit)}</td>
+                      <td className="text-[12px] text-ink-muted">{tr(formatAtlasIndicator(i.key,u.values[i.key],i.unit).unit)}</td>
                       <td className="text-right">
                         <div className="inline-flex items-center justify-end gap-2 w-full">
                           <div className="relative h-2 w-20 rounded-full bg-muted overflow-hidden">
@@ -185,16 +189,17 @@ export default function AtlasEvidence({
         <div className="mt-3.5 space-y-3">
           <div className="flex flex-wrap items-center gap-4 text-[13px]">
             <span className="text-ink-soft">
-              {model.year} CONSENSUS <b className="num text-ink">{tr("{0}위", u.rank)}</b>
+              {model.year} {MODEL_KO[selected]} <b className="num text-ink">{tr("{0}위", u.model_ranks[selected])}</b>
             </span>
             <span className="text-ink-faint">·</span>
             <span className="text-ink-soft">
-              {u.prev_rank != null ? tr("{0}년 {1}위", model.year - 1, u.prev_rank) : tr("전년 비교 자료 없음")}
+              {u.previous?.[selected]?.rank != null ? tr("{0}년 {1}위", model.year - 1, u.previous[selected].rank) : tr("전년 비교 자료 없음")}
             </span>
             <span className="text-ink-faint">·</span>
             <span className="num text-ink-muted">{tr("90% 가중치 범위 {0}–{1}위", u.mc.p5, u.mc.p95)}</span>
           </div>
 
+          {hist.length > 1 && (<p className="text-xs text-ink-muted">{tr("아래 점수 추이는 CONSENSUS 기준입니다.")}</p>)}
           {hist.length > 1 && (
             <div className="rounded-md border border-line bg-white p-3">
               <svg viewBox="0 0 420 96" className="w-full max-w-[460px] h-24 overflow-visible" role="img" aria-label={tr("{0} 점수 추이", u.name)}>
@@ -228,6 +233,7 @@ export default function AtlasEvidence({
           )}
 
           <Notes>
+            {u.previous?.[selected]?.reason && <p>{tr(u.previous[selected].reason === "lineage_break" ? "통합에 따른 시계열 단절" : u.previous[selected].newly_eligible ? "평가 기준 신규 충족" : "전년 필수 지표 누락")} · {(u.previous[selected].missing ?? []).map(k => tr(model.indicators.find(i=>i.key===k)?.ko ?? k)).join(", ")}</p>}
             <p>
               {tr(
                 "전년 평가 대상 {0}곳. 기준연도 표준화 모수를 과거 연도에 동일 적용해 점수 추이를 계산했습니다.",

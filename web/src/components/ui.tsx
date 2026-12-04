@@ -251,7 +251,7 @@ export function Delta({
     return <span className="text-[11.5px] font-medium text-ink-muted">{tr("신규")}</span>;
   }
   if (value == null) {
-    return <span className="text-[12px] text-ink-faint">–</span>;
+    return <span className="text-[12px] text-ink-faint">N/A</span>;
   }
   if (value > 0) {
     return <span className="num text-[12.5px] font-medium text-up">{tr("▲{0}", value)}</span>;
@@ -259,7 +259,7 @@ export function Delta({
   if (value < 0) {
     return <span className="num text-[12.5px] font-medium text-down">{tr("▼{0}", -value)}</span>;
   }
-  return <span className="num text-[12px] text-ink-faint">–</span>;
+  return <span className="num text-[12px] text-ink-faint">0</span>;
 }
 
 export function Loading() {

@@ -5,7 +5,7 @@ import DomainBars, { DomainLegend } from "../components/DomainBars";
 import AtlasEvidence, { type EvidenceTab } from "../components/AtlasEvidence";
 import StabilityRangeBar from "../components/StabilityRangeBar";
 import { Delta, Empty, Loading, Notes, SearchInput, Section, Segmented, Select } from "../components/ui";
-import { MODEL_KO, isPublic, typeOf, type Model, type Ranking, type Gap } from "../lib/atlas";
+import { DOMAINS, DOMAIN_KO, MODEL_KO, isPublic, typeOf, type Model, type Ranking, type Gap } from "../lib/atlas";
 import { useData } from "../lib/data";
 import Simulator from "./Simulator";
 
@@ -31,6 +31,7 @@ export default function AtlasHome() {
   const { data: M } = useData<Model>("atlas/model.json");
   const { data: G } = useData<Gap>("atlas/gap.json");
 
+  const [domain, setDomain] = useState("all");
   const [model, setModel] = useState("consensus");
   const [estab, setEstab] = useState("");
   const [cap, setCap] = useState("");
@@ -61,9 +62,16 @@ export default function AtlasHome() {
   };
 
   const typeRows = useMemo(() => {
+    const domainScore = (u: Ranking["univ"][number]) => {
+      const z = (M?.indicators ?? []).filter(i=>i.domain===domain).map(i=>u.z[i.key]);
+      return 50+10*z.reduce((s,v)=>s+v,0)/(z.length||1);
+    };
+    const national = (R?.univ ?? []).map(u=>({u, s:domain==="all"?u.model_scores[model]:domainScore(u)})).sort((a,b)=>b.s-a.s);
+    const ranks = new Map<string,number>();let last:number|null=null,rank=0;
+    national.forEach(({u,s},i)=>{const v=Math.round(s*1e9);if(v!==last)rank=i+1;last=v;ranks.set(u.unit,rank);});
     const ordered = (R?.univ ?? [])
       .filter((u) => !kind || typeOf(u) === kind)
-      .map((u) => ({ u, r: u.model_ranks[model], s: u.model_scores[model] }))
+      .map((u) => ({ u, r: domain==="all" ? u.model_ranks[model] : ranks.get(u.unit)!, s: domain==="all" ? u.model_scores[model] : domainScore(u) }))
       .sort((a, b) => a.r - b.r);
     let previous: number | null = null;
     let typeRank = 0;
@@ -72,7 +80,7 @@ export default function AtlasHome() {
       previous = row.r;
       return { ...row, typeRank };
     });
-  }, [R, model, kind]);
+  }, [R, M, model, kind, domain]);
 
   const rows = useMemo(
     () =>
@@ -82,7 +90,7 @@ export default function AtlasHome() {
           (!cap || u.capital === cap) &&
           (!region || u.region === region) &&
           (!q ||
-            [u.name, translate("en", u.name)].some((name) =>
+            [u.name, translate("en", u.name), ...(u.aliases ?? [])].some((name) =>
               name.toLocaleLowerCase().replace(/\s/g, "").includes(q.toLocaleLowerCase().replace(/\s/g, "")),
             )),
       ),
@@ -172,9 +180,10 @@ export default function AtlasHome() {
                 setEvidence(null);
               }}
               options={Object.keys(M.models)
-                .filter((k) => k !== "consensus_size")
+                .filter((k) => k !== "consensus_size" && k !== "objective")
                 .map((k) => [k, MODEL_KO[k]])}
             />
+            <Select label={tr("평가 영역")} hideLabel value={domain} onChange={setDomain} options={[["all",tr("종합")],...DOMAINS.map(d=>[d,tr(DOMAIN_KO[d])] as [string,string])]} />
             <button
               type="button"
               aria-expanded={showFilters}
@@ -244,7 +253,7 @@ export default function AtlasHome() {
         <div className="mt-3 mb-1.5 flex flex-wrap items-center justify-between gap-2 text-[12px] text-ink-muted">
           <div className="flex items-center gap-2">
             <span className="num">
-              {MODEL_KO[model]} · {Math.min(rows.length, effectiveLimit)} / {rows.length}
+              {domain==="all" ? MODEL_KO[model] : tr(DOMAIN_KO[domain])} · {Math.min(rows.length, effectiveLimit)} / {rows.length}
             </span>
             {hasAnyFilter && !showFilters && (
               <button
@@ -322,10 +331,10 @@ export default function AtlasHome() {
                           className="group/sc inline-flex items-center gap-2 py-1 text-left"
                           aria-label={tr("{0} 점수 근거", u.name)}
                           aria-expanded={isEvOpen && evidence.tab === "score"}
-                          onClick={() => openEvidence(u.unit, "score")}
+                          onClick={() => openEvidence(u.unit, domain==="all" ? "score" : "domains")}
                         >
                           <span className="num font-medium text-ink group-hover/sc:text-accent underline decoration-line-strong underline-offset-4">
-                            {s.toFixed(1)}
+                            <span title={s.toFixed(2)}>{s.toFixed(1)}</span>
                           </span>
                           <span className="hidden sm:inline-block h-1.5 w-11 rounded-full bg-muted overflow-hidden">
                             <span
@@ -336,22 +345,10 @@ export default function AtlasHome() {
                         </button>
                       </td>
                       <td className="text-right">
-                        {model === "consensus" || model === "objective" ? (
-                          <button
-                            type="button"
-                            className="py-1 px-1 rounded hover:bg-muted transition-colors"
-                            aria-label={tr("{0} 전년 변화 근거", u.name)}
-                            aria-expanded={isEvOpen && evidence.tab === "change"}
-                            onClick={() => openEvidence(u.unit, "change")}
-                          >
-                            <Delta
-                              value={u.prev_rank == null ? null : u.prev_rank - u.rank}
-                              isNew={u.prev_rank == null}
-                            />
-                          </button>
-                        ) : (
-                          <span className="text-ink-faint">–</span>
-                        )}
+                        <button type="button" className="py-1 px-1 rounded hover:bg-muted" onClick={() => openEvidence(u.unit, "change")}
+                          title={domain!=="all" ? tr("영역별 전년 순위는 미산출입니다.") : u.previous?.[model]?.reason ? tr(u.previous[model].reason === "lineage_break" ? "통합에 따른 시계열 단절" : u.previous[model].newly_eligible ? "평가 기준 신규 충족" : "전년 필수 지표 누락") : tr("전체 평가 대상 기준 순위 변화")}>
+                          <Delta value={domain==="all" ? u.previous?.[model]?.delta ?? null : null} isNew={domain==="all" && (u.previous?.[model]?.newly_eligible ?? false)} />
+                        </button>
                       </td>
                       <td className="hidden md:table-cell">
                         <button
@@ -417,7 +414,7 @@ export default function AtlasHome() {
               <h2 className="text-[15px] font-semibold text-ink">{tr("{0} 점수 상승", R.year)}</h2>
               <span className="text-[12px] text-ink-muted num">{R.year - 1}→{R.year}</span>
             </div>
-            <Link className="text-[12.5px] text-ink-soft hover:text-ink underline shrink-0" to="/momentum">
+            <Link className="text-[12.5px] text-ink-soft hover:text-ink underline shrink-0" to="/momentum?span=1">
               {tr("상승 순위")} →
             </Link>
           </div>

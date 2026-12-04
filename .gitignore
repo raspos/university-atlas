@@ -16,3 +16,7 @@ consent/*.json
 .env
 data/release_prev/
 .claude/
+
+# Detailed independent audit records remain local; compact results are public.
+data/review/atlas21*.json
+data/review/atlas_audit*.json

@@ -71,7 +71,7 @@ export default function StabilityRangeBar({
       {hover && modelRanks && (
         <div className="pointer-events-none absolute left-0 bottom-6 z-20 w-44 rounded-lg border border-line bg-white p-2.5 text-[11.5px] shadow-[var(--shadow-popover)]">
           <div className="flex justify-between font-medium text-ink mb-1">
-            <span>{tr("90% 신뢰 구간")}</span>
+            <span>{tr("가중치 중앙 90% 범위")}</span>
             <span className="num">
               {p5}–{p95}
             </span>

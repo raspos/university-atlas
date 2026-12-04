@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import GapScatterChart from "../components/GapScatterChart";
 import StabilityRangeBar from "../components/StabilityRangeBar";
 import { Empty, Loading, Notes, PageHead, SearchInput, Section, Segmented, Select } from "../components/ui";
-import { DOMAINS, DOMAIN_COLOR, DOMAIN_KO, MODEL_KO, type Gap, type Momentum, type Ranking } from "../lib/atlas";
+import { MODEL_KO, type Gap, type Ranking } from "../lib/atlas";
 import { useData } from "../lib/data";
 import { AGENCY_FULL } from "../lib/labels";
 
@@ -24,168 +24,6 @@ const Name = ({ u }: { u?: { eid: string | null; name: string } }) => {
     <span>{tr(u.name)}</span>
   );
 };
-
-export function MomentumPage() {
-  const { tr } = useTranslation();
-  const { R, by } = useUnits();
-  const { data: M } = useData<Momentum>("atlas/momentum.json");
-  const [span, setSpan] = useState("5");
-  const [dom, setDom] = useState("all");
-
-  if (!R || !M) return <Loading />;
-  const m = M[span];
-  if (!m) return <Empty>{tr("자료가 없습니다.")}</Empty>;
-
-  const val = (x: (typeof m.rows)[number]) => (dom === "all" ? x.d_score : x.d_domain[dom]);
-  const sorted = [...m.rows].sort((a, b) => val(b) - val(a));
-  const upCount = sorted.filter((r) => val(r) > 0).length;
-  const downCount = sorted.filter((r) => val(r) < 0).length;
-  const topGain = sorted[0];
-  const topDrop = sorted.at(-1);
-  const maxAbs = Math.max(1, ...sorted.slice(0, 20).map((r) => Math.abs(val(r))), ...sorted.slice(-20).map((r) => Math.abs(val(r))));
-
-  const topDriver = (x: (typeof m.rows)[number], up: boolean) => {
-    if (dom !== "all") return null;
-    const entries = DOMAINS.map((d) => [d, x.d_domain[d] ?? 0] as const);
-    entries.sort((a, b) => (up ? b[1] - a[1] : a[1] - b[1]));
-    return entries[0];
-  };
-
-  const List = ({ rows, up }: { rows: typeof sorted; up: boolean }) => (
-    <ol className="divide-y divide-line">
-      {rows.map((x, i) => {
-        const u = by.get(x.unit);
-        const v = val(x);
-        const drv = topDriver(x, up);
-        const barPct = Math.min(100, (Math.abs(v) / maxAbs) * 100);
-        return (
-          <li key={x.unit} className="flex items-center gap-2.5 py-2 text-[13.5px]">
-            <span className="num w-5 text-ink-faint text-right text-[12px]">{i + 1}</span>
-            <div className="flex-1 min-w-0">
-              <div className="flex items-baseline gap-1.5">
-                <span className="truncate font-medium">
-                  <Name u={u} />
-                </span>
-                {u && <span className="num text-[11px] text-ink-faint shrink-0">#{u.rank}</span>}
-              </div>
-              {drv && (
-                <div className="mt-0.5 inline-flex items-center gap-1 text-[11px] text-ink-muted">
-                  <span className="h-1.5 w-1.5 rounded-full" style={{ background: DOMAIN_COLOR[drv[0]] }} />
-                  <span>{tr(DOMAIN_KO[drv[0]])}</span>
-                  <span className="num">
-                    {drv[1] > 0 ? `+${drv[1].toFixed(1)}` : drv[1].toFixed(1)}
-                  </span>
-                </div>
-              )}
-            </div>
-            <span className="w-20 sm:w-24 h-1.5 rounded-full bg-muted overflow-hidden shrink-0" aria-hidden="true">
-              <span
-                className={`block h-full rounded-full ${up ? "bg-up" : "bg-down"}`}
-                style={{ width: `${barPct}%` }}
-              />
-            </span>
-            <span className={`num w-14 text-right font-semibold shrink-0 ${up ? "text-up" : "text-down"}`}>
-              {v > 0 ? `+${v.toFixed(1)}` : v.toFixed(1)}
-            </span>
-          </li>
-        );
-      })}
-    </ol>
-  );
-
-  return (
-    <div>
-      <PageHead
-        title={tr("상승 순위")}
-        meta={
-          <span className="num">
-            {m.from} → {m.to} · {tr("{0}개 대학", m.n)}
-          </span>
-        }
-        right={
-          <div className="flex flex-wrap items-center gap-2">
-            <Segmented
-              value={span}
-              onChange={setSpan}
-              ariaLabel={tr("비교 기간")}
-              items={[
-                { value: "3", label: "3년" },
-                { value: "5", label: "5년" },
-                { value: "10", label: "10년" },
-              ]}
-            />
-            <Select
-              label={tr("영역")}
-              hideLabel
-              value={dom}
-              onChange={setDom}
-              options={[["all", "종합"], ...DOMAINS.map((d) => [d, DOMAIN_KO[d]] as [string, string])]}
-            />
-          </div>
-        }
-      />
-
-      {/* Compact 4-metric Summary Strip */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 py-4 border-b border-line">
-        <div>
-          <div className="text-[11.5px] text-ink-muted">{tr("상승 대학")}</div>
-          <div className="num mt-0.5 text-[18px] font-semibold text-up">{tr("{0}곳", upCount)}</div>
-        </div>
-        <div>
-          <div className="text-[11.5px] text-ink-muted">{tr("하락 대학")}</div>
-          <div className="num mt-0.5 text-[18px] font-semibold text-down">{tr("{0}곳", downCount)}</div>
-        </div>
-        {topGain && (
-          <div className="min-w-0">
-            <div className="text-[11.5px] text-ink-muted">{tr("최대 상승")}</div>
-            <div className="mt-0.5 flex items-baseline gap-1.5 truncate">
-              <span className="num text-[16px] font-semibold text-up">+{val(topGain).toFixed(1)}</span>
-              <span className="text-[12.5px] text-ink-soft truncate">{tr(by.get(topGain.unit)?.name)}</span>
-            </div>
-          </div>
-        )}
-        {topDrop && (
-          <div className="min-w-0">
-            <div className="text-[11.5px] text-ink-muted">{tr("최대 하락")}</div>
-            <div className="mt-0.5 flex items-baseline gap-1.5 truncate">
-              <span className="num text-[16px] font-semibold text-down">{val(topDrop).toFixed(1)}</span>
-              <span className="text-[12.5px] text-ink-soft truncate">{tr(by.get(topDrop.unit)?.name)}</span>
-            </div>
-          </div>
-        )}
-      </div>
-
-      <div className="grid grid-cols-1 gap-8 md:grid-cols-2 py-6 border-b border-line">
-        <section className="min-w-0">
-          <h2 className="text-[15px] font-semibold text-ink mb-3">{tr("상승 TOP 20")}</h2>
-          <List rows={sorted.slice(0, 20)} up />
-        </section>
-        <section className="min-w-0">
-          <h2 className="text-[15px] font-semibold text-ink mb-3">{tr("하락 TOP 20")}</h2>
-          <List rows={sorted.slice(-20).reverse()} up={false} />
-        </section>
-      </div>
-
-      <Notes>
-        <p>
-          {tr(
-            "값은 점수 변화(전국 평균 50·표준편차 10 기준 점수 단위)입니다. {0}년의 표준화 기준(평균·표준편차·윈저라이징 경계)을 과거 연도에 그대로 적용했고, 금액 지표는 그해 전국 중앙값 대비 값으로 바꿔 물가·명목 상승 효과를 지웠습니다.",
-            m.to,
-          )}
-        </p>
-        <p>
-          {tr(
-            "논문 피인용 지표를 포함하는 평가에서는 각 시점의 4년 논문 기간(예: {0}년 공시 ↔ {1}–{2}년 논문)을 사용합니다. 취업률·외국인 학생 등은 대학알리미 정의가 바뀐 2013년 이후 자료만 쓰므로 10년 비교({3}년~)에도 같은 정의입니다.",
-            m.from,
-            m.from - 4,
-            m.from - 1,
-            m.to === 2025 ? "2015" : "",
-          )}
-        </p>
-      </Notes>
-    </div>
-  );
-}
 
 const AG = [
   ["hankyung_2025", "INUE·한경 2025"],
@@ -307,7 +145,7 @@ export function GapPage() {
                       <Name u={by.get(p.unit)} />
                     </div>
                     <div className="num text-[11.5px] text-ink-muted">
-                      {tr("기존 {0} → ATLAS {1}", p.agency_order, p.atlas_order)}
+                      {tr("공통 표본: 기존 {0} → ATLAS {1}", p.agency_order, p.atlas_order)}<br/>{tr("전체 ATLAS {0}위 · 원 평가 {1}", by.get(p.unit)?.rank, p.agency_rank)}
                     </div>
                   </div>
                   <span className="w-20 h-1.5 rounded-full bg-muted overflow-hidden shrink-0" aria-hidden="true">
@@ -462,7 +300,7 @@ export function StabilityPage() {
 
       {/* Main Stability Table */}
       <Section
-        title={tr("순위 신뢰 구간")}
+        title={tr("가중치 변화에 따른 순위 범위")}
         sub={tr("파란 막대: 90% 범위 · 점: CONSENSUS")}
         right={
           <button

@@ -14,7 +14,7 @@ export const DOMAIN_COLOR: Record<string, string> = {
   value: "var(--domain-value)",
 };
 export const MODEL_KO: Record<string, string> = {
-  consensus: "CONSENSUS", equal: "EQUAL WEIGHT", pca: "PCA", entropy: "ENTROPY", objective: "OBJECTIVE", consensus_size: "규모 영역 포함",
+  consensus: "CONSENSUS", equal: "EQUAL WEIGHT", pca: "PCA", entropy: "ENTROPY", consensus_size: "규모 영역 포함",
 };
 
 export type AtlasUniv = {
@@ -23,7 +23,7 @@ export type AtlasUniv = {
   domains: Record<string, number | null>; model_ranks: Record<string, number>; model_scores: Record<string, number>;
   mc: { median: number; p5: number; p95: number; best: number; worst: number; top10: number; top20: number; top50: number };
   cluster: number; similar: string[]; values: Record<string, number | null>; z: Record<string, number>;
-  value_return: number | null; history: Record<string, number>;
+  aliases?: string[]; previous?: Record<string, { rank: number | null; delta: number | null; reason: string | null; missing?: string[]; newly_eligible?: boolean }>; series_breaks?: { date: string; kind: string; source: string }[]; value_return: number | null; history: Record<string, number>;
 };
 export type Ranking = {
   year: number; n: number; domains: string[]; domain_ko: Record<string, string>; univ: AtlasUniv[];
@@ -69,7 +69,7 @@ export function rankBy(univ: AtlasUniv[], w: Record<string, number>, indicatorDo
       const zs = Object.entries(indicatorDomains ?? {}).filter(([, domain]) => domain === k).map(([key]) => u.z[key]);
       const v = zs.length ? 50 + 10 * zs.reduce((sum, z) => sum + z, 0) / zs.length : u.domains[k];
       if (v == null) { ok = false; break; }
-      s += (w[k] / tot) * v;
+      s += (w[k] / tot) * ((v - 50) / 10);
     }
     return { u, s: ok ? s : null };
   });
@@ -78,10 +78,22 @@ export function rankBy(univ: AtlasUniv[], w: Record<string, number>, indicatorDo
   const sd = Math.sqrt(valid.reduce((sum, x) => sum + ((x.s as number) - mean) ** 2, 0) / (valid.length || 1));
   let prev: number | null = null, prevRank = 0;
   return valid.map((x, i) => {
-    const r = Math.round((x.s as number) * 1e6) !== prev ? i + 1 : prevRank;
-    prev = Math.round((x.s as number) * 1e6); prevRank = r;
+    const r = Math.round((x.s as number) * 1e9) !== prev ? i + 1 : prevRank;
+    prev = Math.round((x.s as number) * 1e9); prevRank = r;
     return { ...x, s: sd ? 50 + 10 * ((x.s as number) - mean) / sd : 50, rank: r };
   });
 }
 export const typeOf = (u: AtlasUniv) => (u.special ? "과학기술 특성화" : u.campus === "분교" ? "분교" : "일반");
 export const isPublic = (u: AtlasUniv) => ["국공립", "국립대법인", "특별법국립", "특별법법인"].includes(u.estab);
+
+// Largest remainder display: decimal labels sum to exactly 100.0; calculations retain original weights.
+export function displayWeights(weights: Record<string, number>): Record<string, number> {
+  const entries = Object.entries(weights), total = entries.reduce((s, [,v]) => s + v, 0);
+  if (!total) return Object.fromEntries(entries.map(([k]) => [k, 0]));
+  const raw = entries.map(([k,v]) => ({k, value: 1000*v/total}));
+  const result = Object.fromEntries(raw.map(x => [x.k, Math.floor(x.value)]));
+  const missing = 1000 - Object.values(result).reduce((s,v) => s+v,0);
+  raw.sort((a,b) => (b.value%1)-(a.value%1));
+  raw.slice(0,missing).forEach(x => result[x.k]++);
+  return Object.fromEntries(Object.entries(result).map(([k,v]) => [k,v/10]));
+}

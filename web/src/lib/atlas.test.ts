@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { displayAtlasScore, rankBy, type Ranking, type Model } from "./atlas";
+import { displayAtlasScore, displayWeights, rankBy, type Ranking, type Model } from "./atlas";
 import rankingJson from "../../public/data/atlas/ranking.json";
 import modelJson from "../../public/data/atlas/model.json";
 
@@ -8,6 +8,14 @@ const model = modelJson as unknown as Model;
 const domains = Object.fromEntries(model.indicators.map(i => [i.key, i.domain]));
 
 describe("독자 가중치 시뮬레이터", () => {
+  it("표시 가중치는 항상 100.0이고 입력 정밀도는 보존한다", () => {
+    for (const input of [{a: 1, b: 1, c: 1}, ranking.presets.atlas.w, {a: 0.00001, b: 0.99999}]) {
+      const original = {...input};
+      expect(Object.values(displayWeights(input)).reduce((s,v)=>s+Math.round(v*10),0)).toBe(1000);
+      expect(input).toEqual(original);
+    }
+    expect(displayWeights({a:0,b:0})).toEqual({a:0,b:0});
+  });
   it("기본 가중치가 모든 대학의 CONSENSUS 순위와 점수를 복원한다", () => {
     const rows = rankBy(ranking.univ, ranking.presets.atlas.w, domains);
     expect(rows).toHaveLength(ranking.n);

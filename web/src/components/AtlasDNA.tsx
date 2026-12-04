@@ -8,13 +8,21 @@ import { Delta, Notes, Section } from "./ui";
 export default function AtlasDNA({ eid }: { eid: string }) {
   const { tr } = useTranslation();
   const { data: R } = useData<Ranking>("atlas/ranking.json");
+  const { data: C } = useData<{ universities: {unit:string; name:string; reason:string|null; missing:string[]; evaluated:boolean}[] }>("atlas/coverage.json");
+  const { data: I } = useData<{unit:string;eid:string}[]>("atlas21/identity.json");
   if (!R) return null;
   const u = R.univ.find((x) => x.eid === eid);
-  if (!u) return null;
+  if (!u) {
+    const unit=I?.find(i=>i.eid===eid)?.unit;
+    const excluded=C?.universities.find(c=>c.unit===unit&&!c.evaluated);
+    return excluded ? <Section title={tr("ATLAS 평가 제외")}><p className="text-sm">{tr(excluded.reason ?? "필수 지표 미확보")}</p><p className="text-xs text-ink-muted mt-2">{excluded.missing.join(", ")}</p><Link className="underline text-sm" to="/method">{tr("평가 대상 및 제외 사유")} →</Link></Section> : null;
+  }
 
   const by = new Map(R.univ.map((x) => [x.unit, x]));
   const radar = DOMAINS.map((d) => ({ d: tr(DOMAIN_KO[d]), v: u.domains[d] ?? 50, avg: 50 }));
+  const lastBreak = Math.max(0, ...(u.series_breaks ?? []).map(e => Number(e.date.slice(0,4))));
   const hist = Object.entries(u.history)
+    .filter(([year]) => Number(year) >= lastBreak)
     .map(([y, s]) => ({ y: Number(y), s }))
     .sort((a, b) => a.y - b.y);
   const cl = R.clusters.find((c) => c.id === u.cluster);
@@ -28,6 +36,7 @@ export default function AtlasDNA({ eid }: { eid: string }) {
         </span>
       }
     >
+      {!!u.series_breaks?.length && <p className="mb-3 text-sm text-warn">{tr("통합에 따른 시계열 단절")} · {u.series_breaks.map(e=>e.date).join(", ")}</p>}
       <div className="grid gap-6 lg:grid-cols-[220px_1fr_260px]">
         {/* Col 1: Rank & Models */}
         <div className="min-w-0 lg:border-r lg:border-line lg:pr-5">

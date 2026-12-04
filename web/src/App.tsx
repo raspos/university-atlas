@@ -10,8 +10,10 @@ import History from "./pages/History";
 import Methodology from "./pages/Methodology";
 import AtlasHome from "./pages/AtlasHome";
 import Simulator from "./pages/Simulator";
+import AtlasBeta from "./pages/AtlasBeta";
+import Momentum21 from "./pages/Momentum21";
 import AtlasMethod from "./pages/AtlasMethod";
-import { GapPage, MomentumPage, StabilityPage } from "./pages/AtlasMore";
+import { GapPage, StabilityPage } from "./pages/AtlasMore";
 import { useCompare } from "./lib/compare";
 import { useData, type Meta } from "./lib/data";
 
@@ -348,10 +350,11 @@ function Layout() {
       <main id="main" className="flex-1 min-w-0 w-full mx-auto max-w-[1200px] px-4 sm:px-6">
         <Routes>
           <Route path="/" element={<AtlasHome />} />
-          <Route path="/momentum" element={<MomentumPage />} />
+          <Route path="/momentum" element={<Momentum21 />} />
           <Route path="/simulator" element={<Simulator />} />
           <Route path="/gap" element={<GapPage />} />
           <Route path="/stability" element={<StabilityPage />} />
+          <Route path="/method/beta" element={<AtlasBeta />} />
           <Route path="/method" element={<AtlasMethod />} />
           <Route path="/archive" element={<Home />} />
           <Route path="/rankings" element={<Rankings />} />

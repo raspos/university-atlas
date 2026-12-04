@@ -1,8 +1,7 @@
 {
  "blocking": [],
  "warnings": [
-  "[5] 공동 순위 다음 순위 건너뛰기(1,2,2,4): [('the', 2016, 104, 105), ('the', 2017, 132, 133), ('the', 2019, 42, 43), ('the', 2022, 92, 93), ('the', 2025, 79, 80), ('the', 2026, 82, 83)]",
-  "[12] 출처 URL: [('https://ror.org/04h9pn542', 429), ('https://www.topuniversities.com/world-university-rankings', 403)]"
+  "[5] 공동 순위 다음 순위 건너뛰기(1,2,2,4): [('the', 2016, 104, 105), ('the', 2017, 132, 133), ('the', 2019, 42, 43), ('the', 2022, 92, 93), ('the', 2025, 79, 80), ('the', 2026, 82, 83)]"
  ],
  "info": {
   "kr_year_gaps": {},
@@ -478,17 +477,8 @@
   {
    "no": 12,
    "name": "출처 URL",
-   "ok": false,
-   "detail": [
-    [
-     "https://ror.org/04h9pn542",
-     429
-    ],
-    [
-     "https://www.topuniversities.com/world-university-rankings",
-     403
-    ]
-   ]
+   "ok": true,
+   "detail": "18개 모두 200"
   },
   {
    "no": 13,

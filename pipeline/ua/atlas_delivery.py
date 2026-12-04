@@ -7,7 +7,7 @@ from importlib.metadata import version
 from . import config
 from .common import read_json, write_json
 
-MODEL_VERSION = "2.0.0-beta.2"
+MODEL_VERSION = "2.0.1-beta.1"
 
 
 def sha256(path):
@@ -24,9 +24,9 @@ def generate(atlas_dir, coverage):
          'https://api.openalex.org/works', 'CC0'),
         ('ror', 'ROR v2.16 (2026-11-19)', config.CLEAN / 'ror.json', 'https://ror.org/', 'CC0'),
         ('weights', '5개 기관 세부 지표 재분류', config.DATA / 'manual/atlas_weight_map.json',
-         None, '각 기관 방법론을 재분류한 DataBrew 작성 자료'),
+         None, '각 기관 방법론을 재분류한 databrew 작성 자료'),
         ('identity', '대학 연결 수동 확인', config.DATA / 'manual/matches.json',
-         None, 'DataBrew 작성 자료'),
+         None, 'databrew 작성 자료'),
     ]
     sources = [{'id': key, 'name': name, 'path': path.relative_to(config.ROOT).as_posix(),
                 'sha256': sha256(path), 'url': url, 'license': license_name}
@@ -51,7 +51,7 @@ def generate(atlas_dir, coverage):
             'consensus': 's = Σ(영역 가중치 × 영역 Z); 종합 표시점수 = 50 + 10 × (s − 평가대학 평균) / 평가대학 표준편차',
             'momentum': '기준연도 표준화 모수를 과거에 동일 적용한 두 시점 점수 차이; 균형 패널',
         },
-        'limits': ['평판·수상 원자료 미확보로 OBJECTIVE와 CONSENSUS는 동일하다.',
+        'limits': ['OBJECTIVE는 CONSENSUS와 중복되어 제거했다. 기본 종합점수·순위는 그대로다.',
                    '학문계열별 구성 비율 원자료를 확보하지 못해 의대·특성화·규모·설립·지역의 구조 요인 분석만 제공한다.',
                    '피인용은 대학 ROR 연결과 논문 50편·집계 완전성 조건을 만족해야 계산한다.',
                    '가중치 분포에 대한 민감도는 실제 경쟁력의 확률 예측이 아니다.'],
@@ -67,13 +67,13 @@ def write_results(atlas_dir, versions):
     momentum = read_json(atlas_dir / 'momentum.json')
     gap = read_json(atlas_dir / 'gap.json')
     units = {u['unit']: u for u in ranking['univ']}
-    lines = ['# UNIVERSITY ATLAS 2.0 — 분석 결과와 모형 후보', '',
+    lines = ['> 최신 검수와 모형 추천은 [2.1 통계 보고서](atlas21/B_STATISTICAL_ANALYSIS.md)를 우선 참고하세요. 아래는 보존된 2.0 기본 모형의 결과입니다.', '', '# UNIVERSITY ATLAS 2.0 — 분석 결과와 모형 후보', '',
              '**BETA · 연구용 모형. 공식 순위로 확정되지 않았다.**', '',
              f"기준연도 {ranking['year']}; 평가 {ranking['n']}곳 / 후보 {versions['candidate_universities']}곳; 지표 {len(model['indicators'])}개.",
              f"모형 버전 {MODEL_VERSION}; 알고리즘 SHA-256 `{versions['algorithm_sha256']}`.", '',
              '## 공식 평가모형 후보 추천', '',
              'CONSENSUS를 해석 가능한 기본 후보로 추천한다. 기존 5개 기관의 지표 구성을 같은 비중으로 통합해 가중치의 출처를 설명할 수 있고, 모든 대학에 같은 지표·같은 가중치를 적용한다. 특정 대학의 순위나 기존 서열과의 일치를 목표로 가중치를 조정하지 않았다.', '',
-             'EQUAL은 영역의 정책적 중요도를 같게 보는 대안이고, PCA·ENTROPY는 분산·변별력에 따른 통계적 대안이다. 어느 모형도 정답이나 교육적 가치의 절대 척도가 아니다. 평판·수상 원자료가 없어 OBJECTIVE는 CONSENSUS와 동일하다. 공식 모형 확정은 사용자 검토 후 별도로 결정한다.', '',
+             'EQUAL은 영역의 정책적 중요도를 같게 보는 대안이고, PCA·ENTROPY는 분산·변별력에 따른 통계적 대안이다. 어느 모형도 정답이나 교육적 가치의 절대 척도가 아니다. 중복 OBJECTIVE 모형은 제거했다. 공식 모형 확정은 사용자 검토 후 별도로 결정한다.', '',
              '## 1. 평가모형별 TOP 30', '']
 
     def table(headers, rows):
@@ -83,7 +83,7 @@ def write_results(atlas_dir, versions):
         lines.extend(row(values) for values in rows)
         lines.append('')
 
-    for key in ['consensus', 'equal', 'pca', 'entropy', 'objective']:
+    for key in ['consensus', 'equal', 'pca', 'entropy']:
         lines += [f"### {model['models'][key]['ko']}", '']
         rows = sorted(ranking['univ'], key=lambda u: (u['model_ranks'][key], u['unit']))[:30]
         table(['순위', '대학', '점수'], [(u['model_ranks'][key], u['name'], f"{u['model_scores'][key]:.2f}") for u in rows])

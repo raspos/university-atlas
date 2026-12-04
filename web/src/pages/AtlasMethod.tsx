@@ -62,6 +62,8 @@ export default function AtlasMethod() {
         }
       />
 
+      <p className="py-4 text-sm"><Link className="underline text-accent" to="/method/beta">{tr("2.1 모형 비교·검수 결과 보기")} →</Link></p>
+      <Notes><p>{tr("지역 표기는 수집 당시 행정구역 기준입니다. 전남광주는 2026년 통합 이후 원자료 라벨이며, 2025년 당시 통계 경계와 다를 수 있습니다.")}</p><p>{tr("기관 방법론의 공통 영역 재분류에는 해석이 들어갑니다. ARWU의 PCP는 복합 1인당 학술성과이고, CWUR의 동문 취업성과는 현재 졸업생 취업률과 다른 개념입니다. 세부 재분류 검토는 베타 보고서에 공개합니다.")}</p></Notes>
       <AtlasReproducibility />
 
       <Section

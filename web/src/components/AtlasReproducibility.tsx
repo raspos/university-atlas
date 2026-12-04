@@ -1,4 +1,4 @@
-import { useTranslation, translate } from "../lib/i18n";
+import { useTranslation, translate, Link } from "../lib/i18n";
 import { useState } from "react";
 import { Loading, Notes, SearchInput, Section, Select } from "./ui";
 import { useData } from "../lib/data";
@@ -45,6 +45,8 @@ export default function AtlasReproducibility() {
   const { tr } = useTranslation();
   const { data: C, error: coverageError } = useData<Coverage>("atlas/coverage.json");
   const { data: V, error: versionError } = useData<Versions>("atlas/reproducibility.json");
+  const { data: identities } = useData<{ unit:string; eid:string }[]>("atlas21/identity.json");
+  const ids = new Map((identities ?? []).map(i=>[i.unit,i.eid]));
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState("");
   const [tableOpen, setTableOpen] = useState(false);
@@ -171,7 +173,7 @@ export default function AtlasReproducibility() {
                 <tbody>
                   {rows.map((u) => (
                     <tr key={u.unit}>
-                      <td className="whitespace-nowrap font-medium text-ink">{tr(u.name)}</td>
+                      <td className="whitespace-nowrap font-medium text-ink">{ids.get(u.unit) ? <Link className="underline" to={`/u/${ids.get(u.unit)}`}>{tr(u.name)}</Link> : tr(u.name)}</td>
                       <td className="num text-right text-ink-soft">
                         {u.available}/{u.required}
                       </td>

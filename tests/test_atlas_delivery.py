@@ -61,7 +61,7 @@ def test_refresh_stops_at_first_failure_without_publishing(monkeypatch):
     assert 'ua.parse_sources' in calls[0]
 
 
-@pytest.mark.parametrize('key', ['consensus', 'equal', 'pca', 'entropy', 'objective', 'consensus_size'])
+@pytest.mark.parametrize('key', ['consensus', 'equal', 'pca', 'entropy', 'consensus_size'])
 def test_every_model_is_reproducible_from_public_weights_and_z_values(key):
     model, ranking = load('model.json'), load('ranking.json')
     domains = {i['key']: i['domain'] for i in model['indicators']}

@@ -2,7 +2,7 @@
 
 다섯 개의 평가체계, 새로운 대학 순위. — databrew EDUCATION
 
-**2.0 BETA · 연구용 모형:** 대학알리미 공시와 OpenAlex 논문 데이터로 산출한 DataBrew 자체 평가모형 **ATLAS INDEX**(CONSENSUS·EQUAL·PCA·ENTROPY·OBJECTIVE)와 경쟁력 순위·상승 순위·시뮬레이터·신뢰도 분석을 제공한다. 기존 국내외 대학평가 아카이브는 비교·검증 자료로 유지하며, 기존 평가기관의 순위는 ATLAS 점수 계산에 쓰지 않는다. 방법: [docs/ATLAS_METHOD.md](docs/ATLAS_METHOD.md)
+**2.0 BETA · 연구용 모형:** 대학알리미 공시와 OpenAlex 논문 데이터로 산출한 databrew 자체 평가모형 **ATLAS INDEX**(CONSENSUS·EQUAL·PCA·ENTROPY·OBJECTIVE)와 경쟁력 순위·상승 순위·시뮬레이터·신뢰도 분석을 제공한다. 기존 국내외 대학평가 아카이브는 비교·검증 자료로 유지하며, 기존 평가기관의 순위는 ATLAS 점수 계산에 쓰지 않는다. 방법: [docs/ATLAS_METHOD.md](docs/ATLAS_METHOD.md)
 
 - 전체 기획서: [docs/REQUIREMENTS_2_0.md](docs/REQUIREMENTS_2_0.md)
 - 모형별 TOP 30·영역 TOP 10·상승 TOP 20·기사화 후보: [docs/ATLAS_RESULTS.md](docs/ATLAS_RESULTS.md)
@@ -11,7 +11,7 @@
 - 방법론 변경 이력: [docs/METHODOLOGY_CHANGES.md](docs/METHODOLOGY_CHANGES.md)
 - 관리·갱신: [docs/MAINTENANCE.md](docs/MAINTENANCE.md)
 - 이용 허락 요청: [docs/PERMISSION_REQUESTS.md](docs/PERMISSION_REQUESTS.md)
-- databrew 등록: [docs/DATABREW_REGISTRATION.md](docs/DATABREW_REGISTRATION.md)
+- databrew 등록: [docs/databrew_REGISTRATION.md](docs/databrew_REGISTRATION.md)
 
 ## 실행
 

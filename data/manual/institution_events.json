@@ -1,0 +1,14 @@
+{
+  "version": "2026-12-04",
+  "policy": "No retrospective merger summation without compatible numerator, denominator and citation coverage. School-code persistence alone does not establish comparability across a merger. Rename events do not create new institutions.",
+  "events": [
+    {"unit":"0000007","date":"2021-03-01","kind":"institution_merger","predecessors":["경상대학교","경남과학기술대학교"],"successor":"경상국립대학교","time_series":"break","source":"https://www.gnu.ac.kr/archives/cm/cntnts/cntntsView.do?cntntsId=4033&mi=7470","checked_at":"2026-12-04"},
+    {"unit":"0000021","date":"2025-03-01","kind":"institution_merger","predecessors":["국립안동대학교","경북도립대학교"],"successor":"국립경국대학교","time_series":"break","source":"https://www.gknu.ac.kr/main/board/view.do?board_idx=224924&manage_idx=1&menu_idx=72&search.category1=106","checked_at":"2026-12-04"},
+    {"unit":"0000037","date":"2023-03-01","kind":"institution_merger","predecessors":["한경대학교","한국복지대학교"],"successor":"한경국립대학교","time_series":"break","source":"https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=92934&lev=0&m=020402&opType=N&page=1&s=moe&searchType=null&statusYN=W","checked_at":"2026-12-04"},
+    {"unit":"0000003","date":"2026-03-01","kind":"institution_merger","predecessors":["강원대학교","국립강릉원주대학교"],"successor":"강원대학교","time_series":"break","source":"https://new.kangwon.ac.kr/iphak/index.do","checked_at":"2026-12-04"},
+    {"unit":"0000028","date":"2026-03-01","kind":"institution_merger","predecessors":["국립창원대학교","경남도립거창대학","경남도립남해대학"],"successor":"국립창원대학교","time_series":"break","source":"https://www.changwon.ac.kr/portal/na/ntt/selectNttInfo.do?mi=13606&nttSn=1403873","checked_at":"2026-12-04"},
+    {"unit":"0000039","date":"2012-03-01","kind":"legal_type_conversion","predecessors":["한밭대학교(산업대)"],"successor":"한밭대학교","time_series":"break","source":"https://www.hanbat.ac.kr/thumbnail/dataDetail/BULLETIN_202403070536366460.pdf","checked_at":"2026-12-04"},
+    {"unit":"0000034","date":"2023-11-16","kind":"rename","predecessors":["한국교통대학교"],"successor":"국립한국교통대학교","time_series":"continuous","source":"https://aicc.ut.ac.kr/120th/sub02_00.do","checked_at":"2026-12-04"}
+  ],
+  "regional_boundary":{"effective_date":"2026-07-01","official_name":"전남광주통합특별시","source_label":"전남광주","label_is_official_abbreviation":false,"policy":"Preserve downloaded labels. Do not infer historical province boundaries from the current label.","source":"https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=126845"}
+}

@@ -1,7 +1,7 @@
 import { useTranslation, Link } from "../lib/i18n";
 import { useMemo, useState } from "react";
 import { Delta, Loading, Notes, PageHead } from "../components/ui";
-import { DOMAIN_COLOR, DOMAIN_KO, displayAtlasScore, rankBy, type Model, type Ranking } from "../lib/atlas";
+import { DOMAIN_COLOR, DOMAIN_KO, displayAtlasScore, displayWeights, rankBy, type Model, type Ranking } from "../lib/atlas";
 import { useData } from "../lib/data";
 
 const SIM_DOMAINS = ["research", "education", "outcomes", "sustainability", "international", "value"];
@@ -38,6 +38,7 @@ export default function Simulator({
   if (!R || !M || !weights) return <Loading />;
 
   const total = SIM_DOMAINS.reduce((a, d) => a + weights[d], 0) || 1;
+  const shownWeights = displayWeights(weights);
   const pos = new Map(ranked.map((x, i) => [x.u.unit, i]));
   const shown = R.univ.filter((u) => (pos.get(u.unit) ?? 999) < show);
 
@@ -105,15 +106,14 @@ export default function Simulator({
           {/* Sliders */}
           <div className="space-y-3.5">
             {SIM_DOMAINS.map((d) => {
-              const pct = (100 * weights[d]) / total;
               return (
                 <label key={d} className="block">
                   <span className="flex items-center justify-between text-[13px] mb-1.5">
                     <span className="inline-flex items-center gap-2 text-ink">
                       <span className="h-2 w-2 rounded-[2px]" style={{ background: DOMAIN_COLOR[d] }} />
-                      <span>{tr(DOMAIN_KO[d])}</span>
+                      <span>{tr(DOMAIN_KO[d])}{d === "value" && ` (${tr("선택 지표")})`}</span>
                     </span>
-                    <span className="num font-medium text-ink-soft">{pct.toFixed(1)}%</span>
+                    <span className="num font-medium text-ink-soft">{shownWeights[d].toFixed(1)}%</span>
                   </span>
                   <input
                     type="range"

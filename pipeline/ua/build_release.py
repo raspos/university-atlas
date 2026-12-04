@@ -28,7 +28,27 @@ def iso_of(links, key):
     return v.get("iso") if v else None
 
 
+def copy_reviewed_beta(reviewed, fresh):
+    """Ignore JSON object ordering, but require exactly unchanged reviewed values."""
+    import hashlib
+    unchanged = reviewed.exists() and all((reviewed/name).exists() and read_json(reviewed/name)==read_json(fresh/name) for name in ["input_matrix.json","history.json"])
+    if unchanged and (reviewed/"quality.json").exists():
+        source_review=read_json(reviewed/"quality.json")
+        unchanged=all(hashlib.sha256((config.ROOT/entry['file'].replace('\\','/')).read_bytes()).hexdigest()==entry['sha256'] for entry in source_review['source_cells']['files'])
+    if not unchanged:
+        raise RuntimeError("2.1 beta source changed: regenerate candidate, quality and reports before publishing")
+    required=["candidate.json", "quality.json", "identity.json", "missing_sensitivity.json", "audit_summary.json", "reports"]
+    if any(not (reviewed/name).exists() for name in required):
+        raise RuntimeError('Reviewed beta outputs are incomplete; preserve the previous release')
+    for name in required:
+        source=reviewed/name
+        if source.is_dir():shutil.copytree(source,fresh/name,dirs_exist_ok=True)
+        elif source.exists():shutil.copyfile(source,fresh/name)
+
+
 def main():
+    if not STAGING.resolve().is_relative_to(config.ROOT.resolve()):
+        raise RuntimeError('Staging path must remain inside the repository')
     if STAGING.exists():
         shutil.rmtree(STAGING)
     STAGING.mkdir(parents=True)
@@ -468,6 +488,14 @@ def main():
     findings.main()
     from . import atlas_index   # ATLAS INDEX 2.0(자체 평가모형)
     atlas_index.main()
+    from . import atlas21_analysis, atlas21_history
+    atlas21_analysis.main(STAGING)
+    atlas21_history.main(STAGING)
+    # Other beta outputs must be deliberately regenerated for the same snapshot.
+    # Keep reviewed candidates only while the input-matrix fingerprint is unchanged.
+    reviewed = config.RELEASE / "atlas21"
+    fresh = STAGING / "atlas21"
+    copy_reviewed_beta(reviewed, fresh)
     print(json.dumps(dict(log), ensure_ascii=False)[:2000])
 
 

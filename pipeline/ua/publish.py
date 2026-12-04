@@ -8,6 +8,10 @@ def main():
     if code != 0:
         print("검증 실패 — 배포 데이터는 바꾸지 않음")
         return code
+    from .atlas_audit import audit_release
+    audit, _ = audit_release(config.DATA / "staging")
+    audit.save(config.DATA / "review/atlas_audit_pre_publish.json")
+    audit.require_pass()
     dst = config.RELEASE
     tmp = dst.with_name("data.new")
     if tmp.exists():

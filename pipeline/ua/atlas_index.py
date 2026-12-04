@@ -1,4 +1,4 @@
-"""ATLAS INDEX — DataBrew 대한민국 대학 경쟁력 평가모형 (2.0).
+"""ATLAS INDEX — databrew 대한민국 대학 경쟁력 평가모형 (2.0).
 
 원천 데이터: 대학알리미 공시데이터 추이(공공누리 1유형), OpenAlex(CC0, ROR 연결).
 기존 평가기관 순위는 점수 계산에 쓰지 않는다(가중치 설계와 비교·검증에만 쓴다).
@@ -342,8 +342,6 @@ def main():
         "equal": {"ko": "EQUAL WEIGHT", "desc": "5개 평가 영역에 같은 가중치", "weights": w_equal, "level": "domain", "score": score_domain_w(D, w_equal)},
         "pca": {"ko": "PCA", "desc": "주성분 분석(고윳값 1 초과 성분의 설명력 × 적재량 제곱)으로 정한 통계적 지표 가중치", "weights": pca_w, "level": "indicator", "score": score_ind_w(Z, pca_w)},
         "entropy": {"ko": "ENTROPY", "desc": "지표값의 정보량(엔트로피)으로 정한 변별력 가중치", "weights": ent_w, "level": "indicator", "score": score_ind_w(Z, ent_w)},
-        "objective": {"ko": "OBJECTIVE", "desc": "평판조사를 뺀 객관적 실적 모형. 평판·수상 원자료가 없어 CONSENSUS 와 같은 지표·가중치가 되며 결과도 같다",
-                      "weights": w_cons, "level": "domain", "score": score_domain_w(D, w_cons), "same_as": "consensus"},
     }
     # 규모 보정: (가) 1인당 지표만(기본) (나) 규모 영역(총량 지표)을 따로 둔 경우
     size_raw = np.array([[math.log1p(r["papers_sci"] or 0), math.log1p(r["research_ext"] or 0), math.log1p(r["students"])] for r in base])
@@ -422,8 +420,7 @@ def main():
     for c in range(best_k):
         cen = best_cent[c]
         top = [DOMAINS[i] for i in np.argsort(cen)[::-1]]
-        level = "상위" if cen.mean() > 0.3 else "하위" if cen.mean() < -0.3 else "중위"
-        label = (f"{level}권 · {DOMAIN_KO[top[0]]} 강점" if cen[DOMAINS.index(top[0])] > 0.3 else f"{level}권 · {DOMAIN_KO[top[0]]} 상대 강점") if cen.max() - cen.min() > 0.4 else f"{level}권 · 고른 구성"
+        label = f"{DOMAIN_KO[top[0]]} 상대 강점 · {DOMAIN_KO[top[-1]]} 상대 약점"
         cluster_info.append({"id": c, "n": int((best_lab == c).sum()), "label": label,
                              "centroid": {d: round(float(cen[i]), 3) for i, d in enumerate(DOMAINS)}})
 
@@ -477,7 +474,7 @@ def main():
         rr = ranks(np.array([mom_scores[prev_y][u][0] for u in us]))
         prev_rank = dict(zip(us, rr.tolist()))
     momentum = {}
-    for y in PAST_YEARS[1:]:
+    for y in PAST_YEARS:
         common = [u for u in mom_scores[BASE_YEAR] if u in mom_scores.get(y, {})]
         momentum[str(BASE_YEAR - y)] = {
             "from": y, "to": BASE_YEAR, "n": len(common),
