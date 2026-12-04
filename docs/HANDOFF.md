@@ -1,145 +1,230 @@
 # 대학의 좌표 | UNIVERSITY ATLAS — 인수인계서
 
-작성 2026-12-03 · 다음 작업자가 이 문서만 보고 이어갈 수 있도록 현재 상태·실행법·남은 일·결정 사항을 정리했다.
+작성 2026-12-04 · 브랜드 **databrew** · 다음 작업자는 이 문서와 [2.1 사용자 기획 원문](REQUIREMENTS_2_1.md)을 읽고 이어간다.
 
----
+## 1. 이번 중단 지점과 요청 범위
 
-## 1. 한눈에 보는 현재 상태
+사용자의 마지막 요청은 **“일단 하던 데까지만 하고 인수인계서”**다. 진행 중이던 UI·UX 리디자인의 GitHub 배포 확인을 마무리하고 현재 상태를 정리했다. 새 2.1 통합 검수·대안 모형 실험은 시작하지 않았다.
 
-| 구분 | 상태 |
+- **완료:** 리디자인 `b241aee` 공개, 기존 한·영 버전과 대학 유형별 보기, 이번 운영 화면 확인, 최신 인수인계서 및 2.1 원문 보존.
+- **현재 평가모형:** `2.0.0-beta.2`. UI 리디자인 커밋과 평가모형 버전을 구분한다.
+- **다음 작업:** 2.1 기획 38개 항목을 독립 검증한 뒤 명백한 오류부터 수정한다. 외부 검수의 수치를 확정 사실로 취급하지 않는다.
+- 평가 결과를 크게 바꾸는 방법론은 기존 공개 버전을 보존한 베타·스테이징에서 분석한다. 공식 모형 변경은 결과와 근거를 보고한 뒤 확정한다.
+
+## 2. 정상 — 저장소·배포·검증 상태
+
+| 항목 | 확인된 상태 |
 |---|---|
-| 공개 사이트 | https://univ-atlas.databrew.co.kr/ — **v1(평가 아카이브)** 이 공개 중. HTTPS 강제 설정 완료 |
-| 저장소 | https://github.com/raspos/university-atlas (공개). `main` = `a6be45c`(v1, 푸시됨) |
-| 2.0 작업 | 로컬 브랜치 `atlas-index-2` = `112b776` + 후속 미커밋 변경 (**푸시 안 함, 공개 전 사용자 승인 필요**) |
-| 로컬 폴더 | `C:\Users\kimwo\OneDrive\바탕 화면\_Projects\university-atlas` |
-| 대용량 원자료 | `C:\Users\kimwo\.university-atlas\raw` (라이덴 2026 xlsx 221MB, ROR zip). git·OneDrive 밖 |
-| 감사 | 18항목 차단 0건·경고 2건. Python 26개·웹 5개 검사 통과. 상세는 docs/AUDIT_REPORT.md |
-| 배포 방식 | GitHub Actions(`.github/workflows/pages.yml`) → Pages. 도메인은 databrew-control 의 `domains.py` 로 연결 |
+| 운영 사이트 | https://univ-atlas.databrew.co.kr/ · HTTPS 응답 200 |
+| 영어 버전 | https://univ-atlas.databrew.co.kr/#/?lang=en |
+| GitHub | https://github.com/raspos/university-atlas |
+| 로컬 저장소 | `C:/Users/kimwo/OneDrive/바탕 화면/_Projects/university-atlas` |
+| 브랜치 | `main` |
+| 현재 코드 / 원격 main | `b241aee8ac9359a072506de80adb68823292ac56` |
+| 인수인계 작성 전 작업 폴더 | clean. 코드에 미커밋 변경 없음 |
+| 현재 공개 UI | `b241aee` 전체 화면 리디자인 |
+| 배포 | [Actions 47323991202](https://github.com/raspos/university-atlas/actions/runs/47323991202) build·deploy 모두 성공 |
+| CI Python 검사 | 26 passed |
+| CI 프런트엔드 검사 | Vitest 12 passed, 2 files |
+| CI 프로덕션 빌드 | TypeScript·Vite 성공 |
+| ESLint | `npm run lint` 스크립트는 존재. 이번 세션에서 재실행하지 않았으며 위 CI에는 lint 단계가 없음 |
+| 이번 운영 브라우저 점검 | 한·영 × 13개 경로 × 3개 화면 크기 = **78개**. 가로 넘침 0·JavaScript pageerror 0 |
+| 화면 크기 | 1440×900, 768×1024, 390×844 |
+| 추가 확인 | 모바일 영어 서울대 프로필 폭 390px, 영어 방법론 탭 전환 후 `lang=en` 유지 |
+| 브랜드 표시 점검 | 78개 렌더 결과 중 소문자가 아닌 브랜드 표기가 관측된 결과 0개. 전체 문서·숨은 UI의 브랜드 감사는 별도 |
 
----
+공개 `ranking.json`, `model.json`, `reproducibility.json`, `meta.json`의 SHA-256이 로컬과 일치했다. 이번 점검은 렌더링·페이지 폭·기본 언어 전환 확인이며 193개 대학, 모든 차트 값·정렬·슬라이더·CSV·내부 링크의 전수 통계 검증을 대신하지 않는다.
 
-## 2. 무엇을 만들었나
+이번 정리로 변경한 것은 `docs/HANDOFF.md`, 새 `docs/REQUIREMENTS_2_1.md` 두 문서다. **인수인계 문서는 로컬 저장이며 새 커밋·푸시는 하지 않았다.** 공개 코드 HEAD는 위 `b241aee` 그대로다.
 
-### v1 — 평가 아카이브(공개 중)
-- 대학 4,204곳·124개 나라·지역, 평가 6종을 대학 단위(ROR 기반)로 연결
-  - ARWU 2003–2026(학문별 GRAS 2017–2026), THE 2011–2026, CWUR 2012–2026, CWTS 라이덴 2026(논문 2006–2024, CC BY 4.0)
-  - 중앙일보 2025·2026 종합평가 상위 30, INUE·한경 2025(114개) — 기사 이미지 표를 직접 판독해 `data/manual/*.csv` 로 입력, 합계·전년순위로 대조 검증
-  - 대학알리미 공시데이터 추이 2008–2026(공공누리 제1유형)
-- 화면: 대학평가 · 대학 도감 · 대학 비교 · 순위의 역사 · 평가의 해부
+### 최근 커밋
 
-### 2.0 — ATLAS INDEX(로컬, 브랜치 `atlas-index-2`)
-- 사용자 기획서 'UNIVERSITY ATLAS 2.0'(2026-12-03)에 따라 **v1의 "자체 순위 금지" 원칙 폐기**, DataBrew 자체 평가모형 구축
-- 2025년 공시 기준 **153개 대학 평가**, 40곳 제외(사유 공개)
-- 5개 영역·18개 지표, 모형 5종(CONSENSUS·EQUAL·PCA·ENTROPY·OBJECTIVE) + 규모 영역 비교 변형
-- 화면: 경쟁력 순위(새 첫 화면) · 상승 순위(MOMENTUM) · 나만의 평가(SIMULATOR) · 평가 비교(GAP) · 신뢰도(STABILITY) · 평가 방법(METHOD), 대학 프로필 상단 ATLAS DNA. v1 화면은 '아카이브' 메뉴로 이동(`/archive` 등)
-- 상위 5: 포항공과대학교 87.5 · 한국과학기술원 80.4 · 광주과학기술원 79.4 · 울산과학기술원 78.3 · 성균관대학교 75.2
-- 기존 평가와 순서 일치도(스피어만): 한경 0.9296(109곳) · 중앙 2026 0.6768(29곳) · THE 0.8798(41곳) · CWUR 0.7003(53곳) · ARWU 0.6317(29곳)
-- 상세 방법·수치: `docs/ATLAS_METHOD.md`(모형 출력으로 자동 생성)
+| 커밋 | 내용 |
+|---|---|
+| `b241aee` | 전체 UI·UX 리디자인, 디자인 토큰·차트·표·한영 화면 개선 |
+| `0738668` | 전체 13개 화면 한영 전환 |
+| `5e2f640` | 종합·일반 / 과학기술 특성화 / 분교별 보기, 유형 내·전체 순위 |
+| `8b28bcb` | OpenAlex 수집 완료 데이터를 포함한 2.0 베타 공개 |
 
----
+이전 인수인계서의 “v1 공개 중 / 2.0 미배포 / atlas-index-2 공개 대기”는 과거 상태다. 이전 문서는 [b241aee 시점의 기록](https://github.com/raspos/university-atlas/blob/b241aee8ac9359a072506de80adb68823292ac56/docs/HANDOFF.md)으로 남아 있다.
 
-## 3. 2.0 모형의 핵심 결정(바꾸기 전에 꼭 읽을 것)
+## 3. 현재 데이터와 모형 기준선
 
-1. **가중치**: 5개 기관 세부 지표를 9개 공통 영역으로 재분류(`data/manual/atlas_weight_map.json`), 기관 합 100 → 기관당 1/5. 기획서의 초기값(연구 42.47% 등)과 재분류값(연구 36.78%, 평판 14.1% 등)을 모두 공개. 실제 적용은 자료를 확보한 5개 영역만 남겨 합 100%로 재조정(연구 55.4 · 교육 13.3 · 취업·학생성과 17.2 · 지속가능성 7.3 · 국제화 6.9).
-2. **평판조사·수상 실적은 원자료가 없어 제외, 다른 지표로 대체하지 않음** → OBJECTIVE = CONSENSUS(화면에 명시). 시뮬레이터의 기관 방식 프리셋도 빠진 영역을 표시하고 "모의 평가"로 안내.
-3. **결측은 0으로 채우지 않고, 대학마다 다른 가중치를 쓰지 않음**: 핵심 지표 하나라도 없으면 제외(사유 저장). 재학생(정원내) 300명 미만도 제외.
-4. **평가 단위**: 학교종류 '대학교'만. 제2~4캠퍼스는 대표학교(본교)에 합산(분자·분모 합 또는 알맞은 분모 가중평균), 분교는 따로.
-5. **빠진 지표와 이유**: 산학협력(특허·기술이전 — 46~61곳이 공시 행 없음, 0과 미공시 구분 불가), 재정(사립만 해당), 유지취업률·창업·외국인 교원(공시 추이에 없음), 전임교원 1인당 학생 수(확보율과 중복).
-6. **표준화**: 방향 맞춤 → 금액은 그해 중앙값 대비 → 치우친 지표 로그 → 상하위 1% 윈저라이징 → Z. 영역 점수 = 영역 내 Z 평균, 표시 점수 = 평균 50·표준편차 10.
-7. **MOMENTUM**: 기준연도(2025) 표준화 모수를 과거 연도(2024·2022·2020·2015)에 그대로 적용, 균형 패널, 점수 변화로 표시(순위 변화 아님).
-8. **몬테카를로**: 디리클레(α = CONSENSUS×100) 1만 회, 시드 20261203 고정. "모형 민감도"이며 확률 예측이 아님을 화면에 명시.
-9. **피인용(OpenAlex) 지표는 충족률 90% 이상일 때만 자동 포함**(`atlas_index.py` 의 OA 게이트). 현재 충족률 90.0%로 포함(아래 4-1).
+- 공시 기준 **2025년**, 스냅샷·수집일 **2026-12-03**. 2026-12-04 시점에 전날 수집일 자체를 오타로 판단하지 않는다.
+- 후보 193곳 = 평가 **153곳** + 제외 **40곳**, 포함률 79.3%.
+- 평가 153곳 = 종합·일반 146 + 과학기술 특성화 5 + 분교 2.
+- 기본 5개 영역·18개 지표. 시뮬레이터에 등록금 대비 교육 투자 확장 영역이 별도로 존재하므로 기본 평가와 구분해서 검토한다.
+- 아카이브는 기존 대학 4,204곳·124개 국가/지역·6종 평가를 유지한다. 이 수치의 2.1 전수 재감사는 아직 하지 않았다.
+- 원자료·정제본은 git 제외. 대용량 원자료는 `C:/Users/kimwo/.university-atlas/raw`; 작은 원자료와 정제본은 저장소 `data/raw`, `data/clean`.
+- OpenAlex 기존 완료 기록: 211개 ROR × 5개 기간 × 3개 집계 = 3,165개 값. 이번 인수인계에서는 재수집하지 않았다. API 키는 문서·저장소에 저장하지 않는다.
 
----
+### CONSENSUS 현재 내부 가중치
 
-## 4. 남은 일(우선순위 순)
+| 영역 키 | 내부 비중 | % (표시용) |
+|---|---:|---:|
+| research | 0.553685668267277 | 55.368567% |
+| education | 0.132720184245781 | 13.272018% |
+| outcomes | 0.171857360046965 | 17.185736% |
+| sustainability | 0.072749988710430 | 7.274999% |
+| international | 0.068986798729547 | 6.898680% |
 
-### 4-1. OpenAlex 피인용 수집 — 완료(2026-12-03)
+이 가중치를 임의로 바꾸지 않았다. 공식 방법론의 원래 배점·영역 재분류·결측 영역 재배분의 타당성은 2.1 검수 대상이다. 표시 합계와 내부 계산값도 구분한다.
 
-- 211개 ROR × 5개 기간 × 3개 집계 = 3,165개 값 확보. 현재 기간·전 기간 모두 완료.
-- 무료 키 이메일 인증은 사용자 승인과 인증 완료 후 진행했다. 키·이메일은 저장소·보고서에 기록하지 않았고, 발급 키는 수집 세션의 메모리에만 보관했다.
-- 한국성서대·가톨릭꽃동네대·강서대·광신대·서울한영대 5곳을 공식 도메인·교명 이력·ROR 원자료로 수동 연결했다. 근거는 data/manual/matches.json. 이름 유사도만으로 연결하지 않았다.
-- 기존 평가 대상 170곳 중 153곳(90%)이 최근 논문 50편·세 집계 완료 조건을 충족했다. 기존 90% 게이트를 유지해 피인용 2개 지표를 포함했다. 평가 대상은 153곳, 제외는 40곳이다. 종전 인수인계서의 “분교 3곳만 제외” 예상과 달리 최소 논문 수·결측 조건으로 총 17곳이 추가 제외됐다.
-- 전체 수집기가 0.25초 요청 간격을 공유하고, 요청마다 원자적으로 저장한다. 일일 한도·권한 오류에서 중단하며 재실행 시 완료 값을 건너뛴다. 선택적 OPENALEX_API_KEY 지원. 상세는 docs/MAINTENANCE.md.
-- 미수집 피인용값을 0으로 채우던 계산을 수정했다. all·top10·top1이 모두 있어야 계산하며 관측된 0은 보존한다.
-- 모형 재계산·로컬 배포 데이터 교체·웹 빌드를 완료했다. GitHub 공개·푸시는 하지 않았다.
+### 현재 TOP 5 기준선
 
-### 4-2. 추가 기획서 7–10장 반영 — 완료
+| 순위 | 대학 | 공개 점수 |
+|---:|---|---:|
+| 1 | 포항공과대학교 | 87.55 |
+| 2 | 한국과학기술원 | 80.40 |
+| 3 | 광주과학기술원 | 79.42 |
+| 4 | 울산과학기술원 | 78.32 |
+| 5 | 성균관대학교 | 75.24 |
 
-- 전체 원문은 docs/REQUIREMENTS_2_0.md. 메인 우선 배치·모바일 근거 확인·BETA·대학별 충족률·버전 공개를 구현했다.
-- 상세 구현·검증은 docs/UI_UX_2026-12-03.md, 분석 최종 산출물은 docs/ATLAS_RESULTS.md.
+순위 목표에 맞춰 모형을 조정하지 않는다. 현재 수치를 보존한 뒤 정당한 오류 수정·방법론 변경으로 달라진 부분을 구분해 보고한다.
 
-### 4-3. 2.0 공개(사용자 승인 후)
-1. 로컬 미리보기로 결과 확인을 받는다: 바탕 화면 `.claude\launch.json` 의 `ua-dist`(포트 8871, `web/dist` 미리보기).
-2. 390px 모바일·1280px 데스크톱에서 2.0 여섯 화면과 서울대 프로필 점검 완료. 표 넘침 수정, 검색·필터·메뉴·가중치·비교·기간 조작 검사 통과. 추가 기획서의 메인 배치와 상세 근거·재현성 요구사항까지 반영했다.
-3. 승인되면 `atlas-index-2` 를 `main` 에 병합 → push → Actions 배포. 배포 반영을 반복 확인하지 말 것(사용자 원칙: push 성공까지만).
+## 4. 확인된 사실과 아직 고치지 않은 문제
 
-### 4-4. databrew 허브 카드 — **커밋 안 된 변경이 남아 있음**
-- 위치: `_Projects\databrew`. 변경: `index.html`·`en/index.html`(카드), `sitemap.xml`, `projects/university-atlas/`, `en/projects/university-atlas/`, `content/university-atlas.md`, `shots/university-atlas*.jpg`, `thumbs/magazine/university-atlas.webp`.
-- 한·영 카드·프로젝트 소개와 메인 캡처를 **2.0 BETA** 내용으로 로컬 갱신했다. 공개·푸시는 승인 후. 썸네일은 허브 표지 양식(사진 배경·흰 제목·구리 밑줄·부제)에 맞춰 만들었음.
-- 같은 저장소의 `content/lee-gpt.md`, `projects/lee-gpt/` 는 **다른 작업의 미커밋 파일**이다. 건드리거나 함께 커밋하지 말 것.
+1. **OBJECTIVE 중복:** `model.json`에 `same_as=consensus`로 명시돼 있고, 평가 대학 153곳 모두 점수·순위가 CONSENSUS와 동일했다. 제거·UI 전수 정합성 수정은 하지 않았다. 데이터에는 `consensus`, `equal`, `pca`, `entropy`, `objective`, `consensus_size` 6개 항목이 있다. 서로 독립적인 모형 수와 데이터 항목 수를 혼동하지 않는다.
+2. **전년 null:** 아래 세 대학이 `prev_rank=null`이다. 장기 history 존재와 전년 2024 자료 존재는 다르다. 교명 변경·통합·결측·실제 신규 진입 중 어느 원인인지는 이번에 판정하지 않았다.
+- 경상국립대학교: 전체 47위, 52.77점, `prev_rank=null`; history 키 `2025, 2022, 2020, 2015`.
+- 한국교원대학교: 전체 73위, 47.80점, `prev_rank=null`; history 키 `2025, 2022, 2020, 2015`.
+- 칼빈대학교: 전체 116위, 42.89점, `prev_rank=null`; history 키 `2025`.
+3. **군집 라벨:** 현재 데이터의 네 군집은 59·50·37·7곳이며 여전히 상·중·하위권 표현이 있다. 중심점·실루엣·군집 안정성에 대한 2.1 검증과 특성형 재명명은 미실행이다.
+4. **기간:** `momentum.json`의 키는 `3`, `5`, `10`이며 1년 결과는 없다. 홈의 전년 점수 변화와 상세 상승 페이지 기간 일치는 다음 수정 대상이다.
+5. **비교 표본:** 한경 109, 중앙 2026·2025 각각 29, THE 41, ARWU 29, CWUR 53곳의 공통 표본이다. 공통 표본 안 순서와 전체 153곳 순위를 구분한다.
+6. **미확보 자료:** 평판·수상·학문계열 구성 등은 원자료가 없다는 기존 제한을 유지한다. 새 자료를 만들거나 결측을 0으로 메우지 않는다.
+7. **행정구역:** 현재 자료의 `전남광주` 표기는 보존했다. 서로 충돌하는 외부 검수 의견만으로 정식 행정명·공식 약칭을 확정하거나 과거 명칭으로 되돌리지 않는다. 공식 출처 확인이 필요하다.
+8. **새 분석 미실행:** constrained consensus·balanced·국제화 대안·규모/유형 보정·PC1 비교·연구 비중 20~60% 실험과 최종 공식 모형 추천을 아직 수행하지 않았다.
 
-### 4-5. 그 밖의 과제
-- QS·U.S. News: 수집 차단(QS 403 반복·권한 검사 차단, U.S. News 연결 끊김). 우회하지 않음. 사용자가 파일을 `data/inbox/qs|usnews/` 에 주면 `gated_import.py` 로 반영 가능(허락 기록 `consent/<기관>.json` 필요).
-- 중앙일보 2024년 이전·31위 이하, THE 학문별 순위 미수집.
-- 대학 식별 미연결 약 620건(`data/review/match_queue.json`), 수동 연결 63건(`data/manual/matches.json`).
-- 대학별 OG/SEO 없음(HashRouter), 차트 이미지 저장 기능 없음, 웹 관리자 없음(CLI 파이프라인 + `docs/MAINTENANCE.md`).
+## 5. 2.1 전체 기획의 인수인계 체크리스트
 
----
+전체 지시·수치·최종 A~F 산출물은 [REQUIREMENTS_2_1.md](REQUIREMENTS_2_1.md)에 보존했다. 아래 표는 완료 보고가 아니라 다음 작업의 범위와 현재 증거를 구분한 것이다.
 
-## 5. 실행 방법
+| 번호 | 사용자 기획 항목 | 인수인계 상태 |
+|---:|---|---|
+| 1 | 프로젝트 목적 | 기획 원칙·범위 보존. 실행 완료 표시는 하지 않음. |
+| 2 | OBJECTIVE 모형 중복 문제 | 공개 데이터에서 중복 사실만 확인. 제거·재매핑 미실행. |
+| 3 | 대학 식별자 및 시계열 전수 검증 | 193개 후보 전수 식별·통폐합 감사 미실행. |
+| 4 | 군집 분석 라벨 오류 수정 | 서열형 군집 라벨 잔존 확인. 재명명·안정성 검증 미실행. |
+| 5 | 상승 순위 기간 불일치 | 공개 momentum 데이터는 3·5·10년. 1년 추가 미실행. |
+| 6 | 점수 상승과 순위 상승 구분 | 점수·순위·공통 표본 변화 전수 재산출 미실행. |
+| 7 | 가중치 민감도 수치 불일치 | 범위 정의·특정 사례 원인 검증 미실행. |
+| 8 | 기존 평가기관 통합 가중치 재검증 | 공식 방법론 세부 배점 재검증 미실행. |
+| 9 | 연구성과 가중치 55.4% 문제 | 대안 모형 및 연구 20~60% 실험 미실행. |
+| 10 | 국제화 영역 전면 재검증 | 국제화 정의·분모·대안 지표 검증 미실행. |
+| 11 | 다중공선성 및 중복 평가 검증 | VIF·중복 개념 및 회계상 중복 재검증 미실행. |
+| 12 | PCA 가중치 산출 공식 검증 | PC1·복수 성분 비교와 독립 재현 검수 미실행. |
+| 13 | 대학 규모 및 유형별 구조적 편향 | 규모·유형·학문구성 편향 분석 미실행. |
+| 14 | 장기 시계열의 비교 가능성 | 장기 시계열 비교 가능성 전수 감사 미실행. |
+| 15 | 순위 불확실성 및 안정성 분석 | 기존 시뮬레이션은 존재. 2.1 독립 검수 미실행. |
+| 16 | 결측치 처리 및 평가 대상 기준 | 153 포함·40 제외 현황 확인. 결측 민감도 추가 분석 미실행. |
+| 17 | 행정구역 표기 | 현재 전남광주 표기를 보존. 공식 행정명 검증 미실행. |
+| 18 | 전년 대비 순위 표기 | 전년 null 사례 확인. 전 모형 전년 재산출 미실행. |
+| 19 | 공통 평가 대상 순위 | 외부 평가별 공통 표본 수 확인. 전체·공통 순위 병기 개선 미실행. |
+| 20 | 반올림 및 동점 처리 | 기존 정밀 점수·공동순위 규칙 존재. 2.1 전수 재검증 미실행. |
+| 21 | 가중치 표시 합계 | 표시용 최대잔여법 미구현 여부부터 현 UI 확인 필요. |
+| 22 | 평가 영역 수 통일 | 선택형 확장 영역과 기본 5영역 구분 재점검 필요. |
+| 23 | 숫자 단위 통일 | 원자료 단위·표·차트·다운로드 전수 대조 미실행. |
+| 24 | 기준연도 및 수집일 메타데이터 | 공시 2025·수집 2026-12-03 확인. 지표별 실적연도 감사 미실행. |
+| 25 | UI·UX 최적화 | 기존 리디자인 b241aee 공개 완료. 2.1 콘텐츠 배치의 완전 충족 검수는 미실행. |
+| 26 | ATLAS RANKING | 기존 순위·필터는 존재. 2.1 영역별 순위 요구사항 재검수 필요. |
+| 27 | ATLAS MOMENTUM | 기존 상승 기능 존재. 1년·순위 변화·지표 기여도 고도화 미실행. |
+| 28 | ATLAS SPECTRUM | 기존 시뮬레이터 존재. 연구 비중 스펙트럼 분석 미실행. |
+| 29 | ATLAS CONSISTENCY | 기존 안정성 화면 존재. 대안 모형까지 포함한 재분석 미실행. |
+| 30 | ATLAS OUTLIERS | 2.1 이상특성 분석 콘텐츠 미작성. |
+| 31 | 구축 목적 | 기존 validate.py 감사는 존재. 범용 ATLAS AUDIT 개편 미실행. |
+| 32 | 자동 검증 항목 | 새 전체 검증 항목 구현 미실행. |
+| 33 | 검증 시스템 구현 원칙 | PASS/WARNING/FAIL 상세 계약·배포 차단 고도화 미실행. |
+| 34 | 공개 검증 정보 | 기존 재현성 페이지 존재. 2.1 공개 검증 요약 미구현. |
+| 35 | 전체 서비스 검수 | 이번에는 78개 운영 렌더 점검. 대학·모형·내부 링크 전수 감사 미실행. |
+| 36 | 기존 정상 데이터 보존 | 후보·포함·제외 및 유형 수 확인. 모든 기존 정상 수치 재현 미실행. |
+| 37 | 최종 평가모형 추천 | 새 공식 모형 선정 미실행. 기존 CONSENSUS는 연구용 베타. |
+| 38 | 최종 산출물 | 2.1 최종 A~F 보고서 미작성. 이 문서는 작업 상태 인수인계서. |
+
+## 6. 다음 작업자의 실행 순서
+
+1. 현재 `main` HEAD와 공개 데이터 해시를 먼저 확인한다. 문서 작성 후 다른 작업이 들어올 수 있으므로 현재 파일을 무조건 덮어쓰지 않는다.
+2. 이 문서의 3절 기준선을 재현하고 `REQUIREMENTS_2_1.md`를 끝까지 읽는다. 2.0·2.1·UI 버전 및 과거 보고서를 분리한다.
+3. 명백한 오류와 해석상 주의를 독립 검증한다. 우선 OBJECTIVE 중복, 1년 기간, 전년 null, 군집 라벨, 숫자 단위·표시 반올림을 조사한다. 원인을 확인하기 전에 화면 숫자만 바꾸지 않는다.
+4. 193개 후보 식별·통폐합·캠퍼스·연도 연결을 전수 점검한다. 이름 유사도만으로 기관을 합치지 않는다. 합산 불가능한 비율이나 통합 대학 실적을 무리하게 이어 붙이지 않는다.
+5. 새 평가모형·민감도 분석은 별도 브랜치·베타/스테이징에서 수행한다. 현재 공개 데이터와 모형을 보존한다. 대학 순위를 목표로 가중치를 조정하지 않는다.
+6. 새 ATLAS AUDIT은 기존 산출 코드와 독립된 기대값·재계산을 사용한다. 핵심 FAIL이면 배포 중단, WARNING은 근거와 함께 별도 기록한다.
+7. 2.1의 A~F 보고서와 공식 모형 후보 선정 근거를 제출한다. 공식 모형 변경을 보고 후 확정한다.
+
+## 7. 코드·자료 위치
+
+| 위치 | 역할 |
+|---|---|
+| `pipeline/ua/atlas_index.py` | 평가 단위·지표·가중치·표준화·모형·시계열·민감도·군집 산출 |
+| `pipeline/ua/atlas_delivery.py`, `atlas_method.py` | 충족률·재현성·분석/방법론 보고서 생성 |
+| `pipeline/ua/citations.py`, `fetch_openalex.py` | 피인용 결측·집계·수집 |
+| `pipeline/ua/identity.py`, `parse_sources.py` | 원자료 정제·대학 식별 |
+| `pipeline/ua/refresh.py` | 원자료 변경 감지부터 검사·로컬 빌드까지 자동 갱신 |
+| `pipeline/ua/validate.py`, `publish.py` | 기존 18항목 감사·통과 시 로컬 배포 데이터 교체 |
+| `data/manual/matches.json` | 기존 수동 연결과 근거 |
+| `data/manual/atlas_weight_map.json`, `methodology.json`, `kr_breaks.json` | 배점 분류·기관 방법론·공시 정의 단절 |
+| `web/public/data/atlas/` | ranking·model·momentum·gap·excluded·coverage·reproducibility JSON |
+| `web/public/data/univ/`, `search.json`, `meta.json` | 아카이브 대학 프로필·검색·메타데이터 |
+| `web/src/pages/AtlasHome.tsx`, `AtlasMore.tsx`, `Simulator.tsx`, `AtlasMethod.tsx` | 순위·상승/비교/안정성·가중치·방법론 화면 |
+| `web/src/pages/University.tsx`, `components/AtlasDNA.tsx`, `AtlasEvidence.tsx` | 대학 상세·영역·원천 근거 |
+| `web/src/components/GapScatterChart.tsx`, `StabilityRangeBar.tsx` | 리디자인 비교·안정성 차트 |
+| `web/src/styles/tokens.css`, `lib/tokens.ts`, `index.css` | 리디자인 토큰·스타일 |
+| `web/src/lib/i18n.tsx`, `en.json` | 한영 상태·주소 유지·표시 번역. 수치/기관 ID와 분리 |
+| `tests/`, `web/src/lib/*.test.*` | 기존 Python·프런트엔드 검사 |
+
+`ua.refresh`는 로컬 정제·산출·데이터 교체까지 수행하므로 기준선 보존 전에는 실행하지 않는다. `--fetch-openalex`도 실제 외부 수집을 시작하므로 단순 검증에 쓰지 않는다. 먼저 `--plan`으로 명령만 확인한다.
+
+## 8. 재개·검증 명령
+
+Windows PowerShell에서 저장소 루트 기준:
 
 ```powershell
-cd "C:\Users\kimwo\OneDrive\바탕 화면\_Projects\university-atlas"
-$env:PYTHONPATH="pipeline"; $env:PYTHONIOENCODING="utf-8"
-python -m ua.parse_sources            # 원자료 → data/clean
-python -m ua.identity                 # 대학 식별(ROR) → links.json, data/review/*
-python -m ua.build_release            # staging 생성(findings·atlas_index 포함)
-python -m ua.publish                  # 감사 통과 시에만 web/public/data 교체(실패 시 기존 유지)
-cd web; npm ci; npm run build
-python -m pytest -q tests             # (저장소 루트에서, PYTHONPATH=pipeline)
+Set-Location -LiteralPath 'C:/Users/kimwo/OneDrive/바탕 화면/_Projects/university-atlas'
+$env:PYTHONPATH = 'pipeline'
+$env:PYTHONIOENCODING = 'utf-8'
+git status --short
+git log -5 --oneline
+python -m pytest -q tests
+python -m ua.refresh --plan
 ```
 
-- 주요 모듈: `pipeline/ua/atlas_index.py`(2.0 모형 전체), `validate.py`(감사 18항목), `fetch_*.py`(수집기), `gated_import.py`(허락 필요한 평가 가져오기)
-- 2.0 출력: `web/public/data/atlas/{ranking,model,momentum,gap,excluded}.json`
-- 수기 자료: `data/manual/`(matches·methodology·kr_breaks·atlas_weight_map·joongang_overall·hankyung_2025_overall)
-- 배포 도메인 관리: `_Projects\databrew-control\scripts\domains.py`(registry 항목 `university-atlas`, state live)
+웹 검사·빌드:
 
----
+```powershell
+Set-Location -LiteralPath 'C:/Users/kimwo/OneDrive/바탕 화면/_Projects/university-atlas/web'
+npm ci
+npm test
+npm run lint
+npm run build
+npm run preview -- --host 127.0.0.1 --port 4173
+```
 
-## 6. 지켜야 할 원칙·주의
+기존 Python 3.12 환경과 설치된 통계 패키지를 사용했다. 새 환경 설치 목록은 `atlas_index.py`와 정제 모듈의 import를 확인한다. 로컬 4173·8872 같은 포트나 오래 열린 브라우저 탭만으로 현재 배포 상태를 판단하지 않는다. 위 preview는 필요할 때 실행하고 자신이 시작한 프로세스만 종료한다.
 
-- 수집은 공개 경로만, 요청 간격 유지. **봇 차단·CAPTCHA·권한 검사 차단은 우회하지 않는다.**
-- 대학알리미 다운로드 사유는 사용자 승인값(기타 'databrew' / 언론보도)만 사용.
-- 비밀값: Cloudflare·GitHub 토큰은 `_Projects\databrew\.env.txt`(git 제외). 값을 출력·커밋하지 말 것. GitHub 토큰은 workflow dispatch 권한 없음(403).
-- 이름이 비슷하다는 이유로 대학을 합치지 않는다(ROR·정해진 변형 규칙·수동 확인만).
-- 라이덴은 순위 번호를 표시하지 않는다(지표값만).
-- 공개 화면에는 독자에게 필요한 문구만, 검증·방법 설명은 접기(details)로.
-- 답변·보고는 한국어, 결과는 보고서 형식(정상 / 미검증 / 필수 해결).
-- 공개·푸시는 사용자 승인 후.
+## 9. 미검증·필수 해결·보존 원칙
 
----
+- **미검증:** 2.1 식별자/통폐합/시계열 전수 감사, 새 통계 분석, 공식 행정구역 검증, 현 리디자인의 모든 정렬·다운로드·슬라이더 전수 조작, ESLint의 이번 세션 재실행.
+- **필수 해결:** 38개 기획을 완료로 보고하지 않는다. 통계모형 고도화는 분석·검증·후보 보고 후 확정하며 대규모 변경을 곧바로 현재 공개 모형에 덮어쓰지 않는다.
+- 기존 `docs/AUDIT_REPORT.md`의 2개 경고(THE 공동순위 규칙, ROR/QS 접근 제한)는 과거 감사 기록이다. 이번에 재감사를 실행하지 않았으며 차단을 우회하지 않는다.
+- API 키·토큰·인증 메일 정보는 출력·문서화·커밋하지 않는다. 비밀값 파일을 인수인계 점검 목적으로 열지 않는다.
+- 답변과 보고는 한국어로, 브랜드는 **databrew** 소문자. 결과는 정상 / 미검증 / 필수 해결로 구분한다.
+- 별도 `_Projects/databrew` 허브의 기존 미커밋 변경은 이 저장소와 다른 작업이다. 이번에는 열거나 수정하지 않았다. 과거 허브 변경을 재개할 때 `lee-gpt` 등 다른 프로젝트 파일을 섞지 않는다.
+- 참조: [현재 모형](ATLAS_METHOD.md), [기존 결과](ATLAS_RESULTS.md), [유지보수](MAINTENANCE.md), [영어 버전](ENGLISH_VERSION.md), [기존 감사](AUDIT_REPORT.md), [자료 목록](DATA_INVENTORY.md).
 
-## 7. 참고 문서
+## 10. 이번 확인의 증거와 기준선 해시
 
-- `docs/ATLAS_METHOD.md` — 2.0 가중치·지표·모형·통계 결과
-- `docs/AUDIT_REPORT.md` — 최근 감사 결과
-- `docs/DATA_INVENTORY.md` — 출처·재이용 조건·미확보 목록
-- `docs/MAINTENANCE.md` — 갱신 절차
-- `docs/METHODOLOGY_CHANGES.md` — 평가기관 방법론 변경 이력
-- `docs/PERMISSION_REQUESTS.md` — 이용 허락 요청 목록
-- `docs/DATABREW_REGISTRATION.md` — 허브 등록용 소개(2.0 BETA 문구 갱신 완료)
+실행 기록은 로컬 작업 공간 `C:/Users/kimwo/OneDrive/문서/New project/atlas_v2_ui/handoff_20261204/`에 있다:
 
-## 8. 2026-12-03 후속 작업 검증
+- `state.json`: 코드 SHA·원격 SHA·모형·현재 자료·공개 데이터 해시.
+- `production-smoke.json`: 한영 13경로 × 세 화면 크기의 78개 결과·pageerror·영문 탭 확인.
+- `production-ko-1440.png`, `production-ko-390.png`, `production-en-1440.png`, `production-en-390.png`, `production-profile-en-mobile.png`: 운영 화면 캡처.
+- CI 원본: 위 Actions 링크의 build 로그. Python 26·Vitest 12·빌드 성공을 독립 확인했다.
 
-상세 결과와 남은 승인 사항: [후속 검증 보고서](FOLLOWUP_2026-12-03.md). 추가 기획서 반영은 docs/UI_UX_2026-12-03.md를 확인한다. university-atlas와 허브 변경은 공개 승인 전까지 로컬에 있다.
+| 공개 데이터 | SHA-256 (로컬·운영 일치) |
+|---|---|
+| `atlas/ranking.json` | `ebd52a65bbde3fd7c5ec9a7d2d09b36d3914b7fa5f25e36ad52c3da2ae23174f` |
+| `atlas/model.json` | `4ad22703235b743b852ad93f1b89c029fa05aa90b9dd0a1eb7c9d99f2cc66675` |
+| `atlas/reproducibility.json` | `a04039b179828032f2cc0b50bfd464ec2d98e4b4d83cf77b7f004ad6880de6a2` |
+| `meta.json` | `738a89b10e48c151dfd887e8dcead6d88b0874a5cd5ef77e4cd48657a24a6ae9` |
 
-## 9. 추가 기획서 완료 상태
-
-모형 2.0.0-beta.2. 공개 수치 정밀도를 보존했고 여섯 모형의 순위·점수 재현 검사가 통과했다. CLI 자동 갱신과 Python 26개·웹 5개·13개 화면 검증을 완료했다. 공개·푸시만 승인 대기다. 상세: [추가 기획서 반영 보고서](UI_UX_2026-12-03.md).
-
-2026-12-03 사용자가 GitHub 게시와 `univ-atlas.databrew.co.kr` 공개를 승인했다. 기존 공개·푸시 승인 대기 문구는 이 요청으로 해소되었으며, GitHub Pages의 main 배포로 진행한다.
-
-## 10. 영어 버전
-
-13개 전체 화면에 한국어·영어 전환을 추가했다. 영어 주소는 `https://univ-atlas.databrew.co.kr/#/?lang=en`이며 화면·유형 선택을 유지한다. 평가 대상 153곳의 영문명은 기존 식별 자료를 사용한다. 공개 JSON·모형·점수는 변경하지 않았다. 유지보수와 검증 기록은 [ENGLISH_VERSION.md](ENGLISH_VERSION.md).
+이 문서는 현재 상태를 넘기는 중단 시점 기록이다. 2.1 최종 통합 검수·통계 분석·기사 인사이트 보고서는 다음 작업에서 작성한다.
