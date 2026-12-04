@@ -1,39 +1,255 @@
 import { useTranslation, Link } from "../lib/i18n";
-import { DOMAINS, DOMAIN_KO, MODEL_KO, type AtlasUniv, type Model } from "../lib/atlas";
+import { DOMAINS, DOMAIN_COLOR, DOMAIN_KO, MODEL_KO, type AtlasUniv, type Model } from "../lib/atlas";
+import { Notes, Segmented } from "./ui";
+
 export type EvidenceTab = "score" | "domains" | "change";
-export default function AtlasEvidence({ u, model, selected, tab, onTab, onClose }: {
-    u: AtlasUniv;
-    model: Model;
-    selected: string;
-    tab: EvidenceTab;
-    onTab: (tab: EvidenceTab) => void;
-    onClose: () => void;
+
+export default function AtlasEvidence({
+  u,
+  model,
+  selected,
+  tab,
+  onTab,
+  onClose,
+}: {
+  u: AtlasUniv;
+  model: Model;
+  selected: string;
+  tab: EvidenceTab;
+  onTab: (tab: EvidenceTab) => void;
+  onClose: () => void;
 }) {
-    const { tr } = useTranslation();
-    const selectedModel = model.models[selected];
-    const indicatorWeight = (key: string, domain: string) => selectedModel.level === "indicator" ? selectedModel.weights[key]
-        : selectedModel.weights[domain] / model.indicators.filter(i => i.domain === domain).length;
-    return <div className="rounded border border-ivory-line bg-white p-3 md:p-5 text-left" role="region" aria-label={tr("{0} \uD3C9\uAC00 \uADFC\uAC70", u.name)}>
-    <div className="flex flex-wrap items-center justify-between gap-2"><h3 className="text-[16px] font-bold text-navy">{tr("{0} \u00B7 \uD3C9\uAC00 \uADFC\uAC70", u.name)}</h3><button onClick={onClose} className="px-2 py-1 text-[14px] underline">{tr("\uB2EB\uAE30")}</button></div>
-    <div className="mt-3 flex flex-wrap gap-2" role="tablist" aria-label={tr("\uD3C9\uAC00 \uADFC\uAC70 \uC885\uB958")}>
-      {tr(([["score", "종합점수"], ["domains", "평가 영역"], ["change", "전년 변화"]] as [
-            EvidenceTab,
-            string
-        ][]).map(([key, label]) => <button key={key} role="tab" aria-selected={tab === key} onClick={() => onTab(key)} className={`rounded px-3 py-2 text-[14px] ${tab === key ? "bg-navy text-white" : "bg-ivory text-ink-soft"}`}>{tr(label)}</button>))}
+  const { tr } = useTranslation();
+  const selectedModel = model.models[selected];
+  const indicatorWeight = (key: string, domain: string) =>
+    selectedModel.level === "indicator"
+      ? selectedModel.weights[key]
+      : selectedModel.weights[domain] / model.indicators.filter((i) => i.domain === domain).length;
+
+  const hist = Object.entries(u.history)
+    .map(([y, s]) => ({ y: Number(y), s }))
+    .sort((a, b) => a.y - b.y);
+
+  const histMin = hist.length ? Math.min(...hist.map((p) => p.s)) - 2 : 40;
+  const histMax = hist.length ? Math.max(...hist.map((p) => p.s)) + 2 : 90;
+
+  return (
+    <div
+      className="rounded-lg border border-line bg-subtle/80 p-3.5 sm:p-5 text-left my-1"
+      role="region"
+      aria-label={tr("{0} 평가 근거", u.name)}
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-line">
+        <div className="flex flex-wrap items-baseline gap-2 min-w-0">
+          <h3 className="text-[14.5px] font-semibold text-ink truncate">{tr(u.name)}</h3>
+          <span className="num text-[12.5px] text-ink-muted">
+            {MODEL_KO[selected]} · {tr("{0}위", u.model_ranks[selected])} · {u.model_scores[selected].toFixed(1)}
+          </span>
+        </div>
+        <div className="flex items-center gap-2 shrink-0">
+          <Segmented
+            value={tab}
+            onChange={onTab}
+            ariaLabel={tr("평가 근거 종류")}
+            items={[
+              { value: "score", label: "영역 요약" },
+              { value: "domains", label: "지표 18개" },
+              { value: "change", label: "추이" },
+            ]}
+          />
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label={tr("닫기")}
+            className="flex h-7 w-7 items-center justify-center rounded-md border border-line bg-white text-ink-muted hover:text-ink hover:border-line-strong"
+          >
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2.5 2.5L9.5 9.5M9.5 2.5L2.5 9.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      {tab === "score" && (
+        <div className="mt-3.5 space-y-2.5">
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-5">
+            {DOMAINS.map((d) => {
+              const score = u.domains[d] ?? 50;
+              const pct = Math.max(4, Math.min(100, ((score - 20) / 60) * 100));
+              return (
+                <div key={d} className="rounded-md border border-line bg-white p-2.5">
+                  <div className="flex items-center justify-between gap-1 text-[12px] text-ink-soft">
+                    <span className="inline-flex items-center gap-1.5 truncate">
+                      <span className="h-2 w-2 rounded-[2px] shrink-0" style={{ background: DOMAIN_COLOR[d] }} />
+                      <span className="truncate">{tr(DOMAIN_KO[d])}</span>
+                    </span>
+                    <span className="num text-[11px] text-ink-faint shrink-0">
+                      {selectedModel.level === "domain"
+                        ? `${(100 * selectedModel.weights[d]).toFixed(0)}%`
+                        : "—"}
+                    </span>
+                  </div>
+                  <div className="mt-1.5 flex items-baseline justify-between gap-2">
+                    <span className="num text-[18px] font-semibold text-ink">{score.toFixed(1)}</span>
+                    <span className="num text-[11px] text-ink-muted">
+                      {score >= 50 ? `+${(score - 50).toFixed(1)}` : (score - 50).toFixed(1)}
+                    </span>
+                  </div>
+                  <div className="relative mt-1.5 h-1.5 w-full rounded-full bg-muted overflow-hidden">
+                    <div
+                      className="absolute inset-y-0 left-0 rounded-full"
+                      style={{ width: `${pct}%`, background: DOMAIN_COLOR[d] }}
+                    />
+                    <div className="absolute inset-y-0 left-1/2 w-px bg-ink/25" />
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+          <Notes>
+            <p>
+              {tr("영역 점수는 전국 평균 50·표준편차 10 기준입니다.")}{" "}
+              {selectedModel.level === "indicator" && tr("PCA·ENTROPY는 지표별 가중치를 직접 적용합니다.")}
+            </p>
+          </Notes>
+        </div>
+      )}
+
+      {tab === "domains" && (
+        <div className="mt-3.5">
+          <div className="scroll-x rounded-md border border-line bg-white">
+            <table className="data min-w-[660px]">
+              <thead>
+                <tr>
+                  <th>{tr("지표")}</th>
+                  <th className="text-right">{tr("값")}</th>
+                  <th>{tr("단위")}</th>
+                  <th className="text-right w-40">{tr("표준화 Z")}</th>
+                  <th className="text-right">{tr("가중치")}</th>
+                  <th>{tr("출처")}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {model.indicators.map((i) => {
+                  const z = u.z[i.key];
+                  const zPct = Math.min(50, (Math.abs(z) / 3) * 50);
+                  return (
+                    <tr key={i.key}>
+                      <td>
+                        <span className="inline-flex items-center gap-1.5">
+                          <span
+                            className="h-2 w-2 rounded-[2px] shrink-0"
+                            style={{ background: DOMAIN_COLOR[i.domain] }}
+                          />
+                          <span className="text-ink">{tr(i.ko)}</span>
+                        </span>
+                      </td>
+                      <td className="num text-right font-medium text-ink">
+                        {u.values[i.key]?.toLocaleString("ko-KR", { maximumFractionDigits: 2 })}
+                      </td>
+                      <td className="text-[12px] text-ink-muted">{tr(i.unit)}</td>
+                      <td className="text-right">
+                        <div className="inline-flex items-center justify-end gap-2 w-full">
+                          <div className="relative h-2 w-20 rounded-full bg-muted overflow-hidden">
+                            <div className="absolute inset-y-0 left-1/2 w-px bg-line-strong" />
+                            <div
+                              className="absolute inset-y-0 rounded-full"
+                              style={{
+                                left: z >= 0 ? "50%" : `${50 - zPct}%`,
+                                width: `${zPct}%`,
+                                background: z >= 0 ? "var(--accent)" : "var(--delta-down)",
+                              }}
+                            />
+                          </div>
+                          <span className={`num w-11 text-right text-[12.5px] font-medium ${z >= 0 ? "text-ink" : "text-down"}`}>
+                            {z > 0 ? `+${z.toFixed(2)}` : z.toFixed(2)}
+                          </span>
+                        </div>
+                      </td>
+                      <td className="num text-right text-ink-soft">
+                        {(100 * indicatorWeight(i.key, i.domain)).toFixed(2)}%
+                      </td>
+                      <td className="text-[12px] text-ink-muted">
+                        {i.key.startsWith("oa_") ? "OpenAlex" : tr("대학알리미")}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
+
+      {tab === "change" && (
+        <div className="mt-3.5 space-y-3">
+          <div className="flex flex-wrap items-center gap-4 text-[13px]">
+            <span className="text-ink-soft">
+              {model.year} CONSENSUS <b className="num text-ink">{tr("{0}위", u.rank)}</b>
+            </span>
+            <span className="text-ink-faint">·</span>
+            <span className="text-ink-soft">
+              {u.prev_rank != null ? tr("{0}년 {1}위", model.year - 1, u.prev_rank) : tr("전년 비교 자료 없음")}
+            </span>
+            <span className="text-ink-faint">·</span>
+            <span className="num text-ink-muted">{tr("90% 가중치 범위 {0}–{1}위", u.mc.p5, u.mc.p95)}</span>
+          </div>
+
+          {hist.length > 1 && (
+            <div className="rounded-md border border-line bg-white p-3">
+              <svg viewBox="0 0 420 96" className="w-full max-w-[460px] h-24 overflow-visible" role="img" aria-label={tr("{0} 점수 추이", u.name)}>
+                {(() => {
+                  const padX = 28;
+                  const padY = 18;
+                  const spanX = 420 - padX * 2;
+                  const spanY = 96 - padY * 2;
+                  const x = (i: number) => padX + (hist.length === 1 ? spanX / 2 : (i / (hist.length - 1)) * spanX);
+                  const y = (s: number) => padY + ((histMax - s) / (histMax - histMin || 1)) * spanY;
+                  const pathD = hist.map((pt, i) => `${i === 0 ? "M" : "L"}${x(i)},${y(pt.s)}`).join(" ");
+                  return (
+                    <>
+                      <path d={pathD} fill="none" stroke="var(--accent)" strokeWidth={2} />
+                      {hist.map((pt, i) => (
+                        <g key={pt.y}>
+                          <circle cx={x(i)} cy={y(pt.s)} r={3.5} fill="var(--accent)" stroke="#FFFFFF" strokeWidth={1.5} />
+                          <text x={x(i)} y={y(pt.s) - 7} textAnchor="middle" fontSize="10.5" fontWeight="600" fill="var(--ink)" className="num">
+                            {pt.s.toFixed(1)}
+                          </text>
+                          <text x={x(i)} y={90} textAnchor="middle" fontSize="10" fill="var(--ink-muted)" className="num">
+                            {pt.y}
+                          </text>
+                        </g>
+                      ))}
+                    </>
+                  );
+                })()}
+              </svg>
+            </div>
+          )}
+
+          <Notes>
+            <p>
+              {tr(
+                "전년 평가 대상 {0}곳. 기준연도 표준화 모수를 과거 연도에 동일 적용해 점수 추이를 계산했습니다.",
+                u.prev_n,
+              )}
+            </p>
+          </Notes>
+        </div>
+      )}
+
+      <div className="mt-3 pt-2.5 border-t border-line flex flex-wrap items-center justify-between gap-2 text-[12.5px]">
+        <div className="flex flex-wrap gap-4">
+          <Link className="text-ink-soft hover:text-ink underline" to="/method">
+            {tr("평가 방법")}
+          </Link>
+          {u.eid && (
+            <Link className="font-medium text-accent hover:text-accent-hover underline" to={`/u/${u.eid}`}>
+              {tr("대학 전체 프로필")} →
+            </Link>
+          )}
+        </div>
+      </div>
     </div>
-    {tr(tab === "change" ? <div className="mt-4 space-y-2 text-[14px] text-ink-soft">
-      <p>{tr("{0}\uB144 CONSENSUS {1}\uC704 / {2}.", model.year, u.rank, u.prev_rank == null ? "전년 비교 자료 없음" : tr("{0}\uB144 {1}\uC704", model.year - 1, u.prev_rank))}</p>
-      <p>{tr("\uC804\uB144 \uD3C9\uAC00 \uB300\uC0C1 {0}\uACF3. \uAC19\uC740 \uC9C0\uD45C\uC640 \uAE30\uC900\uC5F0\uB3C4 \uD45C\uC900\uD654 \uBAA8\uC218\uB85C \uB2E4\uC2DC \uACC4\uC0B0\uD588\uC2B5\uB2C8\uB2E4. \uB450 \uD574\uC758 \uB300\uC0C1\uC740 \uC790\uB8CC \uCDA9\uC871 \uC5EC\uBD80\uC5D0 \uB530\uB77C \uB2E4\uB97C \uC218 \uC788\uC2B5\uB2C8\uB2E4.", u.prev_n)}</p>
-      <p>{tr("\uC810\uC218 \uCD94\uC774: {0}", Object.entries(u.history).map(([year, score]) => tr("{0}\uB144 {1}", year, score.toFixed(2))).map(item => tr(item)).join(" · "))}</p>
-      <p>{tr("\uB2E4\uB978 \uBAA8\uD615\uC758 \uC804\uB144 \uC21C\uC704\uB294 \uC0B0\uCD9C\uD558\uC9C0 \uC54A\uC544 \uD45C\uC2DC\uD558\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4. \uC7A5\uAE30 \uC0C1\uC2B9 \uC21C\uC704\uC5D0\uC11C\uB294 \uB450 \uC2DC\uC810 \uBAA8\uB450 \uC790\uB8CC\uAC00 \uC788\uB294 \uB300\uD559\uC758 \uC810\uC218 \uBCC0\uD654\uB97C \uBE44\uAD50\uD569\uB2C8\uB2E4.")}</p>
-    </div> : <>
-      <p className="mt-4 text-[14px] text-ink-soft">{tr("{0}\uB144 \uACF5\uC2DC \uAE30\uC900 \u00B7 {1} {2}\uC704 \u00B7 {3}\uC810. \uC885\uD569\uC810\uC218\uB294 \uBAA8\uD615\uBCC4 \uC804\uAD6D \uD3C9\uADE0 50\u00B7\uD45C\uC900\uD3B8\uCC28 10 \uAE30\uC900\uC785\uB2C8\uB2E4.", model.year, MODEL_KO[selected], u.model_ranks[selected], u.model_scores[selected].toFixed(2))}</p>
-      <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-5">{tr(DOMAINS.map(d => <div key={d} className="rounded bg-ivory p-3"><p className="text-[13px] text-ink-soft">{tr(DOMAIN_KO[d])}</p><p className="num mt-1 text-[20px] font-bold text-navy">{tr(u.domains[d]?.toFixed(2))}</p><p className="text-[12px] text-ink-muted">{tr(selectedModel.level === "domain" ? tr("\uC801\uC6A9 \uAC00\uC911\uCE58 {0}%", (100 * selectedModel.weights[d]).toFixed(2)) : "지표별 가중치 적용")}</p></div>))}</div>
-      <p className="mt-3 text-[13px] text-ink-soft">{tr("\uC601\uC5ED \uC810\uC218 = \uC601\uC5ED \uB0B4 \uC9C0\uD45C Z\uD3C9\uADE0 \u00D7 10 + 50. CONSENSUS\uB294 \uC601\uC5ED Z\uC758 \uAC00\uC911\uD569\uC744 \uB2E4\uC2DC \uD45C\uC900\uD654\uD569\uB2C8\uB2E4. PCA\u00B7ENTROPY\uB294 \uC9C0\uD45C\uBCC4 \uAC00\uC911\uCE58\uB97C \uC0AC\uC6A9\uD569\uB2C8\uB2E4.")}</p>
-      <details className="mt-4" open={tab === "domains"}><summary className="text-[14px] font-medium text-navy">{tr("\uC6D0\uCC9C \uC9C0\uD45C {0}\uAC1C\uC640 \uD45C\uC900\uD654 \uAC12", model.indicators.length)}</summary>
-        <div className="scroll-x mt-2"><table className="data min-w-[660px]"><thead><tr><th>{tr("\uC9C0\uD45C")}</th><th>{tr("\uAC12")}</th><th>{tr("\uB2E8\uC704")}</th><th>Z</th><th>{tr("\uC801\uC6A9 \uAC00\uC911\uCE58")}</th><th>{tr("\uCD9C\uCC98")}</th></tr></thead><tbody>{tr(model.indicators.map(i => <tr key={i.key}><td>{tr(i.ko)}</td><td className="num">{tr(u.values[i.key]?.toLocaleString("ko-KR", { maximumFractionDigits: 4 }))}</td><td>{tr(i.unit)}</td><td className="num">{tr(u.z[i.key].toFixed(3))}</td><td className="num">{tr((100 * indicatorWeight(i.key, i.domain)).toFixed(3))}%</td><td>{tr(i.key.startsWith("oa_") ? "OpenAlex" : "대학알리미")}</td></tr>))}</tbody></table></div>
-      </details>
-    </>)}
-    <p className="mt-4 text-[13px] text-ink-soft"><Link className="underline" to="/method">{tr("\uACC4\uC0B0\uC2DD\u00B7\uCD9C\uCC98\u00B7\uB370\uC774\uD130 \uBC84\uC804 \uBCF4\uAE30")}</Link>{tr(u.eid && <> · <Link className="underline" to={`/u/${u.eid}`}>{tr("\uB300\uD559 \uC804\uCCB4 \uD504\uB85C\uD544")}</Link></>)}</p>
-  </div>;
+  );
 }

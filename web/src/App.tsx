@@ -1,5 +1,5 @@
 import { useTranslation, Link, NavLink, LocaleProvider, LanguageSwitch } from "./lib/i18n";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { HashRouter, Route, Routes, useLocation } from "react-router-dom";
 import Home from "./pages/Home";
 import Rankings from "./pages/Rankings";
@@ -14,125 +14,376 @@ import AtlasMethod from "./pages/AtlasMethod";
 import { GapPage, MomentumPage, StabilityPage } from "./pages/AtlasMore";
 import { useCompare } from "./lib/compare";
 import { useData, type Meta } from "./lib/data";
-// ATLAS INDEX 가 중심, 기존 평가 아카이브는 참고·검증 자료로 뒤에 둔다
-const MENU: [
-    string,
-    string,
-    string
-][] = [
-    ["/", "경쟁력 순위", "ATLAS RANKING"],
-    ["/momentum", "상승 순위", "MOMENTUM"],
-    ["/simulator", "나만의 평가", "SIMULATOR"],
-    ["/gap", "평가 비교", "GAP"],
-    ["/stability", "신뢰도", "STABILITY"],
-    ["/method", "평가 방법", "METHOD"],
+
+const MENU: readonly (readonly [string, string])[] = [
+  ["/", "경쟁력 순위"],
+  ["/momentum", "상승 순위"],
+  ["/simulator", "나만의 평가"],
+  ["/gap", "평가 비교"],
+  ["/stability", "신뢰도"],
+  ["/method", "평가 방법"],
 ];
-const ARCHIVE: [
-    string,
-    string,
-    string
-][] = [
-    ["/archive", "아카이브 홈", "ARCHIVE"],
-    ["/rankings", "국내외 대학평가", "RANKINGS"],
-    ["/universities", "대학 도감", "UNIVERSITIES"],
-    ["/compare", "대학 비교", "COMPARE"],
-    ["/history", "순위의 역사", "HISTORY"],
-    ["/methodology", "평가기관 방법론", "METHODOLOGY"],
+
+const ARCHIVE: readonly (readonly [string, string])[] = [
+  ["/archive", "아카이브 홈"],
+  ["/rankings", "국내외 대학평가"],
+  ["/universities", "대학 도감"],
+  ["/compare", "대학 비교"],
+  ["/history", "순위의 역사"],
+  ["/methodology", "평가기관 방법론"],
 ];
+
 function ScrollTop() {
-    const { pathname } = useLocation();
-    useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
-    return null;
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
 }
+
+function BrandMark() {
+  return (
+    <svg width="20" height="20" viewBox="0 0 32 32" aria-hidden="true" className="shrink-0">
+      <rect width="32" height="32" rx="7" fill="#0F172A" />
+      <path d="M7 23.5h18" stroke="#64748B" strokeWidth="2" strokeLinecap="round" />
+      <path d="M10.5 23.5V14m5.5 9.5V9m5.5 14.5V17" stroke="#FFFFFF" strokeWidth="2.4" strokeLinecap="round" />
+      <circle cx="16" cy="8.5" r="2.2" fill="#2563EB" />
+    </svg>
+  );
+}
+
 function Header() {
-    const { tr } = useTranslation();
-    const [open, setOpen] = useState(false);
-    const { pathname } = useLocation();
-    const cmp = useCompare();
-    useEffect(() => { setOpen(false); }, [pathname]);
-    const inArchive = ARCHIVE.some(([to]) => pathname.startsWith(to)) || pathname.startsWith("/u/");
-    return (<header className="border-b border-navy/15 bg-ivory/95 backdrop-blur sticky top-0 z-40">
-      <div className="mx-auto max-w-6xl px-4 flex items-center h-14 gap-2 sm:gap-3">
-        <Link to="/" className="flex items-baseline gap-2 shrink-0" aria-label={tr("\uB300\uD559\uC758 \uC88C\uD45C \uD648")}>
-          <span className="text-[18px] font-bold text-navy">{tr("\uB300\uD559\uC758 \uC88C\uD45C")}</span>
-          <span className="serif text-[12px] tracking-[0.12em] text-burgundy hidden sm:inline brand-translation">UNIVERSITY ATLAS</span>
+  const { tr } = useTranslation();
+  const [open, setOpen] = useState(false);
+  const [archiveOpen, setArchiveOpen] = useState(false);
+  const { pathname } = useLocation();
+  const cmp = useCompare();
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    setOpen(false);
+    setArchiveOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!archiveOpen) return;
+    const onMouseDown = (e: MouseEvent) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
+        setArchiveOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setArchiveOpen(false);
+    };
+    document.addEventListener("mousedown", onMouseDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", onMouseDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [archiveOpen]);
+
+  const inArchive = ARCHIVE.some(([to]) => pathname.startsWith(to)) || pathname.startsWith("/u/");
+
+  return (
+    <header className="sticky top-0 z-40 border-b border-line bg-white/90 backdrop-blur-md">
+      <div className="mx-auto max-w-[1200px] px-4 sm:px-6 flex items-center h-14 gap-3">
+        <Link to="/" className="flex items-center gap-2 shrink-0" aria-label={tr("대학의 좌표 홈")}>
+          <BrandMark />
+          <span className="text-[15px] font-semibold tracking-[-0.02em] text-ink">{tr("대학의 좌표")}</span>
         </Link>
-        {tr(!inArchive && <span className="text-[11px] font-medium text-burgundy border border-burgundy/25 rounded px-1.5 py-0.5">BETA</span>)}
-        <nav className="hidden lg:flex ml-auto gap-0.5 items-center" aria-label={tr("\uC8FC \uBA54\uB274")}>
-          {tr(MENU.map(([to, ko]) => (<NavLink key={to} to={to} end={to === "/"} className={({ isActive }) => `whitespace-nowrap px-2.5 py-1.5 text-[14px] rounded ${isActive ? "text-navy font-bold bg-navy-soft" : "text-ink-soft hover:text-navy"}`}>{tr(ko)}</NavLink>)))}
-          <details className="relative">
-            <summary className={`whitespace-nowrap px-2.5 py-1.5 text-[14px] rounded ${inArchive ? "text-navy font-bold bg-navy-soft" : "text-ink-soft hover:text-navy"}`}>{tr("\uC544\uCE74\uC774\uBE0C \u25BE")}</summary>
-            <div className="absolute right-0 mt-1 w-48 rounded border border-ivory-line bg-white shadow-lg py-1">
-              {tr(ARCHIVE.map(([to, ko]) => (<NavLink key={to} to={to} className="block px-3 py-2 text-[14px] hover:bg-ivory">{tr(ko)}{tr(to === "/compare" && cmp.ids.length > 0 && <span className="ml-1 num text-[11px] text-burgundy">{tr(cmp.ids.length)}</span>)}</NavLink>)))}
-            </div>
-          </details>
+
+        <nav className="hidden lg:flex ml-4 gap-0.5 items-center" aria-label={tr("주 메뉴")}>
+          {MENU.map(([to, ko]) => (
+            <NavLink
+              key={to}
+              to={to}
+              end={to === "/"}
+              className={({ isActive }) =>
+                `whitespace-nowrap px-2.5 py-1.5 text-[13.5px] rounded-md transition-colors ${
+                  isActive
+                    ? "bg-muted text-ink font-medium"
+                    : "text-ink-soft hover:text-ink hover:bg-subtle"
+                }`
+              }
+            >
+              {tr(ko)}
+            </NavLink>
+          ))}
+
+          <div ref={dropdownRef} className="relative">
+            <button
+              type="button"
+              aria-expanded={archiveOpen}
+              aria-haspopup="menu"
+              onClick={() => setArchiveOpen((v) => !v)}
+              className={`inline-flex items-center gap-1 whitespace-nowrap px-2.5 py-1.5 text-[13.5px] rounded-md transition-colors ${
+                inArchive
+                  ? "bg-muted text-ink font-medium"
+                  : "text-ink-soft hover:text-ink hover:bg-subtle"
+              }`}
+            >
+              <span>{tr("아카이브")}</span>
+              {cmp.ids.length > 0 && (
+                <span className="num inline-flex h-4 min-w-[16px] items-center justify-center rounded-full bg-accent-soft px-1 text-[10.5px] font-medium text-accent">
+                  {cmp.ids.length}
+                </span>
+              )}
+              <svg
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                aria-hidden="true"
+                className={`transition-transform duration-150 ${archiveOpen ? "rotate-180" : ""}`}
+              >
+                <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </button>
+
+            {archiveOpen && (
+              <div
+                role="menu"
+                className="absolute right-0 mt-1.5 w-48 rounded-lg border border-line bg-white py-1 shadow-[var(--shadow-popover)]"
+              >
+                {ARCHIVE.map(([to, ko]) => (
+                  <NavLink
+                    key={to}
+                    to={to}
+                    role="menuitem"
+                    onClick={() => setArchiveOpen(false)}
+                    className={({ isActive }) =>
+                      `flex items-center justify-between px-3 py-1.5 text-[13px] transition-colors ${
+                        isActive ? "bg-subtle font-medium text-ink" : "text-ink-soft hover:bg-subtle hover:text-ink"
+                      }`
+                    }
+                  >
+                    <span>{tr(ko)}</span>
+                    {to === "/compare" && cmp.ids.length > 0 && (
+                      <span className="num text-[11px] font-medium text-accent">{cmp.ids.length}</span>
+                    )}
+                  </NavLink>
+                ))}
+              </div>
+            )}
+          </div>
         </nav>
-        <a href="https://databrew.co.kr/" className="hidden lg:block text-[12px] text-ink-muted hover:text-navy shrink-0">databrew</a>
-        <LanguageSwitch />
-        <button className="lg:hidden ml-auto h-9 px-3 rounded border border-ivory-line text-[14px]" aria-expanded={open} aria-controls="mnav" onClick={() => setOpen(!open)}>{tr("\uBA54\uB274")}</button>
-      </div>
-      {tr(open && (<nav id="mnav" className="lg:hidden border-t border-ivory-line bg-ivory max-h-[80vh] overflow-auto" aria-label={tr("\uC8FC \uBA54\uB274")}>
-          {tr(MENU.map(([to, ko, en]) => (<NavLink key={to} to={to} end={to === "/"} className="flex items-baseline justify-between px-4 py-3 border-b border-ivory-line">
-              <span className="text-[16px] text-navy font-medium">{tr(ko)}</span>
-              <span className="serif text-[11px] tracking-[0.12em] text-ink-muted">{tr(en)}</span>
-            </NavLink>)))}
-          <p className="px-4 pt-3 pb-1 text-[11px] tracking-[0.12em] text-ink-muted">{tr("\uC544\uCE74\uC774\uBE0C")}</p>
-          {tr(ARCHIVE.map(([to, ko, en]) => (<NavLink key={to} to={to} className="flex items-baseline justify-between px-4 py-2.5 border-b border-ivory-line">
-              <span className="text-[15px] text-ink">{tr(ko)}{tr(to === "/compare" && cmp.ids.length > 0 && <span className="ml-1 num text-[12px] text-burgundy">{tr(cmp.ids.length)}</span>)}</span>
-              <span className="serif text-[10px] tracking-[0.12em] text-ink-muted">{tr(en)}</span>
-            </NavLink>)))}
-          <a href="https://databrew.co.kr/" className="block px-4 py-3 text-[13px] text-ink-muted">databrew</a>
-        </nav>))}
-    </header>);
-}
-function Footer() {
-    const { tr } = useTranslation();
-    const { data: meta } = useData<Meta>("meta.json");
-    return (<footer className="mt-16 border-t border-navy/15 bg-ivory-dark/50">
-      <div className="mx-auto max-w-6xl px-4 py-8 text-[12.5px] text-ink-soft grid gap-4 md:grid-cols-[1fr_auto]">
-        <div>
-          <p className="font-bold text-navy">{tr("\uB300\uD559\uC758 \uC88C\uD45C ")}<span className="brand-translation serif font-normal text-burgundy tracking-[0.1em] text-[11px]">UNIVERSITY ATLAS</span></p>
-          <p className="mt-1">databrew EDUCATION{tr(meta ? tr(" \u00B7 \uC790\uB8CC \uC218\uC9D1 {0}", meta.collected_at) : "")}</p>
-          <details className="mt-3">
-            <summary className="text-ink-muted hover:text-navy">{tr("\uFF0B \uC790\uB8CC \uCD9C\uCC98")}</summary>
-            <ul className="mt-2 space-y-1 pl-4 border-l-2 border-ivory-line">
-              <li>{tr("ATLAS INDEX: DataBrew\uAC00 \uACF5\uAC1C \uB370\uC774\uD130\uB97C \uBC14\uD0D5\uC73C\uB85C \uC0B0\uCD9C\uD55C \uC790\uCCB4 \uD3C9\uAC00\uC785\uB2C8\uB2E4. \uC801\uC6A9 \uC9C0\uD45C\uC640 \uCD9C\uCC98\uB294 \uD3C9\uAC00 \uBC29\uBC95\uC5D0\uC11C \uACF5\uAC1C\uD569\uB2C8\uB2E4. \uAE30\uC874 \uD3C9\uAC00\uAE30\uAD00\uC758 \uC21C\uC704\uB294 \uC810\uC218 \uACC4\uC0B0\uC5D0 \uC4F0\uC9C0 \uC54A\uC558\uC2B5\uB2C8\uB2E4.")}</li>
-              <li>ARWU·GRAS: ShanghaiRanking Consultancy (<a className="underline" href="https://www.shanghairanking.com/">shanghairanking.com</a>) · THE (<a className="underline" href="https://www.timeshighereducation.com/">timeshighereducation.com</a>) · CWUR (<a className="underline" href="https://cwur.org/">cwur.org</a>)</li>
-              <li>{tr("\uC911\uC559\uC77C\uBCF4 \uB300\uD559\uD3C9\uAC00 \u00B7 INUE\u00B7\uD55C\uACBD \uB300\uD559\uD3C9\uAC00(\uAE30\uC0AC \uACF5\uAC1C \uD45C)")}</li>
-              <li>CWTS Leiden Ranking Traditional Edition 2026, CC BY 4.0 (<a className="underline" href="https://doi.org/10.5281/zenodo.23597012">doi:10.5281/zenodo.23597012</a>)</li>
-              <li>{tr("\uB300\uD559\uC54C\uB9AC\uBBF8 \uACF5\uC2DC\uB370\uC774\uD130 \uCD94\uC774, \uACF5\uACF5\uB204\uB9AC \uC81C1\uC720\uD615 (")}<a className="underline" href="https://www.academyinfo.go.kr/main/main0830/main0830.do">academyinfo.go.kr</a>) · OpenAlex, CC0 (<a className="underline" href="https://openalex.org/">openalex.org</a>)</li>
-              <li>{tr("\uB300\uD559 \uC2DD\uBCC4: ROR, CC0 (")}<a className="underline" href="https://ror.org/">ror.org</a>{tr(") \u00B7 \uD55C\uAD6D\uC5B4 \uC774\uB984 \uC77C\uBD80: Wikidata, CC0")}</li>
-            </ul>
-          </details>
+
+        <div className="ml-auto flex items-center gap-2 shrink-0">
+          <a
+            href="https://databrew.co.kr/"
+            className="hidden lg:inline-block px-2 py-1 text-[12px] text-ink-muted hover:text-ink transition-colors"
+          >
+            databrew
+          </a>
+          <LanguageSwitch />
+          <button
+            type="button"
+            className="lg:hidden inline-flex h-8 px-2.5 items-center gap-1 rounded-md border border-line text-[12.5px] font-medium text-ink-soft hover:text-ink"
+            aria-expanded={open}
+            aria-controls="mnav"
+            onClick={() => setOpen((v) => !v)}
+          >
+            <span>{tr(open ? "닫기" : "메뉴")}</span>
+          </button>
         </div>
       </div>
-    </footer>);
+
+      {open && (
+        <nav
+          id="mnav"
+          className="lg:hidden border-t border-line bg-white max-h-[80vh] overflow-auto px-4 py-2"
+          aria-label={tr("주 메뉴")}
+        >
+          <div className="space-y-0.5">
+            {MENU.map(([to, ko]) => (
+              <NavLink
+                key={to}
+                to={to}
+                end={to === "/"}
+                className={({ isActive }) =>
+                  `block rounded-md px-3 py-2 text-[14px] ${
+                    isActive ? "bg-muted font-medium text-ink" : "text-ink-soft hover:bg-subtle"
+                  }`
+                }
+              >
+                {tr(ko)}
+              </NavLink>
+            ))}
+          </div>
+          <p className="mt-3 mb-1 px-3 text-[11px] font-medium text-ink-faint">{tr("아카이브")}</p>
+          <div className="space-y-0.5">
+            {ARCHIVE.map(([to, ko]) => (
+              <NavLink
+                key={to}
+                to={to}
+                className={({ isActive }) =>
+                  `flex items-center justify-between rounded-md px-3 py-2 text-[13.5px] ${
+                    isActive ? "bg-muted font-medium text-ink" : "text-ink-soft hover:bg-subtle"
+                  }`
+                }
+              >
+                <span>{tr(ko)}</span>
+                {to === "/compare" && cmp.ids.length > 0 && (
+                  <span className="num text-[11.5px] font-medium text-accent">{cmp.ids.length}</span>
+                )}
+              </NavLink>
+            ))}
+          </div>
+          <div className="mt-2 pt-2 border-t border-line px-3 pb-1">
+            <a href="https://databrew.co.kr/" className="text-[12.5px] text-ink-muted hover:text-ink">
+              databrew
+            </a>
+          </div>
+        </nav>
+      )}
+    </header>
+  );
 }
+
+function Footer() {
+  const { tr } = useTranslation();
+  const { data: meta } = useData<Meta>("meta.json");
+  return (
+    <footer className="mt-12 border-t border-line bg-subtle/60">
+      <div className="mx-auto max-w-[1200px] px-4 sm:px-6 py-6 text-[12px] text-ink-muted">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+            <span className="font-semibold text-ink">{tr("대학의 좌표")}</span>
+            <span>·</span>
+            <a href="https://databrew.co.kr/" className="hover:text-ink transition-colors">
+              databrew EDUCATION
+            </a>
+            {meta && (
+              <>
+                <span>·</span>
+                <span className="num">{tr("자료 수집 {0}", meta.collected_at)}</span>
+              </>
+            )}
+            <span>·</span>
+            <span>{tr("연구용 모형")}</span>
+          </div>
+          <Link to="/method" className="text-ink-soft hover:text-ink underline">
+            {tr("평가 방법")}
+          </Link>
+        </div>
+
+        <details className="group mt-3">
+          <summary className="inline-flex items-center gap-1.5 text-ink-muted hover:text-ink transition-colors select-none">
+            <svg
+              width="11"
+              height="11"
+              viewBox="0 0 12 12"
+              fill="none"
+              aria-hidden="true"
+              className="transition-transform duration-150 group-open:rotate-90"
+            >
+              <path d="M4.5 2.5L8 6L4.5 9.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            <span>{tr("자료 출처")}</span>
+          </summary>
+          <ul className="mt-2 space-y-1 pl-3.5 border-l border-line leading-relaxed text-ink-soft">
+            <li>
+              {tr(
+                "ATLAS INDEX: databrew가 공개 데이터를 바탕으로 산출한 자체 평가입니다. 적용 지표와 출처는 평가 방법에서 공개합니다. 기존 평가기관의 순위는 점수 계산에 쓰지 않았습니다.",
+              )}
+            </li>
+            <li>
+              ARWU·GRAS: ShanghaiRanking Consultancy (
+              <a className="underline" href="https://www.shanghairanking.com/">
+                shanghairanking.com
+              </a>
+              ) · THE (
+              <a className="underline" href="https://www.timeshighereducation.com/">
+                timeshighereducation.com
+              </a>
+              ) · CWUR (
+              <a className="underline" href="https://cwur.org/">
+                cwur.org
+              </a>
+              )
+            </li>
+            <li>{tr("중앙일보 대학평가 · INUE·한경 대학평가(기사 공개 표)")}</li>
+            <li>
+              CWTS Leiden Ranking Traditional Edition 2026, CC BY 4.0 (
+              <a className="underline" href="https://doi.org/10.5281/zenodo.23597012">
+                doi:10.5281/zenodo.23597012
+              </a>
+              )
+            </li>
+            <li>
+              {tr("대학알리미 공시데이터 추이, 공공누리 제1유형 (")}
+              <a className="underline" href="https://www.academyinfo.go.kr/main/main0830/main0830.do">
+                academyinfo.go.kr
+              </a>
+              ) · OpenAlex, CC0 (
+              <a className="underline" href="https://openalex.org/">
+                openalex.org
+              </a>
+              )
+            </li>
+            <li>
+              {tr("대학 식별: ROR, CC0 (")}
+              <a className="underline" href="https://ror.org/">
+                ror.org
+              </a>
+              {tr(") · 한국어 이름 일부: Wikidata, CC0")}
+            </li>
+          </ul>
+        </details>
+      </div>
+    </footer>
+  );
+}
+
 function Layout() {
-    const { tr } = useTranslation();
-    return (<>
+  const { tr } = useTranslation();
+  return (
+    <div className="min-h-screen flex flex-col overflow-x-clip bg-canvas text-ink">
       <ScrollTop />
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-2">{tr("\uBCF8\uBB38 \uBC14\uB85C\uAC00\uAE30")}</a>
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-2">
+        {tr("본문 바로가기")}
+      </a>
       <Header />
-      <main id="main" className="mx-auto max-w-6xl px-4">
+      <main id="main" className="flex-1 min-w-0 w-full mx-auto max-w-[1200px] px-4 sm:px-6">
         <Routes>
-          <Route path="/" element={<AtlasHome />}/>
-          <Route path="/momentum" element={<MomentumPage />}/>
-          <Route path="/simulator" element={<Simulator />}/>
-          <Route path="/gap" element={<GapPage />}/>
-          <Route path="/stability" element={<StabilityPage />}/>
-          <Route path="/method" element={<AtlasMethod />}/>
-          <Route path="/archive" element={<Home />}/>
-          <Route path="/rankings" element={<Rankings />}/>
-          <Route path="/universities" element={<Universities />}/>
-          <Route path="/u/:id" element={<University />}/>
-          <Route path="/compare" element={<Compare />}/>
-          <Route path="/history" element={<History />}/>
-          <Route path="/methodology" element={<Methodology />}/>
-          <Route path="*" element={<div className="py-20 text-center"><p className="text-ink-muted">{tr("\uC5C6\uB294 \uD398\uC774\uC9C0\uC785\uB2C8\uB2E4.")}</p><Link to="/" className="underline text-navy">{tr("\uCC98\uC74C\uC73C\uB85C")}</Link></div>}/>
+          <Route path="/" element={<AtlasHome />} />
+          <Route path="/momentum" element={<MomentumPage />} />
+          <Route path="/simulator" element={<Simulator />} />
+          <Route path="/gap" element={<GapPage />} />
+          <Route path="/stability" element={<StabilityPage />} />
+          <Route path="/method" element={<AtlasMethod />} />
+          <Route path="/archive" element={<Home />} />
+          <Route path="/rankings" element={<Rankings />} />
+          <Route path="/universities" element={<Universities />} />
+          <Route path="/u/:id" element={<University />} />
+          <Route path="/compare" element={<Compare />} />
+          <Route path="/history" element={<History />} />
+          <Route path="/methodology" element={<Methodology />} />
+          <Route
+            path="*"
+            element={
+              <div className="py-20 text-center">
+                <p className="text-ink-muted text-[14px]">{tr("없는 페이지입니다.")}</p>
+                <Link to="/" className="mt-2 inline-block text-[13px] underline text-ink">
+                  {tr("처음으로")}
+                </Link>
+              </div>
+            }
+          />
         </Routes>
       </main>
       <Footer />
-    </>);
+    </div>
+  );
 }
-export default function App() { return <HashRouter><LocaleProvider><Layout /></LocaleProvider></HashRouter>; }
+
+export default function App() {
+  return (
+    <HashRouter>
+      <LocaleProvider>
+        <Layout />
+      </LocaleProvider>
+    </HashRouter>
+  );
+}

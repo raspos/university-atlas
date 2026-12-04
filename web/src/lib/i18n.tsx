@@ -45,7 +45,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     document.documentElement.lang = lang;
     document.title = lang === "en" ? "University Atlas | Korean University Competitiveness" : "대학의 좌표 | UNIVERSITY ATLAS";
     const description = document.querySelector('meta[name="description"]');
-    description?.setAttribute("content", lang === "en" ? "Explore 153 Korean universities with 18 indicators, five domains, transparent models, a weight simulator and six ranking archives. Research beta by DataBrew." : "대한민국 대학 153곳의 경쟁력을 5개 영역·18개 지표로 살펴보는 ATLAS INDEX 2.0. 가중치 시뮬레이터와 기존 대학평가 6종 아카이브.");
+    description?.setAttribute("content", lang === "en" ? "Explore 153 Korean universities with 18 indicators, five domains, transparent models, a weight simulator and six ranking archives. Research beta by databrew." : "대한민국 대학 153곳의 경쟁력을 5개 영역·18개 지표로 살펴보는 ATLAS INDEX 2.0. 가중치 시뮬레이터와 기존 대학평가 6종 아카이브.");
   }, [lang]);
   return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
 }
@@ -73,5 +73,15 @@ export function LanguageSwitch() {
   const { lang } = useTranslation();
   const location = useLocation();
   const next = lang === "en" ? "ko" : "en";
-  return <RouterLink to={localizedTo(location, next)} lang={next} hrefLang={next} aria-label={lang === "en" ? "Switch to Korean" : "Switch to English"} className="ml-auto shrink-0 rounded border border-ivory-line px-2.5 py-1.5 text-[13px] text-navy hover:border-navy">{lang === "en" ? "한국어" : "English"}</RouterLink>;
+  return (
+    <RouterLink
+      to={localizedTo(location, next)}
+      lang={next}
+      hrefLang={next}
+      aria-label={lang === "en" ? "Switch to Korean" : "Switch to English"}
+      className="shrink-0 inline-flex h-8 items-center rounded-md border border-line px-2.5 text-[12px] font-medium text-ink-soft hover:text-ink hover:border-line-strong transition-colors"
+    >
+      {lang === "en" ? "한국어" : "EN"}
+    </RouterLink>
+  );
 }

@@ -6,7 +6,12 @@ export const DOMAIN_KO: Record<string, string> = {
   international: "국제화", value: "등록금 대비 교육 투자",
 };
 export const DOMAIN_COLOR: Record<string, string> = {
-  research: "var(--s1)", education: "var(--s3)", outcomes: "var(--s5)", sustainability: "var(--s4)", international: "var(--s6)", value: "var(--s7)",
+  research: "var(--domain-research)",
+  education: "var(--domain-education)",
+  outcomes: "var(--domain-outcomes)",
+  sustainability: "var(--domain-sustainability)",
+  international: "var(--domain-international)",
+  value: "var(--domain-value)",
 };
 export const MODEL_KO: Record<string, string> = {
   consensus: "CONSENSUS", equal: "EQUAL WEIGHT", pca: "PCA", entropy: "ENTROPY", objective: "OBJECTIVE", consensus_size: "규모 영역 포함",

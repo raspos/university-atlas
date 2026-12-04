@@ -33,4 +33,13 @@ describe("bilingual presentation", () => {
     expect(localizedTo("/?type=science&lang=en", "ko")).toEqual({ pathname: "/", search: "?type=science" });
     expect(localizedTo("/method", "en")).toEqual({ pathname: "/method", search: "?lang=en" });
   });
+  it("uses lowercase databrew branding and translates redesigned UI keys", () => {
+    for (const [key, value] of Object.entries(english)) {
+      expect(value, key).not.toMatch(/DataBrew|DATABREW/);
+    }
+    expect(translate("en", "대한민국 대학 경쟁력")).toBe("Korean University Competitiveness");
+    expect(translate("en", "상승 TOP 20")).toBe("Top 20 Gainers");
+    expect(translate("en", "90% 신뢰 구간")).toBe("90% interval");
+    expect(translate("en", "영역별 비중")).toBe("Domain share");
+  });
 });

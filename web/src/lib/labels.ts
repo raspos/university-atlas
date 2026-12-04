@@ -19,7 +19,13 @@ export const AGENCY_FULL: Record<string, string> = {
 };
 export const INTL_AGS = ["arwu", "the", "cwur"] as const;
 export const KR_AGS = ["joongang", "hankyung"] as const;
-export const AG_COLOR: Record<string, string> = { arwu: "var(--s1)", the: "var(--s7)", cwur: "var(--s2)", joongang: "var(--s8)", hankyung: "var(--s3)" };
+export const AG_COLOR: Record<string, string> = {
+  arwu: "var(--s1)",
+  the: "var(--s5)",
+  cwur: "var(--s4)",
+  joongang: "var(--s2)",
+  hankyung: "var(--s3)",
+};
 export const AGENCY_SOURCE_URL: Record<string, (ed: number) => string> = {
   arwu: (ed) => `https://www.shanghairanking.com/rankings/arwu/${ed}`,
   arwu_gras: (ed) => `https://www.shanghairanking.com/rankings/gras/${ed}`,
@@ -31,11 +37,17 @@ export const AGENCY_SOURCE_URL: Record<string, (ed: number) => string> = {
 };
 
 export const COUNTRY_COLOR: Record<string, string> = {
-  US: "var(--s1)", CN: "var(--s8)", GB: "var(--s3)", JP: "var(--s4)", KR: "var(--s7)", DE: "var(--s6)",
-  FR: "var(--s5)", AU: "var(--s2)",
+  US: "var(--s1)",
+  CN: "var(--s2)",
+  GB: "var(--s3)",
+  JP: "var(--s4)",
+  KR: "var(--s7)",
+  DE: "var(--s6)",
+  FR: "var(--s5)",
+  AU: "var(--s8)",
 };
-export const OTHER_COLOR = "#A9A59B";
-export const SERIES = ["var(--s1)", "var(--s2)", "var(--s3)", "var(--s7)", "var(--s5)"]; // 비교 대학 5곳(순서 고정)
+export const OTHER_COLOR = "#94A3B8";
+export const SERIES = ["var(--s1)", "var(--s2)", "var(--s3)", "var(--s4)", "var(--s5)"]; // 비교 대학 5곳(순서 고정)
 
 export const FIELD_KO: Record<string, string> = {
   "All sciences": "전체 분야",
