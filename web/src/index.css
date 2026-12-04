@@ -3,19 +3,19 @@
 @tailwind utilities;
 
 :root {
-  --surface: #F8F5EE;
-  --ink: #1D1F24;
-  --ink-soft: #4E525B;
-  --ink-muted: #7A7E87;
-  --grid: #E4DED1;
-  --navy: #1B2A4A;
-  --burgundy: #7A2531;
-  --gold: #A8854A;
+  --surface: #F7F8FA;
+  --ink: #171B25;
+  --ink-soft: #475467;
+  --ink-muted: #667085;
+  --grid: #E0E4EB;
+  --navy: #202B42;
+  --burgundy: #A13A4C;
+  --gold: #4267B2;
   --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100;
   --s5: #e87ba4; --s6: #008300; --s7: #6250d6; --s8: #e34948;
 }
 html { background: var(--surface); color: var(--ink); }
-body { font-family: "Noto Sans KR", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+body { font-family: "Pretendard", "Noto Sans KR", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
 .num { font-variant-numeric: tabular-nums; }
 .serif { font-family: "Source Serif 4", Georgia, serif; }
 details > summary { cursor: pointer; list-style: none; }
@@ -24,9 +24,9 @@ a { text-underline-offset: 3px; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .scroll-x { position: relative; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 table.data { border-collapse: collapse; width: 100%; }
-table.data th { font-weight: 500; color: var(--ink-soft); font-size: 12px; text-align: left; padding: 6px 8px; border-bottom: 1px solid #CFC7B5; white-space: nowrap; }
-table.data td { padding: 7px 8px; border-bottom: 1px solid #E8E2D4; font-size: 14px; vertical-align: middle; }
-table.data tr:hover td { background: #F1ECE1; }
+table.data th { font-weight: 500; color: var(--ink-soft); font-size: 12px; text-align: left; padding: 6px 8px; border-bottom: 1px solid #DDE2EA; white-space: nowrap; }
+table.data td { padding: 7px 8px; border-bottom: 1px solid #EDF0F4; font-size: 14px; vertical-align: middle; }
+table.data tr:hover td { background: #F3F6FB; }
 
 .atlas-ranking-table { table-layout: fixed; }
 .atlas-ranking-table > tbody > tr > td { padding: 10px 6px; overflow-wrap: anywhere; }
@@ -35,3 +35,36 @@ table.data tr:hover td { background: #F1ECE1; }
 @media (prefers-reduced-motion: reduce) { .atlas-sim-row { transition: none; } }
 
 html[lang="en"] .brand-translation { display: none; }
+
+/* Atlas interface — neutral surfaces, consistent spacing, data-first layout. */
+.atlas-dashboard { padding-bottom: 16px; }
+.atlas-panel, .atlas-dashboard > section:not(#ranking), .atlas-insights-grid > section {
+  min-width: 0; padding: 20px; border: 1px solid var(--grid); border-radius: 14px;
+  background: #fff; box-shadow: 0 1px 2px rgb(16 24 40 / 4%);
+}
+.atlas-dashboard > section, .atlas-insights-grid { margin-top: 16px; }
+.atlas-dashboard #ranking { margin-top: 0; }
+.atlas-segmented { background: #F0F2F6; border-radius: 10px; padding: 4px; width: fit-content; max-width: 100%; }
+.atlas-segmented button { white-space: nowrap; }
+.atlas-insights-grid { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.atlas-insights-grid > section:last-child { grid-column: 1 / -1; }
+.atlas-insights-grid > section ol, .atlas-insights-grid #ranking-gap > div.grid { grid-template-columns: 1fr; }
+.atlas-ranking-table thead { background: #F5F7FA; }
+.atlas-ranking-table th { font-weight: 600; padding: 11px 6px; }
+.atlas-ranking-table > tbody > tr > td { padding-top: 8px; padding-bottom: 8px; }
+.atlas-ranking-table > tbody > tr[data-unit] > td:first-child { font-size: 16px; }
+.atlas-ranking-table > tbody > tr[data-unit] > td:nth-child(2) a { font-weight: 600; }
+.atlas-ranking-table > tbody > tr[data-unit] > td:nth-child(3) button { font-weight: 650; }
+.atlas-ranking-table button:hover { color: #4267B2; }
+.atlas-dashboard input, .atlas-dashboard select { transition: border-color .15s ease, box-shadow .15s ease; }
+.atlas-dashboard input:hover, .atlas-dashboard select:hover { border-color: #98A2B3; }
+.atlas-dashboard input:focus, .atlas-dashboard select:focus { border-color: #4267B2; }
+@media (max-width: 767px) {
+  .atlas-panel, .atlas-dashboard > section:not(#ranking), .atlas-insights-grid > section { padding: 12px; border-radius: 10px; }
+  .atlas-insights-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .atlas-insights-grid > section:last-child { grid-column: auto; }
+  .atlas-segmented { width: 100%; }
+  .atlas-segmented button { font-size: 12px; padding-inline: 9px; }
+  .atlas-ranking-table > tbody > tr > td { padding: 6px 4px; }
+}
+@media (prefers-reduced-motion: reduce) { .atlas-dashboard input, .atlas-dashboard select { transition: none; } }

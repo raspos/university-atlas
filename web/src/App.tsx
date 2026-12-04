@@ -51,13 +51,12 @@ function Header() {
     const cmp = useCompare();
     useEffect(() => { setOpen(false); }, [pathname]);
     const inArchive = ARCHIVE.some(([to]) => pathname.startsWith(to)) || pathname.startsWith("/u/");
-    return (<header className="border-b border-navy/15 bg-ivory/95 backdrop-blur sticky top-0 z-40">
-      <div className="mx-auto max-w-6xl px-4 flex items-center h-14 gap-2 sm:gap-3">
+    return (<header className="border-b border-ivory-line bg-white/95 backdrop-blur sticky top-0 z-40">
+      <div className="mx-auto max-w-7xl px-4 md:px-6 flex items-center h-16 gap-2 sm:gap-3">
         <Link to="/" className="flex items-baseline gap-2 shrink-0" aria-label={tr("\uB300\uD559\uC758 \uC88C\uD45C \uD648")}>
           <span className="text-[18px] font-bold text-navy">{tr("\uB300\uD559\uC758 \uC88C\uD45C")}</span>
-          <span className="serif text-[12px] tracking-[0.12em] text-burgundy hidden sm:inline brand-translation">UNIVERSITY ATLAS</span>
+          <span className="text-[10px] tracking-[0.08em] font-medium text-ink-muted hidden xl:inline brand-translation">UNIVERSITY ATLAS</span>
         </Link>
-        {tr(!inArchive && <span className="text-[11px] font-medium text-burgundy border border-burgundy/25 rounded px-1.5 py-0.5">BETA</span>)}
         <nav className="hidden lg:flex ml-auto gap-0.5 items-center" aria-label={tr("\uC8FC \uBA54\uB274")}>
           {tr(MENU.map(([to, ko]) => (<NavLink key={to} to={to} end={to === "/"} className={({ isActive }) => `whitespace-nowrap px-2.5 py-1.5 text-[14px] rounded ${isActive ? "text-navy font-bold bg-navy-soft" : "text-ink-soft hover:text-navy"}`}>{tr(ko)}</NavLink>)))}
           <details className="relative">
@@ -89,14 +88,14 @@ function Footer() {
     const { tr } = useTranslation();
     const { data: meta } = useData<Meta>("meta.json");
     return (<footer className="mt-16 border-t border-navy/15 bg-ivory-dark/50">
-      <div className="mx-auto max-w-6xl px-4 py-8 text-[12.5px] text-ink-soft grid gap-4 md:grid-cols-[1fr_auto]">
+      <div className="mx-auto max-w-7xl px-4 py-8 text-[12.5px] text-ink-soft grid gap-4 md:grid-cols-[1fr_auto]">
         <div>
           <p className="font-bold text-navy">{tr("\uB300\uD559\uC758 \uC88C\uD45C ")}<span className="brand-translation serif font-normal text-burgundy tracking-[0.1em] text-[11px]">UNIVERSITY ATLAS</span></p>
           <p className="mt-1">databrew EDUCATION{tr(meta ? tr(" \u00B7 \uC790\uB8CC \uC218\uC9D1 {0}", meta.collected_at) : "")}</p>
           <details className="mt-3">
             <summary className="text-ink-muted hover:text-navy">{tr("\uFF0B \uC790\uB8CC \uCD9C\uCC98")}</summary>
             <ul className="mt-2 space-y-1 pl-4 border-l-2 border-ivory-line">
-              <li>{tr("ATLAS INDEX: DataBrew\uAC00 \uACF5\uAC1C \uB370\uC774\uD130\uB97C \uBC14\uD0D5\uC73C\uB85C \uC0B0\uCD9C\uD55C \uC790\uCCB4 \uD3C9\uAC00\uC785\uB2C8\uB2E4. \uC801\uC6A9 \uC9C0\uD45C\uC640 \uCD9C\uCC98\uB294 \uD3C9\uAC00 \uBC29\uBC95\uC5D0\uC11C \uACF5\uAC1C\uD569\uB2C8\uB2E4. \uAE30\uC874 \uD3C9\uAC00\uAE30\uAD00\uC758 \uC21C\uC704\uB294 \uC810\uC218 \uACC4\uC0B0\uC5D0 \uC4F0\uC9C0 \uC54A\uC558\uC2B5\uB2C8\uB2E4.")}</li>
+              <li>{tr("ATLAS INDEX: databrew\uAC00 \uACF5\uAC1C \uB370\uC774\uD130\uB97C \uBC14\uD0D5\uC73C\uB85C \uC0B0\uCD9C\uD55C \uC790\uCCB4 \uD3C9\uAC00\uC785\uB2C8\uB2E4. \uC801\uC6A9 \uC9C0\uD45C\uC640 \uCD9C\uCC98\uB294 \uD3C9\uAC00 \uBC29\uBC95\uC5D0\uC11C \uACF5\uAC1C\uD569\uB2C8\uB2E4. \uAE30\uC874 \uD3C9\uAC00\uAE30\uAD00\uC758 \uC21C\uC704\uB294 \uC810\uC218 \uACC4\uC0B0\uC5D0 \uC4F0\uC9C0 \uC54A\uC558\uC2B5\uB2C8\uB2E4.")}</li>
               <li>ARWU·GRAS: ShanghaiRanking Consultancy (<a className="underline" href="https://www.shanghairanking.com/">shanghairanking.com</a>) · THE (<a className="underline" href="https://www.timeshighereducation.com/">timeshighereducation.com</a>) · CWUR (<a className="underline" href="https://cwur.org/">cwur.org</a>)</li>
               <li>{tr("\uC911\uC559\uC77C\uBCF4 \uB300\uD559\uD3C9\uAC00 \u00B7 INUE\u00B7\uD55C\uACBD \uB300\uD559\uD3C9\uAC00(\uAE30\uC0AC \uACF5\uAC1C \uD45C)")}</li>
               <li>CWTS Leiden Ranking Traditional Edition 2026, CC BY 4.0 (<a className="underline" href="https://doi.org/10.5281/zenodo.23597012">doi:10.5281/zenodo.23597012</a>)</li>
@@ -114,7 +113,7 @@ function Layout() {
       <ScrollTop />
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-2">{tr("\uBCF8\uBB38 \uBC14\uB85C\uAC00\uAE30")}</a>
       <Header />
-      <main id="main" className="mx-auto max-w-6xl px-4">
+      <main id="main" className="mx-auto max-w-7xl px-4 md:px-6">
         <Routes>
           <Route path="/" element={<AtlasHome />}/>
           <Route path="/momentum" element={<MomentumPage />}/>

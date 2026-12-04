@@ -4,11 +4,11 @@ export default {
   theme: {
     extend: {
       colors: {
-        navy: { DEFAULT: "#1B2A4A", mid: "#33456B", soft: "#E3E7EF" },
-        burgundy: { DEFAULT: "#7A2531", soft: "#F2E4E6" },
-        gold: { DEFAULT: "#A8854A", light: "#E9DDC4" },
-        ivory: { DEFAULT: "#F8F5EE", dark: "#EFEADF", line: "#DDD6C6" },
-        ink: { DEFAULT: "#1D1F24", soft: "#4E525B", muted: "#7A7E87" },
+        navy: { DEFAULT: "#202B42", mid: "#384A70", soft: "#E9EEF8" },
+        burgundy: { DEFAULT: "#A13A4C", soft: "#FBECEF" },
+        gold: { DEFAULT: "#4267B2", light: "#E6EDF9" },
+        ivory: { DEFAULT: "#F7F8FA", dark: "#EFF1F5", line: "#E0E4EB" },
+        ink: { DEFAULT: "#171B25", soft: "#475467", muted: "#667085" },
       },
       fontFamily: {
         serif: ['"Source Serif 4"', '"Noto Serif KR"', "Georgia", "serif"],
