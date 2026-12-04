@@ -1,3 +1,5 @@
+> **2.1 검수·베타 공개:** [모형 비교](https://univ-atlas.databrew.co.kr/#/method/beta) · [보고서 A~F](docs/atlas21/README.md). 기존 153곳의 기본 점수·순위는 보존했습니다.
+
 # 대학의 좌표 | UNIVERSITY ATLAS
 
 다섯 개의 평가체계, 새로운 대학 순위. — databrew EDUCATION

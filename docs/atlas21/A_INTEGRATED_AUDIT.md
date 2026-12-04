@@ -41,7 +41,7 @@
 ```json
 {
   "model_version": "2.0.1-beta.1",
-  "executed_at": "2026-12-04T14:39:28.578083+00:00",
+  "executed_at": "2026-12-04T14:48:42.418182+00:00",
   "status": "WARNING",
   "counts": {
     "PASS": 29163,

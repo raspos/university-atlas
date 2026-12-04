@@ -1,0 +1,11 @@
+{
+  "status": "deployed and HTTPS verified",
+  "url": "https://univ-atlas.databrew.co.kr/",
+  "beta_url": "https://univ-atlas.databrew.co.kr/#/method/beta",
+  "code_commit": "a73ae4fee170000cf0ac27f082129a124f32dcab",
+  "workflow_run": "https://github.com/raspos/university-atlas/actions/runs/47357180728",
+  "verified_at_utc": "2026-12-04T14:47:16.162694+00:00",
+  "data_and_report_checks": 14,
+  "production_page_checks": 32,
+  "page_errors": []
+}

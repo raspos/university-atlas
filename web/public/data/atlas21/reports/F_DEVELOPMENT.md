@@ -23,7 +23,7 @@ npm run lint
 npm run build
 ```
 
-전체갱신은ua.refresh. build_release가분석/시계열을생성하고publish는기존validate와독립 AUDIT가통과한뒤에만원자적으로로컬data를교체한다. 검토된베타입력이달라지면품질/엄격후보/보고서를재생성하기전빌드를중단한다. Actions도독립감사후빌드/배포한다. 상세로그는data/review에로컬보관하며공개화면에는audit_summary만제공한다.
+전체 갱신은 ua.refresh를 사용한다. build_release가분석/시계열을생성하고publish는기존validate와독립 AUDIT가통과한뒤에만원자적으로로컬data를교체한다. 검토된 베타 입력이 달라지면 품질·엄격 후보·보고서를 재생성하기 전 빌드를 중단한다. Actions도 독립 감사 후 빌드·배포한다. 상세 로그는 data/review에 로컬 보관하며 공개 화면에는 audit_summary만 제공한다.
 
 ## 실제 검증 기록
 
@@ -72,9 +72,15 @@ npm run build
     }
   ],
   "deployment": {
-    "status": "local verification complete; GitHub Pages publication pending",
+    "status": "deployed and HTTPS verified",
     "url": "https://univ-atlas.databrew.co.kr/",
-    "beta_url": "https://univ-atlas.databrew.co.kr/#/method/beta"
+    "beta_url": "https://univ-atlas.databrew.co.kr/#/method/beta",
+    "code_commit": "a73ae4fee170000cf0ac27f082129a124f32dcab",
+    "workflow_run": "https://github.com/raspos/university-atlas/actions/runs/47357180728",
+    "verified_at_utc": "2026-12-04T14:47:16.162694+00:00",
+    "data_and_report_checks": 14,
+    "production_page_checks": 32,
+    "page_errors": []
   },
   "remaining_required_before_official_21": [
     "As-of-2025 legal institution roster",
