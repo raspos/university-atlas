@@ -7,9 +7,9 @@ export function PageHead({ kicker, title, children }: {
     children?: ReactNode;
 }) {
     const { tr } = useTranslation();
-    return (<header className="pt-8 pb-6 border-b border-ivory-line">
+    return (<header className="pt-7 pb-5 border-b border-ivory-line">
       <p className="text-[11px] tracking-[0.18em] text-burgundy font-medium">{tr(kicker)}</p>
-      <h1 className="mt-1 text-[28px] md:text-[34px] font-bold text-navy leading-tight break-keep">{tr(title)}</h1>
+      <h1 className="mt-1 text-[28px] md:text-[34px] font-bold text-navy leading-tight tracking-tight break-keep">{tr(title)}</h1>
       {tr(children && <div className="mt-3 text-ink-soft text-[15px] max-w-2xl">{tr(children)}</div>)}
     </header>);
 }
@@ -60,7 +60,7 @@ export function Select({ label, value, onChange, options, className = "" }: {
     const { tr } = useTranslation();
     return (<label className={`inline-flex min-w-0 max-w-full flex-col gap-1 text-[12px] text-ink-muted ${className}`}>
       {tr(label)}
-      <select aria-label={tr(label)} value={value} onChange={(e) => onChange(e.target.value)} className="h-9 rounded border border-ivory-line bg-white px-2 text-[14px] text-ink min-w-[7rem] max-w-full">
+      <select aria-label={tr(label)} value={value} onChange={(e) => onChange(e.target.value)} className="h-10 rounded-lg border border-ivory-line bg-white px-3 text-[14px] text-ink min-w-[7rem] max-w-full">
         {tr(options.map(([v, l]) => (<option key={v} value={v}>{tr(l)}</option>)))}
       </select>
     </label>);
@@ -81,7 +81,7 @@ export function Notes({ children, label = "기준과 출처" }: {
 }) {
     const { tr } = useTranslation();
     return (<details className="mt-3 text-[12.5px] text-ink-soft">
-      <summary className="inline-flex items-center gap-1 text-ink-muted hover:text-navy">
+      <summary className="inline-flex items-center gap-1.5 rounded-md border border-ivory-line bg-ivory px-2.5 py-1.5 text-ink-soft hover:text-navy">
         <span aria-hidden>＋</span> {tr(label)}
       </summary>
       <div className="mt-2 pl-4 border-l-2 border-ivory-line space-y-1 leading-relaxed">{tr(children)}</div>
