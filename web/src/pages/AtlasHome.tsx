@@ -154,6 +154,8 @@ export default function AtlasHome() {
         </div>
       </header>
 
+      <p className="mt-2 text-xs text-ink-muted">{tr("대학 유형은 교육부 2025년 4월 1일의 법적 분교 구분을 적용합니다.")}</p>
+      <p className="mt-1 text-xs text-ink-muted">{tr("기존 153곳의 기본 점수·순위를 보존한 표입니다.")} <Link className="underline" to="/method/beta">{tr("공식 2025 모집단 189곳의 새 베타 비교")} →</Link></p>
       {/* Immediate Ranking Section */}
       <section id="ranking" className="pt-3 pb-6 border-b border-line" aria-label={tr("ATLAS INDEX 순위")}>
         <div className="flex flex-wrap items-center justify-between gap-2.5">

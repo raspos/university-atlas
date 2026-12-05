@@ -425,9 +425,11 @@ def main():
                              "centroid": {d: round(float(cen[i]), 3) for i, d in enumerate(DOMAINS)}})
 
     # ---- 구조 요인: 의대, 설립, 소재지, 규모, 과학기술특성화
+    roster_path=config.DATA / "manual/atlas_roster_2025.json"
+    legal_types={r['unit']:r['unit_kind'] for r in read_json(roster_path)['records']} if roster_path.exists() else {}
     def attrs(u):
         s = schools[u]
-        return {"estab": s.get("estab"), "capital": s.get("capital"), "region": s.get("region"), "campus": s.get("campus"),
+        return {"estab": s.get("estab"), "capital": s.get("capital"), "region": s.get("region"), "campus": ("분교" if legal_types[u]=="branch" else "본교") if u in legal_types else s.get("campus"),
                 "special": any(t in s["name"] for t in ("과학기술원", "포항공과", "한국에너지공과"))}
     struct = []
     T = models["consensus"]["t"]

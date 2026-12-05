@@ -1,3 +1,5 @@
+> **2026-12-05 후속 검증:** [공식 2025 명단·기관 배점과 17지표 후보](docs/atlas21/FOLLOWUP_20261205.md). 법적 189개 단위, 평가 후보 154곳. 현재 공식 153곳의 점수·순위는 보존했습니다.
+
 > **2.1 검수·베타 공개:** [모형 비교](https://univ-atlas.databrew.co.kr/#/method/beta) · [보고서 A~F](docs/atlas21/README.md). 기존 153곳의 기본 점수·순위는 보존했습니다.
 
 # 대학의 좌표 | UNIVERSITY ATLAS

@@ -1,3 +1,4 @@
+import AtlasSourceReview from "../components/AtlasSourceReview";
 import { useState } from "react";
 import { useTranslation, Link } from "../lib/i18n";
 import { useData } from "../lib/data";
@@ -24,6 +25,7 @@ export default function AtlasBeta() {
   return <div>
     <PageHead title={t("2.1 모형 비교 · 베타","2.1 model review · beta")} meta={`${A.version} · ${A.n} ${t("개 대학 고정 표본","universities, fixed sample")}`} />
     <Notes><p>{t("현재 공개 CONSENSUS 점수와 순위를 보존한 별도 비교입니다. 공식 모형 변경은 분석 검토 후 확정합니다. PCA·ENTROPY는 교육적 중요도를 추정하지 않는 통계적 비교 모형입니다.","This separate beta preserves published CONSENSUS scores and ranks. An official methodology change requires review. PCA and ENTROPY describe statistical variation, not educational importance.")}</p></Notes>
+    <AtlasSourceReview />
     <Section title="ATLAS AUDIT" sub={`${Q.model_version} · ${Q.executed_at.slice(0,10)}`}>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-sm">{Object.entries(Q.counts).map(([k,v])=><div key={k}>{k}<strong className="block num text-xl">{v.toLocaleString()}</strong></div>)}<div>{t("포함률","Coverage")}<strong className="block num text-xl">{(Q.candidate_coverage*100).toFixed(1)}%</strong></div></div>
       <p className="text-sm mt-3">{t("원자료 셀 대조","Source-cell checks")}: {Q.source_status} · {Q.source_cells.toLocaleString()}. {t("계산 검증 통과는 평가의 절대적 타당성 인증이 아닙니다.","Passing numerical checks does not establish absolute validity of the evaluation.")}</p>
@@ -66,7 +68,7 @@ export default function AtlasBeta() {
       <details className="py-2"><summary>{t("군집은 탐색적 분류","Clusters are exploratory")}</summary><p className="text-sm my-2">{A.clustering.silhouette_by_k.map(x=>`k=${x.k}: ${x.silhouette.toFixed(3)}`).join(" · ")}. {t("k=4는 최댓값이 아닙니다. 서열 라벨을 사용하지 않습니다.","k=4 does not maximize silhouette. Labels do not imply rank.")} Seed ARI min/median {A.clustering.seed_stability.min_ari.toFixed(3)} / {A.clustering.seed_stability.median_ari.toFixed(3)}.</p><svg viewBox="0 0 600 320" className="w-full max-w-2xl" role="img" aria-label="Clusters in principal component space"><path d="M20 160 H580 M300 20 V300" stroke="#cbd5e1"/>{A.clustering.points.map(p=><circle key={p.unit} cx={300+p.pc1*24} cy={160-p.pc2*26} r="3.5" fill={COLORS[p.cluster]} opacity=".7"><title>{tr(A.universities.find(u=>u.unit===p.unit)?.name)} · PC1 {p.pc1.toFixed(2)} / PC2 {p.pc2.toFixed(2)}</title></circle>)}</svg></details>
       <div className="flex flex-wrap gap-4 text-sm underline mt-4">{["analysis","input_matrix","history","quality","candidate","missing_sensitivity","audit_summary"].map(k=><a key={k} href={`${import.meta.env.BASE_URL}data/atlas21/${k}.json`} download>{k}.json</a>)}</div>
     </Section>
-    <Section title={t("공식 모형 검토 후보","Candidate for official-model review")}>
+    <Section title={t("보존된 153개교 표본의 비교 후보","Preserved candidates on the 153-university sample")}>
       <p className="text-sm mb-3">{t("CONSTRAINED를 기본 비교 후보로 추천합니다. 원래 연구 비중을 유지하고 나머지 4개 영역에 잔여 비중을 비례 배분합니다. 학위과정생 비율과 통합 이력 제한을 결합한 엄격 후보는 ","CONSTRAINED is the primary candidate for review: preserve the original research share and allocate the remainder proportionally to the other four domains. The stricter candidate combines degree-student share and lineage restrictions: ")}{C.n}{t("곳입니다. 현재 전체 153곳 순위와 직접 혼동하지 마세요."," universities. Its ranks are distinct from the published 153-university ranking.")}</p>
       <p className="text-sm mb-3">{t("학위과정생 자료는 153곳, 국제 공동연구 결합은 50곳에서 확보했습니다. 외국인 교수·유학생 학업 유지·졸업 성과와 학문계열 보정은 미확보입니다. 단일 유학생 비율은 국제 교육의 질을 증명하지 않습니다.","Degree-student data cover 153 universities; the coauthorship combination covers 50. Foreign faculty, retention, graduation outcomes and discipline adjustment remain unavailable. Student share alone does not establish international educational quality.")}</p>
       <details><summary>{t("엄격 후보 TOP 30","Strict candidate top 30")} ({C.n})</summary><table className="data"><thead><tr><th>{tr("대학")}</th><th>{tr("순위")}</th><th>{t("기존 전체 / 동일 표본","Baseline global / common sample")}</th></tr></thead><tbody>{[...C.rows].sort((a,b)=>a.rank-b.rank).slice(0,30).map(r=><tr key={r.unit}><td>{tr(r.name)}</td><td>{r.rank}</td><td>{r.baseline_global_rank} / {r.baseline_common_rank}</td></tr>)}</tbody></table></details>

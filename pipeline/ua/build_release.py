@@ -31,7 +31,7 @@ def iso_of(links, key):
 def copy_reviewed_beta(reviewed, fresh):
     """Ignore JSON object ordering, but require exactly unchanged reviewed values."""
     import hashlib
-    unchanged = reviewed.exists() and all((reviewed/name).exists() and read_json(reviewed/name)==read_json(fresh/name) for name in ["input_matrix.json","history.json"])
+    unchanged = reviewed.exists() and all((reviewed/name).exists() and read_json(reviewed/name)==read_json(fresh/name) for name in ["input_matrix.json","history.json","source_review.json"])
     if unchanged and (reviewed/"quality.json").exists():
         source_review=read_json(reviewed/"quality.json")
         unchanged=all(hashlib.sha256((config.ROOT/entry['file'].replace('\\','/')).read_bytes()).hexdigest()==entry['sha256'] for entry in source_review['source_cells']['files'])
@@ -491,6 +491,8 @@ def main():
     from . import atlas21_analysis, atlas21_history
     atlas21_analysis.main(STAGING)
     atlas21_history.main(STAGING)
+    from . import atlas21_source_review
+    atlas21_source_review.main(STAGING)
     # Other beta outputs must be deliberately regenerated for the same snapshot.
     # Keep reviewed candidates only while the input-matrix fingerprint is unchanged.
     reviewed = config.RELEASE / "atlas21"

@@ -10,7 +10,7 @@ const ALL_DOM_KO: Record<string, string> = {
   ...DOMAIN_KO,
   reputation: "평판조사",
   awards: "교수·동문 수상",
-  size: "규모 보정",
+  size: "복합 1인당 학술성과(기존 분류)",
   industry: "산학협력",
 };
 
@@ -64,6 +64,7 @@ export default function AtlasMethod() {
 
       <p className="py-4 text-sm"><Link className="underline text-accent" to="/method/beta">{tr("2.1 모형 비교·검수 결과 보기")} →</Link></p>
       <Notes><p>{tr("지역 표기는 수집 당시 행정구역 기준입니다. 전남광주는 2026년 통합 이후 원자료 라벨이며, 2025년 당시 통계 경계와 다를 수 있습니다.")}</p><p>{tr("기관 방법론의 공통 영역 재분류에는 해석이 들어갑니다. ARWU의 PCP는 복합 1인당 학술성과이고, CWUR의 동문 취업성과는 현재 졸업생 취업률과 다른 개념입니다. 세부 재분류 검토는 베타 보고서에 공개합니다.")}</p></Notes>
+      <Notes><p>{tr("아래 가중치 표는 보존된 기본 모형의 기록입니다. size 키의 ARWU PCP는 복합 1인당 학술성과이며, 총량 추가 변형이 PCP를 재현하는 것은 아닙니다. 최신 원문 배점 검증과 분류는 2.1 베타에서 확인할 수 있습니다.")}</p></Notes>
       <AtlasReproducibility />
 
       <Section

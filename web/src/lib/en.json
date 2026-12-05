@@ -3817,5 +3817,11 @@
   "ATLAS 평가 제외": "Excluded from ATLAS evaluation",
   "필수 지표 미확보": "Required indicators are unavailable",
   "평가 대상 및 제외 사유": "Eligibility and exclusion reasons",
-  "영역별 전년 순위는 미산출입니다.": "Prior-year ranks for individual domains have not been calculated."
+  "영역별 전년 순위는 미산출입니다.": "Prior-year ranks for individual domains have not been calculated.",
+  "대학 유형은 교육부 2025년 4월 1일의 법적 분교 구분을 적용합니다.": "University types use the Ministry’s legal branch classification as of April 1, 2025.",
+  "기존 153곳의 기본 점수·순위를 보존한 표입니다.": "This table preserves baseline scores and ranks for 153 universities.",
+  "공식 2025 모집단 189곳의 새 베타 비교": "New beta based on the official 189-university population for 2025",
+  "보존된 193개 후보 기준 · 공식 2025 모집단은 베타에서 별도 공개": "Preserved set of 193 candidates · the official 2025 population is presented separately in beta",
+  "복합 1인당 학술성과(기존 분류)": "Composite per-capita academic performance (legacy classification)",
+  "아래 가중치 표는 보존된 기본 모형의 기록입니다. size 키의 ARWU PCP는 복합 1인당 학술성과이며, 총량 추가 변형이 PCP를 재현하는 것은 아닙니다. 최신 원문 배점 검증과 분류는 2.1 베타에서 확인할 수 있습니다.": "The weight table below records the preserved baseline. ARWU PCP, stored under the legacy size key, is composite per-capita academic performance. The total-volume variant does not reproduce PCP. Updated source-weight verification and classification appear in the 2.1 beta."
 }

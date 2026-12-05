@@ -1,0 +1,2980 @@
+{
+  "reference_date": "2025-04-01",
+  "source_extract_date": "2025-08-29",
+  "retrieved_at": "2026-12-05",
+  "source_url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=337&boardSeq=104846&lev=0&m=0303&s=moe",
+  "source_download_url": "https://www.moe.go.kr/boardCnts/fileDown.do?m=0303&s=moe&fileSeq=49bb6fe19d5d751dca16bf1eddc73956",
+  "source_sha256": "2ef40dc4a0cdb0d8725e634b98093c40142160fbe8893494cdb12597d881abae",
+  "source_license": "KOGL Type 2; original workbook is linked rather than republished",
+  "unit_definition": "Ministry KEDI school code + legally separate branch flag; main-campus sites are merged within the school. Include existing/new/name-change rows; exclude closed rows.",
+  "n": 189,
+  "branch_n": 5,
+  "records": [
+    {
+      "kedi_code": "51001000",
+      "unit_kind": "main",
+      "unit": "0000001",
+      "name_as_of_2025": "국립강릉원주대학교",
+      "display_name": "국립강릉원주대학교",
+      "academy_name": "국립강릉원주대학교",
+      "members_2025": [
+        "0000001",
+        "0000002"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51002000",
+      "unit_kind": "main",
+      "unit": "0000003",
+      "name_as_of_2025": "강원대학교",
+      "display_name": "강원대학교",
+      "academy_name": "강원대학교",
+      "members_2025": [
+        "0000003",
+        "0000004"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51003000",
+      "unit_kind": "main",
+      "unit": "0000005",
+      "name_as_of_2025": "경북대학교",
+      "display_name": "경북대학교",
+      "academy_name": "경북대학교",
+      "members_2025": [
+        "0000005"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)",
+        "본교(제3캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51004000",
+      "unit_kind": "main",
+      "unit": "0000007",
+      "name_as_of_2025": "경상국립대학교",
+      "display_name": "경상국립대학교",
+      "academy_name": "경상국립대학교",
+      "members_2025": [
+        "0000007"
+      ],
+      "ministry_campuses": [
+        "본교(제3캠퍼스)",
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51005000",
+      "unit_kind": "main",
+      "unit": "0000008",
+      "name_as_of_2025": "국립공주대학교",
+      "display_name": "국립공주대학교",
+      "academy_name": "국립공주대학교",
+      "members_2025": [
+        "0000008"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)",
+        "본교(제3캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51006000",
+      "unit_kind": "main",
+      "unit": "0000009",
+      "name_as_of_2025": "국립군산대학교",
+      "display_name": "국립군산대학교",
+      "academy_name": "국립군산대학교",
+      "members_2025": [
+        "0000009"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51007000",
+      "unit_kind": "main",
+      "unit": "0000010",
+      "name_as_of_2025": "국립금오공과대학교",
+      "display_name": "국립금오공과대학교",
+      "academy_name": "국립금오공과대학교",
+      "members_2025": [
+        "0000010"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51008000",
+      "unit_kind": "main",
+      "unit": "0000011",
+      "name_as_of_2025": "국립목포대학교",
+      "display_name": "국립목포대학교",
+      "academy_name": "국립목포대학교",
+      "members_2025": [
+        "0000011"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51009000",
+      "unit_kind": "main",
+      "unit": "0000012",
+      "name_as_of_2025": "국립목포해양대학교",
+      "display_name": "국립목포해양대학교",
+      "academy_name": "국립목포해양대학교",
+      "members_2025": [
+        "0000012"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51010000",
+      "unit_kind": "main",
+      "unit": "0000013",
+      "name_as_of_2025": "국립부경대학교",
+      "display_name": "국립부경대학교",
+      "academy_name": "국립부경대학교",
+      "members_2025": [
+        "0000013"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51011000",
+      "unit_kind": "main",
+      "unit": "0000014",
+      "name_as_of_2025": "부산대학교",
+      "display_name": "부산대학교",
+      "academy_name": "부산대학교",
+      "members_2025": [
+        "0000014"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)",
+        "본교(제3캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51012000",
+      "unit_kind": "main",
+      "unit": "0000019",
+      "name_as_of_2025": "서울대학교",
+      "display_name": "서울대학교",
+      "academy_name": "서울대학교",
+      "members_2025": [
+        "0000019"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)",
+        "본교(제3캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51013000",
+      "unit_kind": "main",
+      "unit": "0000020",
+      "name_as_of_2025": "국립순천대학교",
+      "display_name": "국립순천대학교",
+      "academy_name": "국립순천대학교",
+      "members_2025": [
+        "0000020"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51014000",
+      "unit_kind": "main",
+      "unit": "0000021",
+      "name_as_of_2025": "국립경국대학교",
+      "display_name": "국립경국대학교",
+      "academy_name": "국립경국대학교",
+      "members_2025": [
+        "0000021"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51016000",
+      "unit_kind": "main",
+      "unit": "0000023",
+      "name_as_of_2025": "전남대학교",
+      "display_name": "전남대학교",
+      "academy_name": "전남대학교",
+      "members_2025": [
+        "0000023",
+        "0000024"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51017000",
+      "unit_kind": "main",
+      "unit": "0000025",
+      "name_as_of_2025": "전북대학교",
+      "display_name": "전북대학교",
+      "academy_name": "전북대학교",
+      "members_2025": [
+        "0000025"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51018000",
+      "unit_kind": "main",
+      "unit": "0000027",
+      "name_as_of_2025": "제주대학교",
+      "display_name": "제주대학교",
+      "academy_name": "제주대학교",
+      "members_2025": [
+        "0000027"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51019000",
+      "unit_kind": "main",
+      "unit": "0000028",
+      "name_as_of_2025": "국립창원대학교",
+      "display_name": "국립창원대학교",
+      "academy_name": "국립창원대학교",
+      "members_2025": [
+        "0000028"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51020000",
+      "unit_kind": "main",
+      "unit": "0000029",
+      "name_as_of_2025": "충남대학교",
+      "display_name": "충남대학교",
+      "academy_name": "충남대학교",
+      "members_2025": [
+        "0000029"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51021000",
+      "unit_kind": "main",
+      "unit": "0000030",
+      "name_as_of_2025": "충북대학교",
+      "display_name": "충북대학교",
+      "academy_name": "충북대학교",
+      "members_2025": [
+        "0000030"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51022000",
+      "unit_kind": "main",
+      "unit": "0000031",
+      "name_as_of_2025": "한국교원대학교",
+      "display_name": "한국교원대학교",
+      "academy_name": "한국교원대학교",
+      "members_2025": [
+        "0000031"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51023000",
+      "unit_kind": "main",
+      "unit": "0000032",
+      "name_as_of_2025": "한국체육대학교",
+      "display_name": "한국체육대학교",
+      "academy_name": "한국체육대학교",
+      "members_2025": [
+        "0000032"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51024000",
+      "unit_kind": "main",
+      "unit": "0000033",
+      "name_as_of_2025": "국립한국해양대학교",
+      "display_name": "국립한국해양대학교",
+      "academy_name": "국립한국해양대학교",
+      "members_2025": [
+        "0000033"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51025000",
+      "unit_kind": "main",
+      "unit": "0000034",
+      "name_as_of_2025": "국립한국교통대학교",
+      "display_name": "국립한국교통대학교",
+      "academy_name": "국립한국교통대학교",
+      "members_2025": [
+        "0000034"
+      ],
+      "ministry_campuses": [
+        "본교(제3캠퍼스)",
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51027000",
+      "unit_kind": "main",
+      "unit": "0000036",
+      "name_as_of_2025": "서울과학기술대학교",
+      "display_name": "서울과학기술대학교",
+      "academy_name": "서울과학기술대학교",
+      "members_2025": [
+        "0000036"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51028000",
+      "unit_kind": "main",
+      "unit": "0000037",
+      "name_as_of_2025": "한경국립대학교",
+      "display_name": "한경국립대학교",
+      "academy_name": "한경국립대학교",
+      "members_2025": [
+        "0000037"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "51030000",
+      "unit_kind": "main",
+      "unit": "0000039",
+      "name_as_of_2025": "국립한밭대학교",
+      "display_name": "국립한밭대학교",
+      "academy_name": "국립한밭대학교",
+      "members_2025": [
+        "0000039"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "52001000",
+      "unit_kind": "main",
+      "unit": "0000040",
+      "name_as_of_2025": "서울시립대학교",
+      "display_name": "서울시립대학교",
+      "academy_name": "서울시립대학교",
+      "members_2025": [
+        "0000040"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "52002000",
+      "unit_kind": "main",
+      "unit": "0002660",
+      "name_as_of_2025": "인천대학교",
+      "display_name": "인천대학교",
+      "academy_name": "인천대학교",
+      "members_2025": [
+        "0002660"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53001000",
+      "unit_kind": "main",
+      "unit": "0002748",
+      "name_as_of_2025": "가야대학교",
+      "display_name": "가야대학교",
+      "academy_name": "가야대학교(김해)",
+      "members_2025": [
+        "0002748",
+        "0002749"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "explicit campus/code crosswalk"
+    },
+    {
+      "kedi_code": "53003000",
+      "unit_kind": "main",
+      "unit": "0000046",
+      "name_as_of_2025": "가톨릭대학교",
+      "display_name": "가톨릭대학교",
+      "academy_name": "가톨릭대학교",
+      "members_2025": [
+        "0000046",
+        "0000048",
+        "0000049"
+      ],
+      "ministry_campuses": [
+        "본교(제3캠퍼스)",
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53004000",
+      "unit_kind": "main",
+      "unit": "0000050",
+      "name_as_of_2025": "감리교신학대학교",
+      "display_name": "감리교신학대학교",
+      "academy_name": "감리교신학대학교",
+      "members_2025": [
+        "0000050"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53005000",
+      "unit_kind": "main",
+      "unit": "0000051",
+      "name_as_of_2025": "강남대학교",
+      "display_name": "강남대학교",
+      "academy_name": "강남대학교",
+      "members_2025": [
+        "0000051"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53006000",
+      "unit_kind": "branch",
+      "unit": "0000053",
+      "name_as_of_2025": "건국대학교",
+      "display_name": "건국대학교(글로컬)",
+      "academy_name": "건국대학교(글로컬)",
+      "members_2025": [
+        "0000053"
+      ],
+      "ministry_campuses": [
+        "분교(제1캠퍼스)"
+      ],
+      "basis": "explicit campus/code crosswalk"
+    },
+    {
+      "kedi_code": "53006000",
+      "unit_kind": "main",
+      "unit": "0000052",
+      "name_as_of_2025": "건국대학교",
+      "display_name": "건국대학교",
+      "academy_name": "건국대학교",
+      "members_2025": [
+        "0000052"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53007000",
+      "unit_kind": "main",
+      "unit": "0000054",
+      "name_as_of_2025": "건양대학교",
+      "display_name": "건양대학교",
+      "academy_name": "건양대학교",
+      "members_2025": [
+        "0000054",
+        "0000055"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53008000",
+      "unit_kind": "main",
+      "unit": "0000056",
+      "name_as_of_2025": "경기대학교",
+      "display_name": "경기대학교",
+      "academy_name": "경기대학교",
+      "members_2025": [
+        "0000056",
+        "0000058"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53009000",
+      "unit_kind": "main",
+      "unit": "0000059",
+      "name_as_of_2025": "경남대학교",
+      "display_name": "경남대학교",
+      "academy_name": "경남대학교",
+      "members_2025": [
+        "0000059"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53010000",
+      "unit_kind": "main",
+      "unit": "0000060",
+      "name_as_of_2025": "경동대학교",
+      "display_name": "경동대학교",
+      "academy_name": "경동대학교",
+      "members_2025": [
+        "0000060",
+        "0002574",
+        "0002744"
+      ],
+      "ministry_campuses": [
+        "본교(제4캠퍼스)",
+        "본교(제3캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53011000",
+      "unit_kind": "main",
+      "unit": "0000061",
+      "name_as_of_2025": "대구한의대학교",
+      "display_name": "대구한의대학교",
+      "academy_name": "대구한의대학교",
+      "members_2025": [
+        "0000061"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53012000",
+      "unit_kind": "main",
+      "unit": "0000062",
+      "name_as_of_2025": "경성대학교",
+      "display_name": "경성대학교",
+      "academy_name": "경성대학교",
+      "members_2025": [
+        "0000062"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53013000",
+      "unit_kind": "main",
+      "unit": "0000063",
+      "name_as_of_2025": "가천대학교",
+      "display_name": "가천대학교",
+      "academy_name": "가천대학교",
+      "members_2025": [
+        "0000063"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53014000",
+      "unit_kind": "main",
+      "unit": "0000064",
+      "name_as_of_2025": "경일대학교",
+      "display_name": "경일대학교",
+      "academy_name": "경일대학교",
+      "members_2025": [
+        "0000064"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53015000",
+      "unit_kind": "main",
+      "unit": "0000065",
+      "name_as_of_2025": "신경주대학교",
+      "display_name": "신경주대학교",
+      "academy_name": "신경주대학교",
+      "members_2025": [
+        "0000065"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53016000",
+      "unit_kind": "main",
+      "unit": "0000066",
+      "name_as_of_2025": "경희대학교",
+      "display_name": "경희대학교",
+      "academy_name": "경희대학교",
+      "members_2025": [
+        "0000066"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53017000",
+      "unit_kind": "main",
+      "unit": "0000068",
+      "name_as_of_2025": "계명대학교",
+      "display_name": "계명대학교",
+      "academy_name": "계명대학교",
+      "members_2025": [
+        "0000068"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53018000",
+      "unit_kind": "branch",
+      "unit": "0000070",
+      "name_as_of_2025": "고려대학교 세종캠퍼스",
+      "display_name": "고려대학교(세종)",
+      "academy_name": "고려대학교(세종)",
+      "members_2025": [
+        "0000070"
+      ],
+      "ministry_campuses": [
+        "분교(제1캠퍼스)"
+      ],
+      "basis": "explicit campus/code crosswalk"
+    },
+    {
+      "kedi_code": "53018000",
+      "unit_kind": "main",
+      "unit": "0000069",
+      "name_as_of_2025": "고려대학교",
+      "display_name": "고려대학교",
+      "academy_name": "고려대학교",
+      "members_2025": [
+        "0000069"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53019000",
+      "unit_kind": "main",
+      "unit": "0000071",
+      "name_as_of_2025": "고신대학교",
+      "display_name": "고신대학교",
+      "academy_name": "고신대학교",
+      "members_2025": [
+        "0000071"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53020000",
+      "unit_kind": "main",
+      "unit": "0000072",
+      "name_as_of_2025": "가톨릭관동대학교",
+      "display_name": "가톨릭관동대학교",
+      "academy_name": "가톨릭관동대학교",
+      "members_2025": [
+        "0000072"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53021000",
+      "unit_kind": "main",
+      "unit": "0000073",
+      "name_as_of_2025": "광신대학교",
+      "display_name": "광신대학교",
+      "academy_name": "광신대학교",
+      "members_2025": [
+        "0000073"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53022000",
+      "unit_kind": "main",
+      "unit": "0000074",
+      "name_as_of_2025": "광운대학교",
+      "display_name": "광운대학교",
+      "academy_name": "광운대학교",
+      "members_2025": [
+        "0000074"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53023000",
+      "unit_kind": "main",
+      "unit": "0000075",
+      "name_as_of_2025": "광주가톨릭대학교",
+      "display_name": "광주가톨릭대학교",
+      "academy_name": "광주가톨릭대학교",
+      "members_2025": [
+        "0000075"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53024000",
+      "unit_kind": "main",
+      "unit": "0000076",
+      "name_as_of_2025": "광주여자대학교",
+      "display_name": "광주여자대학교",
+      "academy_name": "광주여자대학교",
+      "members_2025": [
+        "0000076"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53026000",
+      "unit_kind": "main",
+      "unit": "0000078",
+      "name_as_of_2025": "국민대학교",
+      "display_name": "국민대학교",
+      "academy_name": "국민대학교",
+      "members_2025": [
+        "0000078"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53027000",
+      "unit_kind": "main",
+      "unit": "0000079",
+      "name_as_of_2025": "강서대학교",
+      "display_name": "강서대학교",
+      "academy_name": "강서대학교",
+      "members_2025": [
+        "0000079"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53028000",
+      "unit_kind": "main",
+      "unit": "0000080",
+      "name_as_of_2025": "극동대학교",
+      "display_name": "극동대학교",
+      "academy_name": "극동대학교",
+      "members_2025": [
+        "0000080"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53029000",
+      "unit_kind": "main",
+      "unit": "0000081",
+      "name_as_of_2025": "나사렛대학교",
+      "display_name": "나사렛대학교",
+      "academy_name": "나사렛대학교",
+      "members_2025": [
+        "0000081"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53030000",
+      "unit_kind": "main",
+      "unit": "0000082",
+      "name_as_of_2025": "단국대학교",
+      "display_name": "단국대학교",
+      "academy_name": "단국대학교",
+      "members_2025": [
+        "0000082",
+        "0002726"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53031000",
+      "unit_kind": "main",
+      "unit": "0000084",
+      "name_as_of_2025": "대구대학교",
+      "display_name": "대구대학교",
+      "academy_name": "대구대학교",
+      "members_2025": [
+        "0000084"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53032000",
+      "unit_kind": "main",
+      "unit": "0000087",
+      "name_as_of_2025": "대구예술대학교",
+      "display_name": "대구예술대학교",
+      "academy_name": "대구예술대학교",
+      "members_2025": [
+        "0000087"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53033000",
+      "unit_kind": "main",
+      "unit": "0000088",
+      "name_as_of_2025": "대구가톨릭대학교",
+      "display_name": "대구가톨릭대학교",
+      "academy_name": "대구가톨릭대학교",
+      "members_2025": [
+        "0000088"
+      ],
+      "ministry_campuses": [
+        "본교(제3캠퍼스)",
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53034000",
+      "unit_kind": "main",
+      "unit": "0000092",
+      "name_as_of_2025": "세한대학교",
+      "display_name": "세한대학교",
+      "academy_name": "세한대학교",
+      "members_2025": [
+        "0000092"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53035000",
+      "unit_kind": "main",
+      "unit": "0000093",
+      "name_as_of_2025": "대신대학교",
+      "display_name": "대신대학교",
+      "academy_name": "대신대학교",
+      "members_2025": [
+        "0000093"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53036000",
+      "unit_kind": "main",
+      "unit": "0000094",
+      "name_as_of_2025": "대전가톨릭대학교",
+      "display_name": "대전가톨릭대학교",
+      "academy_name": "대전가톨릭대학교",
+      "members_2025": [
+        "0000094"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53037000",
+      "unit_kind": "main",
+      "unit": "0000095",
+      "name_as_of_2025": "대전대학교",
+      "display_name": "대전대학교",
+      "academy_name": "대전대학교",
+      "members_2025": [
+        "0000095"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53038000",
+      "unit_kind": "main",
+      "unit": "0000097",
+      "name_as_of_2025": "대진대학교",
+      "display_name": "대진대학교",
+      "academy_name": "대진대학교",
+      "members_2025": [
+        "0000097"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53039000",
+      "unit_kind": "main",
+      "unit": "0000098",
+      "name_as_of_2025": "서울기독대학교",
+      "display_name": "서울기독대학교",
+      "academy_name": "서울기독대학교",
+      "members_2025": [
+        "0000098"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53040000",
+      "unit_kind": "main",
+      "unit": "0000099",
+      "name_as_of_2025": "덕성여자대학교",
+      "display_name": "덕성여자대학교",
+      "academy_name": "덕성여자대학교",
+      "members_2025": [
+        "0000099"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53041000",
+      "unit_kind": "branch",
+      "unit": "0000101",
+      "name_as_of_2025": "동국대학교",
+      "display_name": "동국대학교(WISE)",
+      "academy_name": "동국대학교(WISE)",
+      "members_2025": [
+        "0000101"
+      ],
+      "ministry_campuses": [
+        "분교(제1캠퍼스)"
+      ],
+      "basis": "explicit campus/code crosswalk"
+    },
+    {
+      "kedi_code": "53041000",
+      "unit_kind": "main",
+      "unit": "0000100",
+      "name_as_of_2025": "동국대학교",
+      "display_name": "동국대학교",
+      "academy_name": "동국대학교",
+      "members_2025": [
+        "0000100"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53042000",
+      "unit_kind": "main",
+      "unit": "0000102",
+      "name_as_of_2025": "동덕여자대학교",
+      "display_name": "동덕여자대학교",
+      "academy_name": "동덕여자대학교",
+      "members_2025": [
+        "0000102"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53043000",
+      "unit_kind": "main",
+      "unit": "0000103",
+      "name_as_of_2025": "동서대학교",
+      "display_name": "동서대학교",
+      "academy_name": "동서대학교",
+      "members_2025": [
+        "0000103"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53044000",
+      "unit_kind": "main",
+      "unit": "0000104",
+      "name_as_of_2025": "동신대학교",
+      "display_name": "동신대학교",
+      "academy_name": "동신대학교",
+      "members_2025": [
+        "0000104"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53045000",
+      "unit_kind": "main",
+      "unit": "0000105",
+      "name_as_of_2025": "동아대학교",
+      "display_name": "동아대학교",
+      "academy_name": "동아대학교",
+      "members_2025": [
+        "0000105"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53046000",
+      "unit_kind": "main",
+      "unit": "0000106",
+      "name_as_of_2025": "동양대학교",
+      "display_name": "동양대학교",
+      "academy_name": "동양대학교",
+      "members_2025": [
+        "0000106"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53047000",
+      "unit_kind": "main",
+      "unit": "0000107",
+      "name_as_of_2025": "동의대학교",
+      "display_name": "동의대학교",
+      "academy_name": "동의대학교",
+      "members_2025": [
+        "0000107"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53048000",
+      "unit_kind": "main",
+      "unit": "0000108",
+      "name_as_of_2025": "루터대학교",
+      "display_name": "루터대학교",
+      "academy_name": "루터대학교",
+      "members_2025": [
+        "0000108"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53049000",
+      "unit_kind": "main",
+      "unit": "0000109",
+      "name_as_of_2025": "명지대학교",
+      "display_name": "명지대학교",
+      "academy_name": "명지대학교",
+      "members_2025": [
+        "0000109",
+        "0000111"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53050000",
+      "unit_kind": "main",
+      "unit": "0000112",
+      "name_as_of_2025": "목원대학교",
+      "display_name": "목원대학교",
+      "academy_name": "목원대학교",
+      "members_2025": [
+        "0000112"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53051000",
+      "unit_kind": "main",
+      "unit": "0000113",
+      "name_as_of_2025": "배재대학교",
+      "display_name": "배재대학교",
+      "academy_name": "배재대학교",
+      "members_2025": [
+        "0000113"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53052000",
+      "unit_kind": "main",
+      "unit": "0000114",
+      "name_as_of_2025": "부산가톨릭대학교",
+      "display_name": "부산가톨릭대학교",
+      "academy_name": "부산가톨릭대학교",
+      "members_2025": [
+        "0000114"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53053000",
+      "unit_kind": "main",
+      "unit": "0000115",
+      "name_as_of_2025": "부산외국어대학교",
+      "display_name": "부산외국어대학교",
+      "academy_name": "부산외국어대학교",
+      "members_2025": [
+        "0000115"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53054000",
+      "unit_kind": "main",
+      "unit": "0000116",
+      "name_as_of_2025": "삼육대학교",
+      "display_name": "삼육대학교",
+      "academy_name": "삼육대학교",
+      "members_2025": [
+        "0000116"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53055000",
+      "unit_kind": "main",
+      "unit": "0000117",
+      "name_as_of_2025": "상명대학교",
+      "display_name": "상명대학교",
+      "academy_name": "상명대학교",
+      "members_2025": [
+        "0000117",
+        "0002959"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53056000",
+      "unit_kind": "main",
+      "unit": "0000119",
+      "name_as_of_2025": "상지대학교",
+      "display_name": "상지대학교",
+      "academy_name": "상지대학교",
+      "members_2025": [
+        "0000119"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53057000",
+      "unit_kind": "main",
+      "unit": "0000120",
+      "name_as_of_2025": "서강대학교",
+      "display_name": "서강대학교",
+      "academy_name": "서강대학교",
+      "members_2025": [
+        "0000120"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53058000",
+      "unit_kind": "main",
+      "unit": "0000121",
+      "name_as_of_2025": "서경대학교",
+      "display_name": "서경대학교",
+      "academy_name": "서경대학교",
+      "members_2025": [
+        "0000121"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53060000",
+      "unit_kind": "main",
+      "unit": "0000125",
+      "name_as_of_2025": "서울신학대학교",
+      "display_name": "서울신학대학교",
+      "academy_name": "서울신학대학교",
+      "members_2025": [
+        "0000125"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53061000",
+      "unit_kind": "main",
+      "unit": "0000126",
+      "name_as_of_2025": "서울여자대학교",
+      "display_name": "서울여자대학교",
+      "academy_name": "서울여자대학교",
+      "members_2025": [
+        "0000126"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53062000",
+      "unit_kind": "main",
+      "unit": "0000127",
+      "name_as_of_2025": "서울장신대학교",
+      "display_name": "서울장신대학교",
+      "academy_name": "서울장신대학교",
+      "members_2025": [
+        "0000127"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53063000",
+      "unit_kind": "main",
+      "unit": "0000128",
+      "name_as_of_2025": "서원대학교",
+      "display_name": "서원대학교",
+      "academy_name": "서원대학교",
+      "members_2025": [
+        "0000128"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53064000",
+      "unit_kind": "main",
+      "unit": "0000129",
+      "name_as_of_2025": "선문대학교",
+      "display_name": "선문대학교",
+      "academy_name": "선문대학교",
+      "members_2025": [
+        "0000129"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53065000",
+      "unit_kind": "main",
+      "unit": "0000131",
+      "name_as_of_2025": "성결대학교",
+      "display_name": "성결대학교",
+      "academy_name": "성결대학교",
+      "members_2025": [
+        "0000131"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53066000",
+      "unit_kind": "main",
+      "unit": "0000132",
+      "name_as_of_2025": "성공회대학교",
+      "display_name": "성공회대학교",
+      "academy_name": "성공회대학교",
+      "members_2025": [
+        "0000132"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53067000",
+      "unit_kind": "main",
+      "unit": "0000133",
+      "name_as_of_2025": "성균관대학교",
+      "display_name": "성균관대학교",
+      "academy_name": "성균관대학교",
+      "members_2025": [
+        "0000133"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53068000",
+      "unit_kind": "main",
+      "unit": "0000136",
+      "name_as_of_2025": "성신여자대학교",
+      "display_name": "성신여자대학교",
+      "academy_name": "성신여자대학교",
+      "members_2025": [
+        "0000136"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53069000",
+      "unit_kind": "main",
+      "unit": "0000137",
+      "name_as_of_2025": "세명대학교",
+      "display_name": "세명대학교",
+      "academy_name": "세명대학교",
+      "members_2025": [
+        "0000137"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53070000",
+      "unit_kind": "main",
+      "unit": "0000138",
+      "name_as_of_2025": "세종대학교",
+      "display_name": "세종대학교",
+      "academy_name": "세종대학교",
+      "members_2025": [
+        "0000138"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53071000",
+      "unit_kind": "main",
+      "unit": "0000139",
+      "name_as_of_2025": "수원가톨릭대학교",
+      "display_name": "수원가톨릭대학교",
+      "academy_name": "수원가톨릭대학교",
+      "members_2025": [
+        "0000139"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53072000",
+      "unit_kind": "main",
+      "unit": "0000140",
+      "name_as_of_2025": "수원대학교",
+      "display_name": "수원대학교",
+      "academy_name": "수원대학교",
+      "members_2025": [
+        "0000140"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53073000",
+      "unit_kind": "main",
+      "unit": "0000141",
+      "name_as_of_2025": "숙명여자대학교",
+      "display_name": "숙명여자대학교",
+      "academy_name": "숙명여자대학교",
+      "members_2025": [
+        "0000141"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53074000",
+      "unit_kind": "main",
+      "unit": "0000142",
+      "name_as_of_2025": "순천향대학교",
+      "display_name": "순천향대학교",
+      "academy_name": "순천향대학교",
+      "members_2025": [
+        "0000142"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53075000",
+      "unit_kind": "main",
+      "unit": "0000143",
+      "name_as_of_2025": "숭실대학교",
+      "display_name": "숭실대학교",
+      "academy_name": "숭실대학교",
+      "members_2025": [
+        "0000143"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53076000",
+      "unit_kind": "main",
+      "unit": "0000144",
+      "name_as_of_2025": "신라대학교",
+      "display_name": "신라대학교",
+      "academy_name": "신라대학교",
+      "members_2025": [
+        "0000144"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53077000",
+      "unit_kind": "main",
+      "unit": "0000145",
+      "name_as_of_2025": "아신대학교",
+      "display_name": "아신대학교",
+      "academy_name": "아신대학교",
+      "members_2025": [
+        "0000145"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53078000",
+      "unit_kind": "main",
+      "unit": "0000146",
+      "name_as_of_2025": "아주대학교",
+      "display_name": "아주대학교",
+      "academy_name": "아주대학교",
+      "members_2025": [
+        "0000146"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53079000",
+      "unit_kind": "main",
+      "unit": "0000147",
+      "name_as_of_2025": "안양대학교",
+      "display_name": "안양대학교",
+      "academy_name": "안양대학교",
+      "members_2025": [
+        "0000147",
+        "0000148"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53080000",
+      "unit_kind": "branch",
+      "unit": "0000150",
+      "name_as_of_2025": "연세대학교 미래캠퍼스",
+      "display_name": "연세대학교(미래)",
+      "academy_name": "연세대학교(미래)",
+      "members_2025": [
+        "0000150"
+      ],
+      "ministry_campuses": [
+        "분교(제1캠퍼스)"
+      ],
+      "basis": "explicit campus/code crosswalk"
+    },
+    {
+      "kedi_code": "53080000",
+      "unit_kind": "main",
+      "unit": "0000149",
+      "name_as_of_2025": "연세대학교",
+      "display_name": "연세대학교",
+      "academy_name": "연세대학교",
+      "members_2025": [
+        "0000149"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53081000",
+      "unit_kind": "main",
+      "unit": "0000151",
+      "name_as_of_2025": "영남대학교",
+      "display_name": "영남대학교",
+      "academy_name": "영남대학교",
+      "members_2025": [
+        "0000151"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53082000",
+      "unit_kind": "main",
+      "unit": "0000153",
+      "name_as_of_2025": "영남신학대학교",
+      "display_name": "영남신학대학교",
+      "academy_name": "영남신학대학교",
+      "members_2025": [
+        "0000153"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53083000",
+      "unit_kind": "main",
+      "unit": "0000154",
+      "name_as_of_2025": "유원대학교",
+      "display_name": "유원대학교",
+      "academy_name": "유원대학교",
+      "members_2025": [
+        "0000154"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53084000",
+      "unit_kind": "main",
+      "unit": "0000155",
+      "name_as_of_2025": "영산선학대학교",
+      "display_name": "영산선학대학교",
+      "academy_name": "영산선학대학교",
+      "members_2025": [
+        "0000155"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53085000",
+      "unit_kind": "main",
+      "unit": "0000156",
+      "name_as_of_2025": "용인대학교",
+      "display_name": "용인대학교",
+      "academy_name": "용인대학교",
+      "members_2025": [
+        "0000156"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53086000",
+      "unit_kind": "main",
+      "unit": "0000157",
+      "name_as_of_2025": "우석대학교",
+      "display_name": "우석대학교",
+      "academy_name": "우석대학교",
+      "members_2025": [
+        "0000157"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53087000",
+      "unit_kind": "main",
+      "unit": "0000158",
+      "name_as_of_2025": "울산대학교",
+      "display_name": "울산대학교",
+      "academy_name": "울산대학교",
+      "members_2025": [
+        "0000158"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53088000",
+      "unit_kind": "main",
+      "unit": "0000159",
+      "name_as_of_2025": "원광대학교",
+      "display_name": "원광대학교",
+      "academy_name": "원광대학교",
+      "members_2025": [
+        "0000159"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53089000",
+      "unit_kind": "main",
+      "unit": "0000160",
+      "name_as_of_2025": "위덕대학교",
+      "display_name": "위덕대학교",
+      "academy_name": "위덕대학교",
+      "members_2025": [
+        "0000160"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53090000",
+      "unit_kind": "main",
+      "unit": "0000161",
+      "name_as_of_2025": "을지대학교",
+      "display_name": "을지대학교",
+      "academy_name": "을지대학교",
+      "members_2025": [
+        "0000161",
+        "0000162",
+        "0002911"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)",
+        "본교(제3캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53091000",
+      "unit_kind": "main",
+      "unit": "0000163",
+      "name_as_of_2025": "이화여자대학교",
+      "display_name": "이화여자대학교",
+      "academy_name": "이화여자대학교",
+      "members_2025": [
+        "0000163"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53092000",
+      "unit_kind": "main",
+      "unit": "0000164",
+      "name_as_of_2025": "인제대학교",
+      "display_name": "인제대학교",
+      "academy_name": "인제대학교",
+      "members_2025": [
+        "0000164",
+        "0000166"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53093000",
+      "unit_kind": "main",
+      "unit": "0000168",
+      "name_as_of_2025": "인천가톨릭대학교",
+      "display_name": "인천가톨릭대학교",
+      "academy_name": "인천가톨릭대학교",
+      "members_2025": [
+        "0000167",
+        "0000168"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53094000",
+      "unit_kind": "main",
+      "unit": "0000169",
+      "name_as_of_2025": "인하대학교",
+      "display_name": "인하대학교",
+      "academy_name": "인하대학교",
+      "members_2025": [
+        "0000169"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53095000",
+      "unit_kind": "main",
+      "unit": "0000170",
+      "name_as_of_2025": "장로회신학대학교",
+      "display_name": "장로회신학대학교",
+      "academy_name": "장로회신학대학교",
+      "members_2025": [
+        "0000170"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53096000",
+      "unit_kind": "main",
+      "unit": "0000171",
+      "name_as_of_2025": "전주대학교",
+      "display_name": "전주대학교",
+      "academy_name": "전주대학교",
+      "members_2025": [
+        "0000171"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53097000",
+      "unit_kind": "main",
+      "unit": "0000172",
+      "name_as_of_2025": "조선대학교",
+      "display_name": "조선대학교",
+      "academy_name": "조선대학교",
+      "members_2025": [
+        "0000172"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53098000",
+      "unit_kind": "main",
+      "unit": "0000173",
+      "name_as_of_2025": "중부대학교",
+      "display_name": "중부대학교",
+      "academy_name": "중부대학교",
+      "members_2025": [
+        "0000173"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53099000",
+      "unit_kind": "main",
+      "unit": "0000175",
+      "name_as_of_2025": "중앙대학교",
+      "display_name": "중앙대학교",
+      "academy_name": "중앙대학교",
+      "members_2025": [
+        "0000174",
+        "0000175"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53100000",
+      "unit_kind": "main",
+      "unit": "0000177",
+      "name_as_of_2025": "중앙승가대학교",
+      "display_name": "중앙승가대학교",
+      "academy_name": "중앙승가대학교",
+      "members_2025": [
+        "0000177"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53101000",
+      "unit_kind": "main",
+      "unit": "0000178",
+      "name_as_of_2025": "백석대학교",
+      "display_name": "백석대학교",
+      "academy_name": "백석대학교",
+      "members_2025": [
+        "0000178"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53102000",
+      "unit_kind": "main",
+      "unit": "0000179",
+      "name_as_of_2025": "청주대학교",
+      "display_name": "청주대학교",
+      "academy_name": "청주대학교",
+      "members_2025": [
+        "0000179"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53103000",
+      "unit_kind": "main",
+      "unit": "0000180",
+      "name_as_of_2025": "총신대학교",
+      "display_name": "총신대학교",
+      "academy_name": "총신대학교",
+      "members_2025": [
+        "0000180"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53104000",
+      "unit_kind": "main",
+      "unit": "0000181",
+      "name_as_of_2025": "추계예술대학교",
+      "display_name": "추계예술대학교",
+      "academy_name": "추계예술대학교",
+      "members_2025": [
+        "0000181"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53105000",
+      "unit_kind": "main",
+      "unit": "0000182",
+      "name_as_of_2025": "한국침례신학대학교",
+      "display_name": "한국침례신학대학교",
+      "academy_name": "한국침례신학대학교",
+      "members_2025": [
+        "0000182"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53106000",
+      "unit_kind": "main",
+      "unit": "0000184",
+      "name_as_of_2025": "칼빈대학교",
+      "display_name": "칼빈대학교",
+      "academy_name": "칼빈대학교",
+      "members_2025": [
+        "0000184"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53108000",
+      "unit_kind": "main",
+      "unit": "0000186",
+      "name_as_of_2025": "평택대학교",
+      "display_name": "평택대학교",
+      "academy_name": "평택대학교",
+      "members_2025": [
+        "0000186"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53109000",
+      "unit_kind": "main",
+      "unit": "0000187",
+      "name_as_of_2025": "차의과학대학교",
+      "display_name": "차의과학대학교",
+      "academy_name": "차의과학대학교",
+      "members_2025": [
+        "0000187"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53110000",
+      "unit_kind": "main",
+      "unit": "0000188",
+      "name_as_of_2025": "포항공과대학교",
+      "display_name": "포항공과대학교",
+      "academy_name": "포항공과대학교",
+      "members_2025": [
+        "0000188"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53111000",
+      "unit_kind": "main",
+      "unit": "0000189",
+      "name_as_of_2025": "한국기술교육대학교",
+      "display_name": "한국기술교육대학교",
+      "academy_name": "한국기술교육대학교",
+      "members_2025": [
+        "0000189"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53112000",
+      "unit_kind": "main",
+      "unit": "0000191",
+      "name_as_of_2025": "한국성서대학교",
+      "display_name": "한국성서대학교",
+      "academy_name": "한국성서대학교",
+      "members_2025": [
+        "0000191"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53113000",
+      "unit_kind": "main",
+      "unit": "0000192",
+      "name_as_of_2025": "한국외국어대학교",
+      "display_name": "한국외국어대학교",
+      "academy_name": "한국외국어대학교",
+      "members_2025": [
+        "0000192"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53114000",
+      "unit_kind": "main",
+      "unit": "0000194",
+      "name_as_of_2025": "한국항공대학교",
+      "display_name": "한국항공대학교",
+      "academy_name": "한국항공대학교",
+      "members_2025": [
+        "0000194"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53115000",
+      "unit_kind": "main",
+      "unit": "0000195",
+      "name_as_of_2025": "한남대학교",
+      "display_name": "한남대학교",
+      "academy_name": "한남대학교",
+      "members_2025": [
+        "0000195"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53116000",
+      "unit_kind": "main",
+      "unit": "0000196",
+      "name_as_of_2025": "한동대학교",
+      "display_name": "한동대학교",
+      "academy_name": "한동대학교",
+      "members_2025": [
+        "0000196"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53117000",
+      "unit_kind": "main",
+      "unit": "0000197",
+      "name_as_of_2025": "한라대학교",
+      "display_name": "한라대학교",
+      "academy_name": "한라대학교",
+      "members_2025": [
+        "0000197"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53118000",
+      "unit_kind": "main",
+      "unit": "0000198",
+      "name_as_of_2025": "한림대학교",
+      "display_name": "한림대학교",
+      "academy_name": "한림대학교",
+      "members_2025": [
+        "0000198"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53119000",
+      "unit_kind": "main",
+      "unit": "0000199",
+      "name_as_of_2025": "한서대학교",
+      "display_name": "한서대학교",
+      "academy_name": "한서대학교",
+      "members_2025": [
+        "0000199"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53120000",
+      "unit_kind": "main",
+      "unit": "0000200",
+      "name_as_of_2025": "한성대학교",
+      "display_name": "한성대학교",
+      "academy_name": "한성대학교",
+      "members_2025": [
+        "0000200"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53121000",
+      "unit_kind": "main",
+      "unit": "0000201",
+      "name_as_of_2025": "한세대학교",
+      "display_name": "한세대학교",
+      "academy_name": "한세대학교",
+      "members_2025": [
+        "0000201"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53122000",
+      "unit_kind": "main",
+      "unit": "0000202",
+      "name_as_of_2025": "한신대학교",
+      "display_name": "한신대학교",
+      "academy_name": "한신대학교",
+      "members_2025": [
+        "0000202"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53123000",
+      "unit_kind": "branch",
+      "unit": "0000204",
+      "name_as_of_2025": "한양대학교",
+      "display_name": "한양대학교(ERICA)",
+      "academy_name": "한양대학교(ERICA)",
+      "members_2025": [
+        "0000204"
+      ],
+      "ministry_campuses": [
+        "분교(제1캠퍼스)"
+      ],
+      "basis": "explicit campus/code crosswalk"
+    },
+    {
+      "kedi_code": "53123000",
+      "unit_kind": "main",
+      "unit": "0000203",
+      "name_as_of_2025": "한양대학교",
+      "display_name": "한양대학교",
+      "academy_name": "한양대학교",
+      "members_2025": [
+        "0000203"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53124000",
+      "unit_kind": "main",
+      "unit": "0000205",
+      "name_as_of_2025": "서울한영대학교",
+      "display_name": "서울한영대학교",
+      "academy_name": "서울한영대학교",
+      "members_2025": [
+        "0000205"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53125000",
+      "unit_kind": "main",
+      "unit": "0000206",
+      "name_as_of_2025": "한일장신대학교",
+      "display_name": "한일장신대학교",
+      "academy_name": "한일장신대학교",
+      "members_2025": [
+        "0000206"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53126000",
+      "unit_kind": "main",
+      "unit": "0000207",
+      "name_as_of_2025": "협성대학교",
+      "display_name": "협성대학교",
+      "academy_name": "협성대학교",
+      "members_2025": [
+        "0000207"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53127000",
+      "unit_kind": "main",
+      "unit": "0000208",
+      "name_as_of_2025": "호남대학교",
+      "display_name": "호남대학교",
+      "academy_name": "호남대학교",
+      "members_2025": [
+        "0000208"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53128000",
+      "unit_kind": "main",
+      "unit": "0000209",
+      "name_as_of_2025": "호남신학대학교",
+      "display_name": "호남신학대학교",
+      "academy_name": "호남신학대학교",
+      "members_2025": [
+        "0000209"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53129000",
+      "unit_kind": "main",
+      "unit": "0000211",
+      "name_as_of_2025": "호서대학교",
+      "display_name": "호서대학교",
+      "academy_name": "호서대학교",
+      "members_2025": [
+        "0000211"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)",
+        "본교(제3캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53130000",
+      "unit_kind": "main",
+      "unit": "0000212",
+      "name_as_of_2025": "홍익대학교",
+      "display_name": "홍익대학교",
+      "academy_name": "홍익대학교",
+      "members_2025": [
+        "0000212",
+        "0002949"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53133000",
+      "unit_kind": "main",
+      "unit": "0000215",
+      "name_as_of_2025": "가톨릭꽃동네대학교",
+      "display_name": "가톨릭꽃동네대학교",
+      "academy_name": "가톨릭꽃동네대학교",
+      "members_2025": [
+        "0000215"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53134000",
+      "unit_kind": "main",
+      "unit": "0000216",
+      "name_as_of_2025": "남부대학교",
+      "display_name": "남부대학교",
+      "academy_name": "남부대학교",
+      "members_2025": [
+        "0000216"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53136000",
+      "unit_kind": "main",
+      "unit": "0000218",
+      "name_as_of_2025": "예원예술대학교",
+      "display_name": "예원예술대학교",
+      "academy_name": "예원예술대학교",
+      "members_2025": [
+        "0000218",
+        "0000219"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53138000",
+      "unit_kind": "main",
+      "unit": "0000221",
+      "name_as_of_2025": "목포가톨릭대학교",
+      "display_name": "목포가톨릭대학교",
+      "academy_name": "목포가톨릭대학교",
+      "members_2025": [
+        "0000221"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53139000",
+      "unit_kind": "main",
+      "unit": "0000222",
+      "name_as_of_2025": "부산장신대학교",
+      "display_name": "부산장신대학교",
+      "academy_name": "부산장신대학교",
+      "members_2025": [
+        "0000222"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53141000",
+      "unit_kind": "main",
+      "unit": "0000224",
+      "name_as_of_2025": "금강대학교",
+      "display_name": "금강대학교",
+      "academy_name": "금강대학교",
+      "members_2025": [
+        "0000224"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53145000",
+      "unit_kind": "main",
+      "unit": "0000228",
+      "name_as_of_2025": "예수대학교",
+      "display_name": "예수대학교",
+      "academy_name": "예수대학교",
+      "members_2025": [
+        "0000228"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53148000",
+      "unit_kind": "main",
+      "unit": "0000231",
+      "name_as_of_2025": "광주대학교",
+      "display_name": "광주대학교",
+      "academy_name": "광주대학교",
+      "members_2025": [
+        "0000231"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53150000",
+      "unit_kind": "main",
+      "unit": "0000233",
+      "name_as_of_2025": "화성의과학대학교",
+      "display_name": "화성의과학대학교",
+      "academy_name": "화성의과학대학교",
+      "members_2025": [
+        "0000233"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53152000",
+      "unit_kind": "main",
+      "unit": "0000235",
+      "name_as_of_2025": "동명대학교",
+      "display_name": "동명대학교",
+      "academy_name": "동명대학교",
+      "members_2025": [
+        "0000235"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53153000",
+      "unit_kind": "main",
+      "unit": "0003193",
+      "name_as_of_2025": "영산대학교",
+      "display_name": "영산대학교",
+      "academy_name": "영산대학교(해운대)",
+      "members_2025": [
+        "0003193",
+        "0003194"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "explicit campus/code crosswalk"
+    },
+    {
+      "kedi_code": "53154000",
+      "unit_kind": "main",
+      "unit": "0000238",
+      "name_as_of_2025": "대전신학대학교",
+      "display_name": "대전신학대학교",
+      "academy_name": "대전신학대학교",
+      "members_2025": [
+        "0000238"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53155000",
+      "unit_kind": "main",
+      "unit": "0000239",
+      "name_as_of_2025": "중원대학교",
+      "display_name": "중원대학교",
+      "academy_name": "중원대학교",
+      "members_2025": [
+        "0000239"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53156000",
+      "unit_kind": "main",
+      "unit": "0000240",
+      "name_as_of_2025": "우송대학교",
+      "display_name": "우송대학교",
+      "academy_name": "우송대학교",
+      "members_2025": [
+        "0000240"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53157000",
+      "unit_kind": "main",
+      "unit": "0000241",
+      "name_as_of_2025": "김천대학교",
+      "display_name": "김천대학교",
+      "academy_name": "김천대학교",
+      "members_2025": [
+        "0000241"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53160000",
+      "unit_kind": "main",
+      "unit": "0000243",
+      "name_as_of_2025": "송원대학교",
+      "display_name": "송원대학교",
+      "academy_name": "송원대학교",
+      "members_2025": [
+        "0000243"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53162000",
+      "unit_kind": "main",
+      "unit": "0000244",
+      "name_as_of_2025": "경운대학교",
+      "display_name": "경운대학교",
+      "academy_name": "경운대학교",
+      "members_2025": [
+        "0000244"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53163000",
+      "unit_kind": "main",
+      "unit": "0000245",
+      "name_as_of_2025": "남서울대학교",
+      "display_name": "남서울대학교",
+      "academy_name": "남서울대학교",
+      "members_2025": [
+        "0000245"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53164000",
+      "unit_kind": "main",
+      "unit": "0000246",
+      "name_as_of_2025": "초당대학교",
+      "display_name": "초당대학교",
+      "academy_name": "초당대학교",
+      "members_2025": [
+        "0000246"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53165000",
+      "unit_kind": "main",
+      "unit": "0000247",
+      "name_as_of_2025": "한국공학대학교",
+      "display_name": "한국공학대학교",
+      "academy_name": "한국공학대학교",
+      "members_2025": [
+        "0000247"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53166000",
+      "unit_kind": "main",
+      "unit": "0000248",
+      "name_as_of_2025": "제주국제대학교",
+      "display_name": "제주국제대학교",
+      "academy_name": "제주국제대학교",
+      "members_2025": [
+        "0000248"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53167000",
+      "unit_kind": "main",
+      "unit": "0000249",
+      "name_as_of_2025": "창신대학교",
+      "display_name": "창신대학교",
+      "academy_name": "창신대학교",
+      "members_2025": [
+        "0000249"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "53168000",
+      "unit_kind": "main",
+      "unit": "0002712",
+      "name_as_of_2025": "신한대학교",
+      "display_name": "신한대학교",
+      "academy_name": "신한대학교",
+      "members_2025": [
+        "0002712",
+        "0002800"
+      ],
+      "ministry_campuses": [
+        "본교(제2캠퍼스)",
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "57001000",
+      "unit_kind": "main",
+      "unit": "0000250",
+      "name_as_of_2025": "울산과학기술원",
+      "display_name": "울산과학기술원",
+      "academy_name": "울산과학기술원",
+      "members_2025": [
+        "0000250"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "S5101000",
+      "unit_kind": "main",
+      "unit": "0000374",
+      "name_as_of_2025": "한국과학기술원",
+      "display_name": "한국과학기술원",
+      "academy_name": "한국과학기술원",
+      "members_2025": [
+        "0000374"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)",
+        "본교(제2캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "S5110000",
+      "unit_kind": "main",
+      "unit": "0000381",
+      "name_as_of_2025": "광주과학기술원",
+      "display_name": "광주과학기술원",
+      "academy_name": "광주과학기술원",
+      "members_2025": [
+        "0000381"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "S5120000",
+      "unit_kind": "main",
+      "unit": "0000382",
+      "name_as_of_2025": "대구경북과학기술원",
+      "display_name": "대구경북과학기술원",
+      "academy_name": "대구경북과학기술원",
+      "members_2025": [
+        "0000382"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "S5160000",
+      "unit_kind": "main",
+      "unit": "0003139",
+      "name_as_of_2025": "한국에너지공과대학교",
+      "display_name": "한국에너지공과대학교",
+      "academy_name": "한국에너지공과대학교",
+      "members_2025": [
+        "0003139"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    },
+    {
+      "kedi_code": "S8102000",
+      "unit_kind": "main",
+      "unit": "0003022",
+      "name_as_of_2025": "한국전통문화대학교",
+      "display_name": "한국전통문화대학교",
+      "academy_name": "한국전통문화대학교",
+      "members_2025": [
+        "0003022"
+      ],
+      "ministry_campuses": [
+        "본교(제1캠퍼스)"
+      ],
+      "basis": "exact normalized name + observed main-campus row"
+    }
+  ],
+  "removed_from_legacy": [
+    {
+      "unit": "0000041",
+      "name": "인천대학교",
+      "observed_2025": false
+    },
+    {
+      "unit": "0000042",
+      "name": "가야대학교",
+      "observed_2025": false
+    },
+    {
+      "unit": "0000217",
+      "name": "명신대학교",
+      "observed_2025": false
+    },
+    {
+      "unit": "0000226",
+      "name": "선교청대학교",
+      "observed_2025": false
+    },
+    {
+      "unit": "0000236",
+      "name": "영산대학교",
+      "observed_2025": false
+    },
+    {
+      "unit": "0002756",
+      "name": "한국전통문화대학교(일반)",
+      "observed_2025": false
+    }
+  ],
+  "added_to_legacy": [
+    {
+      "unit": "0000001",
+      "name": "국립강릉원주대학교"
+    },
+    {
+      "unit": "0003193",
+      "name": "영산대학교(해운대)"
+    }
+  ]
+}

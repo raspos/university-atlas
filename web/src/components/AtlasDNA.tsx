@@ -6,13 +6,17 @@ import StabilityRangeBar from "./StabilityRangeBar";
 import { Delta, Notes, Section } from "./ui";
 
 export default function AtlasDNA({ eid }: { eid: string }) {
-  const { tr } = useTranslation();
+  const { tr, lang } = useTranslation();
   const { data: R } = useData<Ranking>("atlas/ranking.json");
   const { data: C } = useData<{ universities: {unit:string; name:string; reason:string|null; missing:string[]; evaluated:boolean}[] }>("atlas/coverage.json");
   const { data: I } = useData<{unit:string;eid:string}[]>("atlas21/identity.json");
+  const { data: S } = useData<{candidate17:{n:number;rows:{eid:string|null;rank:number;score:number}[]}}>("atlas21/source_review.json");
   if (!R) return null;
   const u = R.univ.find((x) => x.eid === eid);
   if (!u) {
+    const added=S?.candidate17.rows.find(row=>row.eid===eid);
+    if(added)return <Section title={lang==="ko"?"2.1 베타 · 공식 2025 모집단":"2.1 beta · official 2025 population"}><p className="text-sm">CONSTRAINED · {lang==="ko"?"공통 17지표":"17 shared indicators"} · {added.rank} / {S!.candidate17.n} · {added.score.toFixed(2)}</p><p className="my-2 text-xs text-ink-muted">{lang==="ko"?"2025년의 평가 단위이며, 이후 통합 이력과 구별합니다.":"This is the 2025 evaluation unit, distinct from subsequent merger events."}</p><Link to="/method/beta" className="underline text-sm">{tr("평가 방법")} →</Link></Section>;
+
     const unit=I?.find(i=>i.eid===eid)?.unit;
     const excluded=C?.universities.find(c=>c.unit===unit&&!c.evaluated);
     return excluded ? <Section title={tr("ATLAS 평가 제외")}><p className="text-sm">{tr(excluded.reason ?? "필수 지표 미확보")}</p><p className="text-xs text-ink-muted mt-2">{excluded.missing.join(", ")}</p><Link className="underline text-sm" to="/method">{tr("평가 대상 및 제외 사유")} →</Link></Section> : null;

@@ -139,6 +139,8 @@ def main(directory=None):
       ('원자료/정제본','대조 통과',f'{checked:,}개 원자료 셀과 진학 분자·분모 합계 독립 대조','전 파일해시·연도·행수 보관','0은 분모기반결측으로처리한 예외를 별도 공개','정상'),
       ('배포 차단','구현','독립 AUDIT를 로컬publish와Actions 빌드 전에 실행','핵심FAIL 시교체/배포중단·직전공개본유지','고의 점수/순위/가중치/입력 훼손 회귀테스트','정상'),
     ]
+    if (beta/'source_review.json').exists():
+        findings=[('학교 상태 기준연도','오류 확인·베타 수정','교육부 2025-04-01 공식 단위를 대조','과거 코드6건 제거·2025 단위2곳 추가','189후보·154평가·35제외, 법적 분교5곳','정상') if row[0]=='학교 상태 기준연도' else ('기관 세부 재분류','배점 확인·분류 보완','5개 기관 원문 배점81개 대조','PCP 복합성과 분리·한경 미확인 세부 분할 제거','가용5영역 기관평균 비중은 동일','정상') if row[0]=='기관 세부 재분류' else row for row in findings]
     a+=table(['항목','오류 여부','검증 근거','조치','전후 수치/정책','상태'],findings)
     a+='\n## 자동 감사\n\n'+json.dumps(summary,ensure_ascii=False,indent=2).join(['```json\n','\n```\n'])
     a+='\n정상은 해당 검사의 범위에서 확인됐다는 뜻이다. 미검증은 원자료/정의/타당성 증거가 부족한 항목, 필수 해결은 공식 2.1 모형 확정 전 해결해야 하는 항목이다. 학교코드와 ROR 존재 확인은 법적 통합범위나 모든 기관 연결의 의미적 정확성을 보증하지 않는다.\n'
@@ -188,7 +190,7 @@ def main(directory=None):
         c+=table(['대학','기존 점수 변화','대안 점수 변화','기존 동일표본 순위변화','대안 동일표본 순위변화'],[(names(row['unit']),f"{original[row['unit']]['d_score']:+.3f}" if row['unit'] in original else 'N/A',f"{row['d_score']:+.3f}",original.get(row['unit'],{}).get('d_rank','N/A'),row['d_rank']) for row in p['rows'][:20]])+'\n'
     reports['C_MOMENTUM']=c
     d=preamble+'# D. 데이터 품질 보고서\n\n'
-    d+=f"후보193곳,평가153곳({153/193:.2%}),제외40곳.153=일반146+과기특성화5+분교2.이는현재저장된후보명단에대한전수검사이며2025당시전체대학을법적으로재구성한전수목록이라는뜻은아니다.\n\n"
+    d+=f"보존된 후보193곳,평가153곳({153/193:.2%}),제외40곳.153=일반146+과기특성화5+분교2. 공식 2025 모집단의 법적 분교는 5곳이며, 이 중 3곳은 피인용 지표 미확보로 평가에서 제외되어 평가 표본의 분교는 2곳이다.\n\n"
     d+='## 원자료 대조\n\n'+table(['파일','SHA256','대조셀','누락','불일치'],[(r['file'],r['sha256'],r['source_cells_matched'],r['unmatched_clean_cells'],r['mismatched_values']) for r in Q['source_cells']['files']])+'\n'
     d+=f"진학원자료학과별합계검사 {Q['advancement']['checked']}건,상태 {Q['advancement']['status']}. 분모0에따라원자료0을결측으로바꾼예외 {Q['source_cells']['zero_denominator_exceptions_count']}건은상세로컬로그에보존한다. 모든0을관측0으로인정하거나결측을0으로채우지않는다.\n\n"
     d+='## 지표별 확보율(후보193)\n\n'+table(['지표','확보','후보','확보율%'],[(k,v['available'],v['total'],f"{100*v['available']/v['total']:.2f}") for k,v in Q['coverage_by_indicator'].items()])+'\n'
@@ -244,6 +246,18 @@ def main(directory=None):
     else:f+='## 실제 검증 기록\n\n통합수치감사통과.브라우저전수/최종테스트/실서비스배포는최종검증기록생성전이므로미검증.검증결과는추후이보고서에기록한다.\n\n'
     f+='## 남은 검토\n\n2025법적모집단,기관개념재분류,캠퍼스교육비분모,역사단위/정의예외는공식2.1전환전검토해야한다.외국인교수/유지/졸업및학문계열자료미확보는대체생성하지않았다.현재모형은연구용이며오류수정/베타공개와공식방법론확정은구분한다.\n'
     reports['F_DEVELOPMENT']=f
+    if (beta/'source_review.json').exists():
+        review=read(beta/'source_review.json')
+        from .atlas21_followup_report import write_followup
+        write_followup(root,beta,review)
+        update=(f"> **2026-12-05 후속 검증:** 교육부 2025-04-01 기준 모집단 {review['roster']['n']}곳, 18지표 평가 {review['population']['evaluated']}곳·제외 {review['population']['excluded']}곳을 확인했습니다. 5개 기관의 원문 배점 81개도 대조했습니다. 공통 17지표 권고 후보는 {review['candidate17']['n']}곳입니다. [후속 검증 보고서](FOLLOWUP_20261205.md)를 우선 참고하세요. 아래의 193/153·150 수치는 보존된 12월 4일 기준 표본에 해당합니다.\n\n")
+        reports['F_DEVELOPMENT']=reports['F_DEVELOPMENT'].replace('2025법적모집단,기관개념재분류,캠퍼스교육비분모,역사단위/정의예외는공식2.1전환전검토해야한다.', '2025법적모집단과81개원문배점대조는완료했다.기관개념의공통영역분류는해석가정이며,캠퍼스교육비분모와역사단위/정의예외는추가검토대상이다.')
+        followup_verification=root/'data/review/atlas21_followup_verification.json'
+        if followup_verification.exists():
+            reports['F_DEVELOPMENT']+='\n## 2026-12-05 후속 검증 기록\n\n```json\n'+json.dumps(read(followup_verification),ensure_ascii=False,indent=2)+'\n```\n'
+        reports={key:update+value for key,value in reports.items()}
+        summary['source_review_version']=review['version']
+        save(beta/'audit_summary.json',summary)
     for key,content in reports.items():
         content=polish(content).rstrip()+'\n'
         for directory in [root/'docs/atlas21',beta/'reports']:

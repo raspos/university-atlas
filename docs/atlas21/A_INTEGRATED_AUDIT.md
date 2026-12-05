@@ -1,3 +1,5 @@
+> **2026-12-05 후속 검증:** 교육부 2025-04-01 기준 모집단 189곳, 18지표 평가 154곳·제외 35곳을 확인했습니다. 5개 기관의 원문 배점 81개도 대조했습니다. 공통 17지표 권고 후보는 154곳입니다. [후속 검증 보고서](FOLLOWUP_20261205.md)를 우선 참고하세요. 아래의 193/153·150 수치는 보존된 12월 4일 기준 표본에 해당합니다.
+
 2026-12-04 · by databrew · 공개 기본 모형 2.0.1-beta.1 / 비교 베타 2.1.0-beta.1
 
 공개 기본 CONSENSUS의 153곳 점수·순위는 b241aee 기준과 동일하다. 주요 방법론 변경은 베타 비교이며 공식 변경 승인을 뜻하지 않는다. 아래 표본·가중치·자료 제한을 함께 읽어야 한다.
@@ -30,9 +32,9 @@
 | 반올림 동점 | 오류 아님 | 저장 2자리·화면 1자리, 순위는 변환전 합성점수 9자리 | 정확동점 1,2,2,4 유지·화면 2자리 툴팁 | 재현 테스트 통과 | 정상 |
 | 시뮬레이터 합계 | 표시 오류 | 독립 반올림에서 99.9/100.1 가능 | 최대잔여법 표시만 100.0;5개기본+선택지표 구별 | 계산용 원 가중치 유지 | 정상 |
 | 브랜드·영문·모바일 | 표기 보완 | 전 페이지와 문서 대조 | databrew 소문자; 베타·변화 화면 이중언어 | 최종 UI 검사 수는 F 보고서 | 정상 |
-| 학교 상태 기준연도 | 방법론 위험 | 2026 현재 학교상태를 2025 모집단에 적용 | 기존 193후보 보존·엄격후보도 잠정 모집단임을 표시 | 완전한 2025 법적 학교전수 목록 미인증 | 필수 해결 |
+| 학교 상태 기준연도 | 오류 확인·베타 수정 | 교육부 2025-04-01 공식 단위를 대조 | 과거 코드 6건 제거·2025 단위 2곳 추가 | 189후보·154평가·35제외, 법적 분교 5곳 | 정상 |
 | 과거 금액 단위 | 검토 필요 | 연도규칙과값임계규칙 93건차이 중 1인당 3건 | 현재 2025 점수에 영향없음. 임의 연도규칙 채택 안함 | 총액 90건은 미사용 지표; 과거 1인당은 공식 단위 재확인 필요 | 미검증 |
-| 기관 세부 재분류 | 개념적 한계 | ARWU PCP는 복합성과, CWUR취업은동문고위직, 학생성과는취업만이아님 | 기관별 항목 원본표와 해석 한계 분리 | 공식 순위 재현으로 광고하지 않음 | 필수 해결 |
+| 기관 세부 재분류 | 배점 확인·분류 보완 | 5개 기관 원문 배점 81개 대조 | PCP 복합성과 분리·한경 미확인 세부 분할 제거 | 가용 5영역 기관평균 비중은 동일 | 정상 |
 | 원자료/정제본 | 대조 통과 | 208,190개 원자료 셀과 진학 분자·분모 합계 독립 대조 | 전 파일해시·연도·행수 보관 | 0은 분모기반결측으로처리한 예외를 별도 공개 | 정상 |
 | 배포 차단 | 구현 | 독립 AUDIT를 로컬publish와 Actions 빌드 전에 실행 | 핵심 FAIL 시교체/배포중단·직전공개본유지 | 고의 점수/순위/가중치/입력 훼손 회귀테스트 | 정상 |
 
@@ -41,10 +43,10 @@
 ```json
 {
   "model_version": "2.0.1-beta.1",
-  "executed_at": "2026-12-04T14:48:42.418182+00:00",
+  "executed_at": "2026-12-05T02:44:17.204471+00:00",
   "status": "WARNING",
   "counts": {
-    "PASS": 29163,
+    "PASS": 34434,
     "WARNING": 2,
     "FAIL": 0
   },
@@ -54,9 +56,9 @@
   "source_status": "PASS",
   "source_cells": 208190,
   "limits": [
-    "Collection timestamps are not embedded in each source cell; workbook hashes identify the audited snapshot.",
-    "Five agencies: some historical subindicator classification is not independently confirmed from the primary edition.",
-    "Historical school-status census, all financial-unit exceptions and all yearly definition changes require more source evidence."
+    "Collection timestamps are not embedded in each original source cell; workbook hashes identify the audited snapshot.",
+    "Agency editions outside the five source editions reviewed on 2026-12-05 have not been exhaustively reclassified.",
+    "Historical financial-unit and indicator-definition exceptions, campus denominators and merger performance-year boundaries still require review."
   ],
   "beta_version": "2.1.0-beta.1",
   "official_model_changed": false

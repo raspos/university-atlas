@@ -129,6 +129,10 @@ def main(directory=None):
              'identity':dataset.identity_inventory(coverage,ranking),'money_policy_differences':dataset.money_policy_differences,
              'coverage_by_indicator':{k:{'available':sum((dataset.unit_values(u,2025) or {}).get(k) is not None for u in dataset.members),'total':len(dataset.members)} for k in keys},
              'unverified':['Collection timestamps are not embedded in each source cell; workbook hashes identify the audited snapshot.','Five agencies: some historical subindicator classification is not independently confirmed from the primary edition.','Historical school-status census, all financial-unit exceptions and all yearly definition changes require more source evidence.']}
+    if (target/'source_review.json').exists():
+        followup=read(target/'source_review.json')
+        quality['followup_review']={'version':followup['version'],'roster_n':followup['roster']['n'],'evaluated':followup['population']['evaluated'],'primary_weights_verified':81}
+        quality['unverified']=['Collection timestamps are not embedded in each original source cell; workbook hashes identify the audited snapshot.','Agency editions outside the five source editions reviewed on 2026-12-05 have not been exhaustively reclassified.','Historical financial-unit and indicator-definition exceptions, campus denominators and merger performance-year boundaries still require review.']
     save(root/'data/review/atlas21_quality_details.json',quality)
     save(target/'identity.json',quality['identity'])
     quality['identity']=[]

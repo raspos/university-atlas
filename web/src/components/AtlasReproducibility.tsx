@@ -81,7 +81,7 @@ export default function AtlasReproducibility() {
       id="reproducibility"
       sub={
         <span className="num">
-          {V.model_version} · {V.snapshot_date} · {tr("연구용")}
+          {V.model_version} · {V.snapshot_date} · {tr("연구용")} · {tr("보존된 193개 후보 기준 · 공식 2025 모집단은 베타에서 별도 공개")}
         </span>
       }
     >

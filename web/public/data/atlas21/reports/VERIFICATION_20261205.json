@@ -1,0 +1,34 @@
+{
+  "date_kst": "2026-12-05",
+  "status": "PASS",
+  "source_review_version": "2.1.0-beta.2",
+  "tests": {
+    "python": 44,
+    "vitest": 13,
+    "typescript_build": "PASS",
+    "eslint_errors": 0,
+    "eslint_existing_fast_refresh_warnings": 5
+  },
+  "independent_audit_with_raw": {
+    "PASS": 34434,
+    "WARNING": 2,
+    "FAIL": 0
+  },
+  "staging_independent_audit": {
+    "PASS": 31260,
+    "WARNING": 2,
+    "FAIL": 0
+  },
+  "browser": {
+    "routes_two_languages_three_widths": 36,
+    "type_filter_checks": 6,
+    "model_selector_options": 6,
+    "errors": []
+  },
+  "preservation": {
+    "baseline_commit": "b241aee8ac9359a072506de80adb68823292ac56",
+    "official_scores_and_ranks": "153/153 unchanged",
+    "official_model_changed": false
+  },
+  "scope": "Focused checks of changed routes and the new profile; Dec 4 full archive checks remain historical evidence."
+}

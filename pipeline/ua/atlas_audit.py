@@ -116,6 +116,9 @@ def audit_release(directory, *, root=None, raw=False):
         audit.equal('source.workbook_cells','PASS',quality['source_cells']['status'],evidence=['atlas21/quality.json'])
         audit.equal('source.advancement_totals','PASS',quality['advancement']['status'],evidence=['atlas21/quality.json'])
         audit.add('limits.source_definitions',False,warning=True,expected='Certified historical definitions and legal roster',actual=quality['unverified'],evidence=['atlas21/quality.json'])
+    if (beta_dir/'source_review.json').exists():
+        from .atlas21_review_audit import audit_source_review
+        audit_source_review(audit,load(beta_dir/'source_review.json'),ranking)
     raw_summary = None
     if raw:
         from .atlas21_data import Dataset

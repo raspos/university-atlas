@@ -1,3 +1,5 @@
+> **2026-12-05 후속 검증:** 교육부 2025-04-01 기준 모집단 189곳, 18지표 평가 154곳·제외 35곳을 확인했습니다. 5개 기관의 원문 배점 81개도 대조했습니다. 공통 17지표 권고 후보는 154곳입니다. [후속 검증 보고서](FOLLOWUP_20261205.md)를 우선 참고하세요. 아래의 193/153·150 수치는 보존된 12월 4일 기준 표본에 해당합니다.
+
 2026-12-04 · by databrew · 공개 기본 모형 2.0.1-beta.1 / 비교 베타 2.1.0-beta.1
 
 공개 기본 CONSENSUS의 153곳 점수·순위는 b241aee 기준과 동일하다. 주요 방법론 변경은 베타 비교이며 공식 변경 승인을 뜻하지 않는다. 아래 표본·가중치·자료 제한을 함께 읽어야 한다.
@@ -96,4 +98,43 @@ npm run build
 
 ## 남은 검토
 
-2025법적모집단,기관개념재분류,캠퍼스교육비분모,역사단위/정의예외는공식 2.1 전환 전 검토해야 한다. 미확보된 외국인 교수·유지·졸업 성과와 학문계열 자료는 대체 생성하지 않았다. 현재 모형은 연구용이며, 오류 수정·베타 공개와 공식 방법론 확정을 구분한다.
+2025법적모집단과 81개원문배점대조는완료했다. 기관개념의공통영역분류는해석가정이며,캠퍼스교육비분모와역사단위/정의예외는추가검토대상이다. 미확보된 외국인 교수·유지·졸업 성과와 학문계열 자료는 대체 생성하지 않았다. 현재 모형은 연구용이며, 오류 수정·베타 공개와 공식 방법론 확정을 구분한다.
+
+## 2026-12-05 후속 검증 기록
+
+```json
+{
+  "date_kst": "2026-12-05",
+  "status": "PASS",
+  "source_review_version": "2.1.0-beta.2",
+  "tests": {
+    "python": 44,
+    "vitest": 13,
+    "typescript_build": "PASS",
+    "eslint_errors": 0,
+    "eslint_existing_fast_refresh_warnings": 5
+  },
+  "independent_audit_with_raw": {
+    "PASS": 34434,
+    "WARNING": 2,
+    "FAIL": 0
+  },
+  "staging_independent_audit": {
+    "PASS": 31260,
+    "WARNING": 2,
+    "FAIL": 0
+  },
+  "browser": {
+    "routes_two_languages_three_widths": 36,
+    "type_filter_checks": 6,
+    "model_selector_options": 6,
+    "errors": []
+  },
+  "preservation": {
+    "baseline_commit": "b241aee8ac9359a072506de80adb68823292ac56",
+    "official_scores_and_ranks": "153/153 unchanged",
+    "official_model_changed": false
+  },
+  "scope": "Focused checks of changed routes and the new profile; Dec 4 full archive checks remain historical evidence."
+}
+```
